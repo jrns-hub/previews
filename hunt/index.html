@@ -29,8 +29,8 @@ svg{display:block}
 </head>
 <body>
 <style>
-#map,#spy{position:fixed;inset:0}
-#map{background:#e8d4a6}
+#mapwrap,#spy{position:fixed;inset:0}
+#mapwrap{background:#e8d4a6}#map{width:100%;height:100%}
 #spy{display:none;background:var(--sea)}
 body.spy #spy{display:block}
 .spymsg{position:absolute;inset:0;display:grid;place-items:center;padding:32px;text-align:center;color:var(--parch);font-weight:800;font-size:18px}
@@ -66,7 +66,7 @@ body.spy .fab .chartonly{display:none}
 .mapmsg{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 74px);z-index:16;max-width:520px;margin:0 auto;background:var(--parch);color:var(--ink);border:2px solid var(--ink);border-radius:16px;padding:12px 14px;font-weight:700;box-shadow:var(--sh)}
 .mapmsg b{display:block;font-size:17px}
 </style>
-<div id="map" aria-label="Treasure chart"></div>
+<div id="mapwrap"><div id="map" aria-label="Treasure chart"></div></div>
 <div id="spy" aria-label="Spyglass street view"><div class="spymsg" id="spyMsg">Raising the spyglass...</div></div>
 <div class="vign"></div>
 <header class="hud" aria-label="Score"><div class="hudin">
@@ -111,7 +111,7 @@ body.spy .spyhud{display:flex}
 .spyhud span{font-weight:800;font-size:14px}
 .mini{position:fixed;right:12px;z-index:14;width:128px;height:128px;border-radius:50%;overflow:hidden;border:4px solid var(--gold3);box-shadow:var(--sh);display:none;bottom:calc(var(--dockh,220px) + 10px)}
 body.spy .mini{display:block}
-.mini>div{position:absolute;inset:0}
+.mini>div{width:100%;height:100%}
 </style>
 <div class="spyhud" id="spyHud" aria-live="polite"><div class="arrow"><svg id="spyArrow" viewBox="0 0 24 24"><path d="M12 2 20 20 12 15.5 4 20Z" fill="#2a1a0e"/></svg></div><div><b id="spyName">Next chest</b><span id="spyDist">Walk the blue line</span></div></div>
 <div class="mini" aria-hidden="true"><div id="miniMap"></div></div>
@@ -433,7 +433,6 @@ function onPos(p){ME=[p.coords.latitude,p.coords.longitude];meAcc=p.coords.accur
 async function routePath(a,b){
  try{const lib=await GM.importLibrary('routes');if(lib&&lib.Route&&lib.Route.computeRoutes){const r=await lib.Route.computeRoutes({origin:LLg(a),destination:LLg(b),travelMode:'WALKING',fields:['path','distanceMeters','durationMillis']});
   const R=r&&r.routes&&r.routes[0];if(R&&R.path&&R.path.length)return{path:R.path.map(p=>({lat:typeof p.lat=='function'?p.lat():p.lat,lng:typeof p.lng=='function'?p.lng():p.lng})),m:R.distanceMeters,sec:R.durationMillis/1000}}}catch(e){}
- try{const r=await new GM.DirectionsService().route({origin:LLg(a),destination:LLg(b),travelMode:GM.TravelMode.WALKING});const L=r.routes[0],g=L.legs[0];return{path:L.overview_path.map(p=>({lat:p.lat(),lng:p.lng()})),m:g.distance.value,sec:g.duration.value}}catch(e){}
  return{path:[LLg(a),LLg(b)],m:km(a,b)*1300,sec:0,rough:1}}
 function drawLine(map,path,rough){const dash=rough?[{icon:{path:'M 0,-1 0,1',strokeOpacity:1,strokeColor:'#2f8cff',strokeWeight:5,scale:4},offset:'0',repeat:14}]:[];
  return[new GM.Polyline({map,path,clickable:false,zIndex:3,strokeColor:'#ffffff',strokeOpacity:rough?0:1,strokeWeight:10}),new GM.Polyline({map,path,clickable:false,zIndex:4,strokeColor:'#2f8cff',strokeOpacity:rough?0:1,strokeWeight:6,icons:dash})]}
@@ -456,7 +455,7 @@ function spyUpdate(force){if(!GM)return;const pos=here();if(!force&&spyPos&&km(s
  (SVS=SVS||new GM.StreetViewService()).getPanorama({location:LLg(pos),radius:60,source:GM.StreetViewSource.OUTDOOR,preference:GM.StreetViewPreference.NEAREST},(d,st)=>{
   if(st!=='OK'||!d){$('spyMsg').hidden=false;$('spyMsg').innerHTML='No Street View right where you are.<small>Keep walking, it updates as you move. The mini chart still shows your blue line.</small>';if(SVP)SVP.setVisible(false);return}
   $('spyMsg').hidden=true;const aim=lookAhead([d.location.latLng.lat(),d.location.latLng.lng()]),h=GM.geometry.spherical.computeHeading(d.location.latLng,new GM.LatLng(aim.lat,aim.lng));
-  if(!SVP){const box=document.createElement('div');box.style.cssText='position:absolute;inset:0';$('spy').appendChild(box);
+  if(!SVP){const box=document.createElement('div');box.style.cssText='width:100%;height:100%';$('spy').appendChild(box);
    SVP=new GM.StreetViewPanorama(box,{pano:d.location.pano,pov:{heading:h,pitch:2},zoom:0,addressControl:false,fullscreenControl:false,zoomControl:false,panControl:false,motionTracking:true,motionTrackingControl:false,showRoadLabels:false,linksControl:true,enableCloseButton:false,clickToGo:true});
    SVP.addListener('pov_changed',spyArrow);SVP.addListener('position_changed',spyArrow)}
   else{SVP.setVisible(true);SVP.setPano(d.location.pano);SVP.setPov({heading:h,pitch:2})}

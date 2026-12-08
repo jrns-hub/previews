@@ -115,13 +115,50 @@
     if (window.ResizeObserver) new ResizeObserver(setH).observe(bar);
   }
 
-  // Google photo links expire (403). Swap the first broken photo for a name card, hide the rest.
+  // Google photo links expire (403). First try fresh photos from Google Places with the Maps key;
+  // if that fails, swap the first broken photo for a name card and hide the rest.
+  function bizAddress() {
+    var a = document.querySelector('a[href*="google.com/maps/dir"]');
+    if (a) { var m = /destination=([^&]+)/.exec(a.getAttribute("href")); if (m) { try { return decodeURIComponent(m[1].replace(/\+/g, " ")); } catch (e) {} } }
+    return bizName() + ", Black Mountain, NC";
+  }
+  function loadScript(src) {
+    return new Promise(function (ok, bad) { var s = document.createElement("script"); s.src = src; s.async = true; s.onload = ok; s.onerror = bad; document.head.appendChild(s); });
+  }
+  function freshPhotos() {
+    var cacheKey = "bt-photos:" + slug();
+    try { var c = JSON.parse(sessionStorage.getItem(cacheKey) || "null"); if (c && c.urls && c.urls.length) return Promise.resolve(c); } catch (e) {}
+    return loadScript("../hunt/key.js").then(function () {
+      var key = String(window.BEARLY_MAPS_KEY || "").trim();
+      if (!key || /PASTE/i.test(key)) throw new Error("no key");
+      if (window.google && google.maps && google.maps.importLibrary) return;
+      return new Promise(function (ok, bad) {
+        window.__btPhotosInit = ok;
+        loadScript("https://maps.googleapis.com/maps/api/js?key=" + encodeURIComponent(key) + "&v=weekly&loading=async&callback=__btPhotosInit").catch(bad);
+        setTimeout(function () { bad(new Error("timeout")); }, 12000);
+      });
+    }).then(function () { return google.maps.importLibrary("places"); })
+      .then(function (lib) { return lib.Place.searchByText({ textQuery: bizName() + ", " + bizAddress(), fields: ["photos", "displayName"], maxResultCount: 1 }); })
+      .then(function (r) {
+        var p = r && r.places && r.places[0], ph = (p && p.photos) || [];
+        var out = { urls: [], credit: [] };
+        ph.slice(0, 10).forEach(function (x) {
+          out.urls.push(x.getURI({ maxWidth: 1400, maxHeight: 1400 }));
+          (x.authorAttributions || []).forEach(function (a) { if (a.displayName && out.credit.indexOf(a.displayName) < 0) out.credit.push(a.displayName); });
+        });
+        if (!out.urls.length) throw new Error("no photos");
+        try { sessionStorage.setItem(cacheKey, JSON.stringify(out)); } catch (e) {}
+        return out;
+      });
+  }
   function fixPhotos() {
     var imgs = document.querySelectorAll('img[src*="googleusercontent"]');
+    if (!imgs.length) return;
     var hero = imgs[0]; // the card always goes where the first photo is, in page order
     function swap(img) {
       if (img.dataset.btFixed) return;
       img.dataset.btFixed = "1";
+      img.style.visibility = "";
       var unit = img.closest("picture") || img;
       if (img === hero) {
         var w = img.getAttribute("width"), h = img.getAttribute("height");
@@ -143,12 +180,33 @@
         }
       }
     }
-    for (var i = 0; i < imgs.length; i++) {
-      (function (img) {
+    var list = [].slice.call(imgs);
+    // Hide the stale photos while fresh ones load, so no broken-image icons flash.
+    list.forEach(function (img) { img.style.visibility = "hidden"; img.removeAttribute("srcset"); });
+    freshPhotos().then(function (fp) {
+      list.forEach(function (img, i) {
+        var u = fp.urls[i];
+        if (!u) { swap(img); return; }
+        img.dataset.btFresh = "1";
+        img.addEventListener("load", function () { img.style.visibility = ""; }, { once: true });
+        img.addEventListener("error", function () { swap(img); }, { once: true });
+        img.loading = "eager";
+        img.src = u;
+      });
+      if (!document.getElementById("bt-credit")) {
+        var c = el("p", "", "Photos from Google Maps" + (fp.credit.length ? " by " + fp.credit.slice(0, 6).join(", ") : "") + ".");
+        c.id = "bt-credit";
+        c.style.cssText = "text-align:center;font:12px/1.4 system-ui,sans-serif;opacity:.65;margin:18px auto;padding:0 16px;max-width:900px";
+        var main = document.querySelector("main") || document.body;
+        main.appendChild(c);
+      }
+    }).catch(function () {
+      list.forEach(function (img) {
         if (img.complete && img.naturalWidth === 0) swap(img);
-        else img.addEventListener("error", function () { swap(img); });
-      })(imgs[i]);
-    }
+        else if (img.complete) img.style.visibility = "";
+        else { img.addEventListener("error", function () { swap(img); }); img.addEventListener("load", function () { img.style.visibility = ""; }); }
+      });
+    });
   }
 
   function start() {

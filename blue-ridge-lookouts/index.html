@@ -68,7 +68,7 @@ header nav a:hover{background:rgba(255,255,255,.15)}
 .birds{position:absolute;left:20%;top:44%;width:90px;animation:birds 34s linear infinite}
 @keyframes birds{from{transform:translateX(-40vw)}to{transform:translateX(100vw)}}
 .copy{position:absolute;z-index:6;left:0;right:0;top:clamp(92px,13svh,140px);text-align:center;color:#fff;padding:0 20px;text-shadow:0 2px 22px rgba(20,34,58,.4)}
-.copy h1{font-size:clamp(46px,12.5vw,110px);margin:0}
+.copy h1{font-size:clamp(40px,min(11vw,10.5svh),92px);margin:0;line-height:1}
 .copy p{font-size:clamp(17px,4.4vw,22px);font-weight:700;max-width:32ch;margin:10px auto 20px}
 .copy .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .cue{position:absolute;z-index:6;left:50%;bottom:18px;transform:translateX(-50%);color:#fff;font-weight:800;font-size:14px;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:4px}
@@ -366,7 +366,7 @@ L.forEach((l,i)=>{
 });
 world.innerHTML=html;
 const css=document.createElement('style');
-css.textContent='.tr{width:clamp(120px,29vw,250px);right:11%;bottom:47%}.br{width:clamp(190px,50vw,400px);left:3%;bottom:19%}@media(min-width:900px){.tr{right:auto;left:62%;bottom:50%}.br{left:12%;bottom:17%}}';
+css.textContent='.tr{width:clamp(120px,29vw,250px);right:11%;bottom:47%}.br{width:clamp(190px,50vw,400px);left:3%;bottom:19%}@media(min-width:900px){.tr{right:auto;left:68%;bottom:40%;width:clamp(150px,17vw,240px)}.br{left:8%;bottom:12%;width:clamp(220px,27vw,380px)}}';
 document.head.appendChild(css);
 {const r=rnd(7);let t='';for(let k=0;k<18;k++)t+=`<i style="left:${(r()*100).toFixed(1)}%;top:${(4+r()*30).toFixed(1)}%;animation-delay:-${(r()*3.5).toFixed(1)}s"></i>`;$('#tw').innerHTML=t}
 const lays=[...world.children];let px=0,py=0,tx=0,ty=0;

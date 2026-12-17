@@ -3,7 +3,7 @@
 // `position` counts scenes from the landing: up to West is negative, down to Downtown is positive. See STOP below.
 // Ranges like [1.12, 1.86] read "starts at 1.12 scenes, done by 1.86". All of it was tuned by eye, so nudge freely.
 import { mix, ramp } from './math.js';
-import { LENS, cropToScreen, moveToward, walkThrough } from './camera.js';
+import { LENS, cropToScreen, toScreen, walkThrough } from './camera.js';
 
 export const STOP = {
   baboon: -3, westBar: -2, dragonStairs: -1,
@@ -15,7 +15,7 @@ export const STOP = {
 const TOP_OF_WEST_STAIRS = { x: 0.27, y: 0.33, width: 0.3, height: 0.2 };
 const DOOR_GLASS = { x: 0.48, y: 0.689, width: 0.2, height: 0.37 };
 const LOUNGE_DOORWAY = { x: 0.535, y: 0.935, width: 0.3, height: 0.13 };
-const BALL_ON_STAGE = { x: 0.4331, y: 0.1638, radius: 0.0385 };
+const BALL_ON_STAGE = { x: 0.4331, y: 0.1748, radius: 0.0385 };
 
 const ROOM_SWAY = 2; // photos seen from mid-room can take more movement than ones we walk through
 const wordsShadeAt = (position, stop) => ramp([0.5, 0.12], Math.abs(position - stop));
@@ -124,7 +124,10 @@ function drawDowntown({ position, seam, sway, screen, photos, paint }) {
   }
 }
 
-/** The real ball in the stage photo is covered by a live one, which then comes forward to light the menu. */
+/**
+ * The stage photo has had its ball painted out, and the live one hangs in the same spot.
+ * It comes forward to light the menu on its own, so the room behind stays put and stays sharp.
+ */
 function drawStage({ position, sway, screen, photos, paint, ball, scrolledIntoMenu }) {
   const { stage, lounge } = photos;
   if (!stage || position <= 4.3) return ball.hide();
@@ -134,29 +137,33 @@ function drawStage({ position, sway, screen, photos, paint, ball, scrolledIntoMe
   const wallOpacity = ramp([5.35, 5.9], position);
   const crop = cropToScreen(stage, screen, { aimX: screen.isPortrait ? 0.36 : 0.5, aimY: 0.3, maxHeight: 0.94 });
 
-  const radiusInPhoto = BALL_ON_STAGE.radius / crop.width / LENS * screen.width;
-  const radiusOverMenu = screen.isPortrait ? screen.width * 0.29 : Math.min(screen.width * 0.17, screen.height * 0.33);
-  const { camera, spotOnScreen, magnified } = moveToward(stage, crop, BALL_ON_STAGE, {
-    zoom: radiusOverMenu / radiusInPhoto,
-    screenTarget: screen.isPortrait ? { x: 0, y: -0.235 } : { x: 0.265, y: -0.03 },
-    progress: comingForward,
-    sway,
-  });
-
   if (wallOpacity < 1) {
-    paint(stage, crop, { camera, opacity: roomArrives, captionShade: wordsShadeAt(position, STOP.stage) });
+    paint(stage, crop, {
+      camera: { x: -sway.x, y: -sway.y, z: mix(0, 0.12, comingForward) },
+      opacity: roomArrives,
+      captionShade: wordsShadeAt(position, STOP.stage),
+    });
   }
+
+  const onStage = {
+    x: toScreen((BALL_ON_STAGE.x - crop.centerX) / crop.width + sway.x),
+    y: toScreen((BALL_ON_STAGE.y - crop.centerY) / crop.height + sway.y),
+    radius: BALL_ON_STAGE.radius / crop.width / LENS * screen.width,
+  };
+  const overMenu = screen.isPortrait
+    ? { x: 0.5, y: 0.25, radius: screen.width * 0.29 }
+    : { x: 0.78, y: 0.468, radius: Math.min(screen.width * 0.17, screen.height * 0.33) };
 
   // On phones the ball sits above the menu, so it has to leave with the scroll to keep the words readable
   const scrolledAway = screen.isPortrait ? scrolledIntoMenu : 0;
   ball.draw({
-    x: spotOnScreen.x * screen.width,
-    y: spotOnScreen.y * screen.height - scrolledAway,
-    radius: radiusInPhoto * magnified,
+    x: mix(onStage.x, overMenu.x, comingForward) * screen.width,
+    y: mix(onStage.y, overMenu.y, comingForward) * screen.height - scrolledAway,
+    radius: onStage.radius * (overMenu.radius / onStage.radius) ** comingForward,
   }, {
     room: lounge ?? stage,
     pixelRatio: screen.pixelRatio,
-    ballVisible: roomArrives > 0.9,
+    visibility: roomArrives,
     wallOpacity,
     dotStrength: ramp([4.75, 5.2], position) * mix(0.55, 1, wallOpacity),
     dotsBehindMenu: screen.isPortrait ? 0.42 : 0.34,

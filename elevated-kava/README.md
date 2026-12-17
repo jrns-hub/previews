@@ -27,5 +27,12 @@ have an opening in them, like the glass in the door. The camera zooms into it wh
 
 Each photo comes in three files: `name.webp`, `name-small.webp` for phones, and `name-depth.webp`.
 
+The stage is the exception. The page shows `stage.webp`, and the walk uses `stage-empty.webp`, where the mirror ball has been
+painted out so a live one can hang in its place.
+
 If a photo is still loading, the plain picture shows in its place. `render-quality.js` lowers the resolution on slow
 machines and falls back to the still page only if that is not enough.
+
+## Credits
+
+Designed and built by Bearly Technical. Photos belong to the lounge and its guests, and murals to the artists who painted them.

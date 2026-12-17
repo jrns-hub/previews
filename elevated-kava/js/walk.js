@@ -26,6 +26,13 @@ const menu = document.querySelector('#menu');
 const toCamelCase = id => id.replace(/-(\w)/g, (_, letter) => letter.toUpperCase());
 const pageTop = element => element.getBoundingClientRect().top + scrollY;
 
+/** The page shows the photo as taken. The walk needs one without the ball, because it hangs a live one there. */
+function emptyStage() {
+  const image = new Image();
+  image.src = 'img/stage-empty.webp';
+  return image;
+}
+
 /** Adding the long scroll gaps makes the page taller. Keep whatever the reader was looking at where it was. */
 function switchToLiveLayout() {
   const distance = element => Math.abs(element.getBoundingClientRect().top);
@@ -134,8 +141,9 @@ export async function startWalk({ onGiveUp }) {
 
   // Until a scene is ready its plain photo stays on the page, so a slow or failed download never leaves a hole
   async function loadScene(scene) {
+    const image = scene.id === 'stage' ? emptyStage() : scene.querySelector('img');
     const relief = scene.id === 'dragon-stairs' ? SHALLOW_RELIEF : undefined;
-    photos[toCamelCase(scene.id)] = await photoLayer.load(scene.querySelector('img'), relief);
+    photos[toCamelCase(scene.id)] = await photoLayer.load(image, relief);
     scene.classList.add('ready');
   }
 

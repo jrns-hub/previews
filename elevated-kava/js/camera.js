@@ -15,6 +15,9 @@ const OPENING_FILLS_SCREEN = 0.6;
 /** Depth maps store 1 for the nearest thing and 0 for the farthest, spaced evenly in 1 / distance. */
 export const distanceFromDepth = depth => 1 / mix(1 / FARTHEST, 1, depth);
 
+/** From lens units around the middle to a 0 to 1 fraction of the screen. */
+export const toScreen = place => place / LENS + 0.5;
+
 /** The largest crop of a photo that fills the screen, aimed at a spot. `maxHeight` zooms in on tall photos. */
 export function cropToScreen(photo, screen, { aimX = 0.5, aimY = 0.5, maxHeight = 1 } = {}) {
   let width = Math.min(1, screen.aspect / photo.aspect);
@@ -30,16 +33,21 @@ export function cropToScreen(photo, screen, { aimX = 0.5, aimY = 0.5, maxHeight 
   };
 }
 
-/** Move in on one spot: as `progress` goes 0 to 1 it grows by `zoom` and slides to `screenTarget`. */
-export function moveToward(photo, crop, spot, { zoom, screenTarget, progress, sway }) {
-  const distance = photo.distanceAt(spot.x, spot.y);
-  const magnified = zoom ** progress;
-  const cameraZ = distance * (1 - 1 / magnified);
+/**
+ * Walk through an opening in a photo as `progress` goes 0 to 1.
+ * `window` is where the opening is on screen, for drawing the next room in it.
+ */
+export function walkThrough(photo, crop, opening, progress, sway) {
+  const halfWidth = opening.width / 2 / crop.width;
+  const halfHeight = opening.height / 2 / crop.height;
+  const magnified = (OPENING_FILLS_SCREEN / Math.min(halfWidth, halfHeight)) ** progress;
 
-  const startX = (spot.x - crop.centerX) / crop.width;
-  const startY = (spot.y - crop.centerY) / crop.height;
-  const x = mix(startX + sway.x, screenTarget.x, progress);
-  const y = mix(startY + sway.y, screenTarget.y, progress);
+  const distance = photo.distanceAt(opening.x, opening.y);
+  const cameraZ = distance * (1 - 1 / magnified);
+  const startX = (opening.x - crop.centerX) / crop.width;
+  const startY = (opening.y - crop.centerY) / crop.height;
+  const x = (startX + sway.x) * (1 - progress); // slides to the middle of the screen
+  const y = (startY + sway.y) * (1 - progress);
 
   return {
     camera: {
@@ -47,27 +55,9 @@ export function moveToward(photo, crop, spot, { zoom, screenTarget, progress, sw
       y: startY * distance - y * (distance - cameraZ),
       z: cameraZ,
     },
-    spotOnScreen: { x: x / LENS + 0.5, y: y / LENS + 0.5 },
-    magnified,
-  };
-}
-
-/** Walk through an opening in a photo. `window` is where the opening is on screen, for drawing the next room in it. */
-export function walkThrough(photo, crop, opening, progress, sway) {
-  const halfWidth = opening.width / 2 / crop.width;
-  const halfHeight = opening.height / 2 / crop.height;
-  const { camera, spotOnScreen, magnified } = moveToward(photo, crop, opening, {
-    zoom: OPENING_FILLS_SCREEN / Math.min(halfWidth, halfHeight),
-    screenTarget: { x: 0, y: 0 },
-    progress, sway,
-  });
-  const reachX = halfWidth * magnified / LENS;
-  const reachY = halfHeight * magnified / LENS;
-  return {
-    camera,
     window: {
-      left: spotOnScreen.x - reachX, top: spotOnScreen.y - reachY,
-      right: spotOnScreen.x + reachX, bottom: spotOnScreen.y + reachY,
+      left: toScreen(x - halfWidth * magnified), top: toScreen(y - halfHeight * magnified),
+      right: toScreen(x + halfWidth * magnified), bottom: toScreen(y + halfHeight * magnified),
     },
   };
 }

@@ -17,7 +17,7 @@ const float BLUR = 3.5;        // mipmap level of the reflected room
 
 uniform sampler2D room;
 uniform vec2 resolution, center;
-uniform float radius, spin, wallOpacity, dotStrength, dotsBehindMenu;
+uniform float radius, spin, wallOpacity, dotStrength, dotsBehindMenu, visibility;
 uniform vec3 lampColors[LAMPS];
 out vec4 color;
 
@@ -50,12 +50,14 @@ vec3 dotsOnWall(vec2 fromCenter) {
   vec3 toWall = normalize(vec3(fromCenter, -WALL_DISTANCE));
   vec3 light = vec3(0);
   for (int i = 0; i < LAMPS; i++) {
-    Tile tile = tileFacing(normalize(lampDirection(i) + toWall));
+    vec3 halfway = lampDirection(i) + toWall;
+    Tile tile = tileFacing(normalize(halfway));
     float brightness = random(tile.id);
     vec2 fromDot = tile.inside * vec2(1., 1.15) + (brightness - .5) * .12;
     float spot = 1. - smoothstep(.22, .40, length(fromDot));
-    float awayFromPoles = smoothstep(.5, .85, cos(tile.latitude)); // dots smear into streaks there
-    light += lampColors[i] * spot * awayFromPoles * mix(.25, 1., brightness);
+    float awayFromPoles = smoothstep(.5, .85, cos(tile.latitude));
+    float awayFromShadow = smoothstep(.45, 1., length(halfway)); // straight behind the ball, dots bunch into a fan
+    light += lampColors[i] * spot * awayFromPoles * awayFromShadow * mix(.25, 1., brightness);
   }
   return light * .62 / (1. + 1.5 * dot(fromCenter, fromCenter));
 }
@@ -89,11 +91,12 @@ void main() {
   float alpha = wallOpacity;
 
   if (radius > 0.) {
-    float cord = (1. - smoothstep(.6, 1.6, abs(fromBall.x))) * step(radius, fromBall.y);
-    seen = mix(seen, CORD, cord * wallOpacity);
+    float cord = (1. - smoothstep(.6, 1.6, abs(fromBall.x))) * step(radius, fromBall.y) * visibility;
+    seen = mix(seen, CORD, cord);
+    alpha = max(alpha, cord);
 
     vec2 onBall = fromBall / radius;
-    float inside = 1. - smoothstep(1. - 2. / radius, 1., length(onBall));
+    float inside = (1. - smoothstep(1. - 2. / radius, 1., length(onBall))) * visibility;
     if (inside > 0.) {
       vec3 normal = vec3(onBall, sqrt(max(0., 1. - dot(onBall, onBall))));
       seen = mix(seen, mirrors(normal), inside);
@@ -179,7 +182,7 @@ export class MirrorBall {
     this.#colors = this.#colors.map((value, i) => follow(value, this.#targetColors[i], elapsedMs, COLOR_FADE_MS, 0.004));
   }
 
-  draw(place, { room, pixelRatio, ballVisible, wallOpacity, dotStrength, dotsBehindMenu }) {
+  draw(place, { room, pixelRatio, visibility, wallOpacity, dotStrength, dotsBehindMenu }) {
     const gl = this.#gl;
     const { program, uniforms } = this.#shader;
     this.#place = place;
@@ -188,8 +191,9 @@ export class MirrorBall {
     gl.uniform1i(uniforms.room, 0);
     gl.uniform2f(uniforms.resolution, gl.canvas.width, gl.canvas.height);
     gl.uniform2f(uniforms.center, place.x * pixelRatio, gl.canvas.height - place.y * pixelRatio);
-    gl.uniform1f(uniforms.radius, ballVisible ? place.radius * pixelRatio : 0);
+    gl.uniform1f(uniforms.radius, place.radius * pixelRatio);
     gl.uniform1f(uniforms.spin, this.#angle % (2 * Math.PI));
+    gl.uniform1f(uniforms.visibility, visibility);
     gl.uniform1f(uniforms.wallOpacity, wallOpacity);
     gl.uniform1f(uniforms.dotStrength, dotStrength);
     gl.uniform1f(uniforms.dotsBehindMenu, dotsBehindMenu);

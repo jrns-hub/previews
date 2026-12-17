@@ -95,7 +95,7 @@ footer p { max-width: 68ch; margin: 0 0 .7rem; }
   body { font-size: 1.0625rem; }
   header { padding-top: .9rem; }
   #mode { position: absolute; right: var(--edge); top: .8rem; }
-  nav { gap: 0 1.1rem; font-size: .9375rem; }
+  nav { flex-basis: 100%; gap: 0 1.1rem; font-size: .9375rem; }
   .cookbook { display: block; }
   .r, .all { margin-top: 4rem; }
   .r figure { margin-inline: calc(-1 * var(--edge)); aspect-ratio: 1 / 1.08; }

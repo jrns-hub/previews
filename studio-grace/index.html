@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio Grace</title>
+<meta name="claude:search" content="A landing site for Studio Grace activation sessions that you enter like a living brain: press and hold to grow a slow Lichtenberg figure of light in dark glass, then scroll to travel down glowing neurons through fading memories that hold each part of the offer. Scrolling down follows the session, scrolling up follows the practical details, and a hidden golden thread leads somewhere private. Deep plum dark, fuchsia, violet and gold light, high contrast serif type.">
+<meta name="description" content="Studio Grace activation sessions in downtown Asheville: a two hour collaborative creative session, part creative strategy, part coaching, part producing, and a little bit of magic.">
+<meta property="og:title" content="Studio Grace | Activation sessions in Asheville">
+<meta property="og:description" content="A collaborative creative experience dedicated entirely to you and your vision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Hanken+Grotesk:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#09070c;--ink:#f6eff8;--soft:#e9def0;--mute:#ab9fb7;--fu:#ff5cb8;--vi:#a77bff;--gold:#f2c35b;--line:rgba(255,255,255,.12);--disp:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--mark:Italiana,"Didot",Georgia,serif;--sans:"Hanken Grotesk","Helvetica Neue",system-ui,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.62 var(--sans);font-weight:300;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+#vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(115% 85% at 50% 50%,transparent 50%,rgba(4,2,7,.78) 100%)}
+body.nogl #gl,body.nogl #vig,body.nogl #stage{display:none}
+body.nogl{background:radial-gradient(80% 60% at 50% 35%,#2a1131 0%,#09070c 75%)}
+</style>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="vig"></div>
+
+<style>
+.top{position:fixed;left:0;right:0;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(16px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left));pointer-events:none}
+.top>*{pointer-events:auto}
+.mark{background:none;border:0;padding:4px 0;font:400 30px/1 var(--mark);letter-spacing:.04em;color:var(--ink)}
+.right{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 22px;border-radius:99px;border:1px solid transparent;font:500 15px/1.2 var(--sans);letter-spacing:.01em;text-decoration:none;transition:box-shadow .3s,background .2s,border-color .2s}
+.gold{background:var(--gold);color:#1d1306}
+.gold:hover{box-shadow:0 0 30px rgba(242,195,91,.55)}
+.ghost{background:rgba(14,10,19,.5);border-color:var(--line);color:var(--ink)}
+.ghost:hover{border-color:rgba(255,92,184,.6)}
+.txt{background:none;border:0;min-height:44px;padding:8px 10px;font-size:15px;color:var(--soft)}
+.txt:hover{color:var(--ink)}
+@media (max-width:560px){.mark{font-size:25px}.top .btn{padding:9px 16px;font-size:14px}.txt{padding:8px 6px}}
+</style>
+<header class="top">
+  <button class="mark" data-act="home" aria-label="Studio Grace, back to the beginning">Studio Grace</button>
+  <div class="right">
+    <button class="txt" data-act="read">Read</button>
+    <button class="btn gold" data-act="request">Request a session</button>
+  </div>
+</header>
+
+<style>
+#stage{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#welcome{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,92vw);text-align:center;transition:opacity .5s}
+#welcome .wk{margin:0 0 18px;font:italic 400 18px/1 var(--disp);color:var(--gold)}
+#welcome h1{margin:0;font:italic 400 clamp(60px,11vw,128px)/.92 var(--disp);letter-spacing:-.02em;text-shadow:0 0 50px rgba(255,92,184,.35)}
+#welcome .wl{display:inline-flex;align-items:center;gap:12px;margin:34px 0 0;font-size:15px;letter-spacing:.02em;color:var(--soft)}
+#welcome .wl i{position:relative;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 16px var(--gold)}
+#welcome .wl i::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid rgba(242,195,91,.7);animation:halo 2.4s ease-out infinite}
+@keyframes halo{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.9);opacity:0}}
+#ring{position:absolute;left:0;top:0;width:96px;height:96px;margin:-48px 0 0 -48px;opacity:0;transition:opacity .25s}
+#ring circle{fill:none;stroke-width:2}
+#ring .bg{stroke:rgba(255,255,255,.14)}
+#ring .fg{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:251.3;stroke-dashoffset:251.3;transform:rotate(-90deg);transform-origin:48px 48px;filter:drop-shadow(0 0 6px rgba(242,195,91,.8))}
+#choices{position:absolute;inset:0;opacity:0;transition:opacity 1s}
+#choices.on{opacity:1}
+#choices .c{position:absolute;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+#choices .up{top:max(96px,14vh)}
+#choices .down{bottom:max(40px,10vh)}
+#choices b{font:italic 400 clamp(26px,3.4vw,36px)/1 var(--disp);color:var(--ink)}
+#choices span{font-size:14px;color:var(--mute)}
+#choices svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.4;animation:bob 2.2s ease-in-out infinite}
+#choices .up svg{animation-name:bobup}
+@keyframes bob{50%{transform:translateY(5px)}}
+@keyframes bobup{50%{transform:translateY(-5px)}}
+#choices .mid{top:50%;transform:translate(-50%,-50%);font:italic 400 clamp(22px,2.6vw,28px)/1.2 var(--disp);color:var(--soft);text-shadow:0 0 30px rgba(9,7,12,.9)}
+</style>
+<div id="stage">
+  <div id="mems"></div>
+  <div id="welcome">
+    <p class="wk">Studio Grace</p>
+    <h1>Welcome in.</h1>
+    <p class="wl"><i></i><span id="holdTxt">Press and hold to begin</span></p>
+  </div>
+  <div id="choices" aria-hidden="true">
+    <div class="c up"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg><b>The details</b><span class="sw">scroll up</span></div>
+    <div class="c mid">Make yourself at home.</div>
+    <div class="c down"><b>The session</b><span class="sw">scroll down</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
+  </div>
+  <svg id="ring" viewBox="0 0 96 96" aria-hidden="true"><circle class="bg" cx="48" cy="48" r="40"/><circle class="fg" cx="48" cy="48" r="40"/></svg>
+</div>
+
+<style>
+/* memories: content floating in the dark, scaled by depth */
+.mem{position:absolute;left:0;top:0;width:min(640px,90vw);opacity:0;pointer-events:none;will-change:transform,opacity;transform-origin:50% 50%}
+.mem.live{pointer-events:auto}
+.mi{padding:52px 64px;max-height:72vh;overflow-y:auto;scrollbar-width:none;text-align:center;background:radial-gradient(ellipse closest-side at 50% 50%,rgba(8,5,11,.9) 0%,rgba(8,5,11,.78) 62%,rgba(8,5,11,0) 100%)}
+.mi::-webkit-scrollbar{display:none}
+.k{margin:0 0 12px;font:italic 400 17px/1.3 var(--disp);color:var(--gold)}
+.gold-path .k{color:#ffe2a0}
+.sec h2,.mi h2{margin:0 auto 20px;max-width:15em;font:italic 400 clamp(34px,5vw,54px)/1.04 var(--disp);letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.sec p,.mi p{margin:0 auto 14px;max-width:34em;color:var(--soft)}
+.mi p.big,.sec p.big{font:italic 400 clamp(28px,3.8vw,40px)/1.15 var(--disp);color:var(--ink)}
+.mi ul,.sec ul{list-style:none;margin:6px auto 14px;padding:0;max-width:33em;text-align:left}
+.mi li,.sec li{position:relative;padding:0 0 11px 26px;color:var(--soft);font-size:16px;line-height:1.55}
+.mi li::before,.sec li::before{content:"";position:absolute;left:5px;top:.6em;width:6px;height:6px;transform:rotate(45deg);background:var(--fu);box-shadow:0 0 10px var(--fu)}
+.gold-path li::before{background:var(--gold);box-shadow:0 0 10px var(--gold)}
+blockquote{margin:4px auto 18px;max-width:22em;font:italic 400 clamp(22px,2.6vw,28px)/1.32 var(--disp);color:#fbe9f6}
+.fact{display:flex;flex-direction:column;align-items:center;margin:6px 0 16px}
+.fact b{font:400 clamp(58px,9vw,96px)/1 var(--disp);color:var(--gold);text-shadow:0 0 34px rgba(242,195,91,.45)}
+.fact span{margin-top:6px;color:var(--mute);font-size:15px}
+.code{display:inline-block;padding:9px 18px;border:1px solid rgba(255,92,184,.55);border-radius:99px;color:#ffd6ee;font-size:15px}
+.code strong{color:var(--ink);font-weight:600;letter-spacing:.08em}
+.spots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:30em;margin:6px auto 16px}
+.spots span{padding:10px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 6px}
+.mail{font-size:14px;color:var(--mute)}
+.reveal{font:italic 400 26px/1.2 var(--disp);color:var(--gold)}
+dl{margin:0 auto;max-width:32em;text-align:left}
+dt{font:italic 400 22px/1.25 var(--disp);margin:16px 0 4px;color:var(--ink)}
+dd{margin:0;color:var(--soft);font-size:16px}
+@media (max-width:600px){.mi{padding:40px 26px}.mi li,dd{font-size:15px}.mi p{font-size:16px}}
+</style>
+
+<style>
+#spine{position:fixed;right:max(16px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;align-items:flex-end;gap:2px;opacity:0;pointer-events:none;transition:opacity 1s}
+#spine.on{opacity:1;pointer-events:auto}
+#spine .lab{margin:6px 0;font:italic 400 14px/1 var(--disp);color:var(--mute)}
+#spine button{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:10px;width:auto;min-height:26px;padding:0 4px;border:0;background:none}
+#spine button i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.28);transition:background .3s,box-shadow .3s,transform .3s}
+#spine button.seed i{width:11px;height:11px;background:rgba(255,92,184,.6)}
+#spine button.now i{background:var(--gold);box-shadow:0 0 12px var(--gold);transform:scale(1.4)}
+#spine button span{font-size:13px;color:var(--soft);opacity:0;transform:translateX(6px);transition:opacity .25s,transform .25s;white-space:nowrap}
+#spine button:hover span,#spine button:focus-visible span{opacity:1;transform:none}
+@media (max-width:600px){#spine .lab{display:none}#spine button{min-height:22px}}
+</style>
+<nav id="spine" aria-label="Places in the site"></nav>
+
+<style>
+#read{position:fixed;inset:0;z-index:7;overflow-y:auto;touch-action:pan-y;-webkit-user-select:text;user-select:text;background:rgba(8,5,11,.93);opacity:0;pointer-events:none;transition:opacity .5s}
+#read.open{opacity:1;pointer-events:auto}
+#read .wrap{max-width:720px;margin:0 auto;padding:120px max(22px,env(safe-area-inset-right)) 90px max(22px,env(safe-area-inset-left));text-align:center}
+#read h1{margin:0 0 8px;font:400 clamp(48px,8vw,80px)/1 var(--mark);letter-spacing:.03em}
+#read .group{margin:70px 0 0;font:italic 400 20px/1 var(--disp);color:var(--fu)}
+#read .sec{padding:38px 0;border-bottom:1px solid var(--line)}
+#read .sec.gold-path{display:none}
+#read.egg .sec.gold-path{display:block}
+#readClose{position:fixed;top:max(16px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right));z-index:8}
+#read .door{margin-top:46px;color:var(--mute);font-size:15px}
+#read .door button{background:none;border:0;color:var(--gold);text-decoration:underline;min-height:44px}
+#read footer{margin-top:24px;color:var(--mute);font-size:14px}
+body.nogl #readClose{display:none}
+</style>
+<main id="read" aria-label="Studio Grace, the whole page">
+  <button class="btn ghost" id="readClose" data-act="unread">Back inside</button>
+  <div class="wrap">
+  <h1>Studio Grace</h1>
+  <p class="mail">An independent hospitality arts and design house in Asheville, North Carolina</p>
+
+  <p class="group">The session</p>
+
+  <section class="sec" data-mem="activation">
+    <p class="k">The activation session</p>
+    <h2>What is an activation session?</h2>
+    <p>A collaborative creative experience dedicated entirely to you and your vision. Part creative strategy, part coaching, part producing, and a little bit of magic.</p>
+    <p>There is an element of improv to each session. We follow the threads of your ideas, make space for what wants to emerge, and take inspired action together in real time.</p>
+    <p>The intention is for you to leave with greater clarity, tangible progress, a remembrance of your own unique gifts, and a renewed excitement for bringing your dream, project, business, service, or offering into the world.</p>
+  </section>
+
+  <section class="sec" data-mem="who">
+    <p class="k">Who it's for</p>
+    <p class="big">Overwhelmed creatives, professionals, and entrepreneurs.</p>
+  </section>
+
+  <section class="sec" data-mem="get">
+    <p class="k">What you get</p>
+    <h2>A collection of possibilities, not a prescribed agenda.</h2>
+    <p>There is an element of improv to each activation session. We follow the threads, see what wants to be explored, and go where we need to go. Each session is created in real time, with the intention of helping you remember your own unique power and what you can do with it, and everyone is different!</p>
+  </section>
+
+  <section class="sec" data-mem="clarity">
+    <p class="k">What you get</p>
+    <h2>Clarity</h2>
+    <ul>
+      <li>A walk in your project through all the winding pathways, with a chance for presence, witnessing, assessment, and action notes.</li>
+      <li>An invigorating whiteboard session where we can map out everything going on in your head, heart and beyond!</li>
+      <li>An opportunity to get everything out, and see what are truly the top priorities.</li>
+      <li>A reality check about timelines, as a timeline of your goals will likely begin to take shape on the board.</li>
+      <li>And then a reminder that time is what we make of it, and you can go as fast as your belief systems allow you to.</li>
+    </ul>
+  </section>
+
+  <section class="sec" data-mem="momentum">
+    <p class="k">What you get</p>
+    <h2>Momentum</h2>
+    <ul>
+      <li>Body doubling on annoying, looming tasks that seem excruciating to execute but actually only take five minutes.</li>
+      <li>A clear to-do list upon leaving that you're excited about! We can also knock things off your list right there in the session.</li>
+    </ul>
+  </section>
+
+  <section class="sec" data-mem="creation">
+    <p class="k">What you get</p>
+    <h2>Creation</h2>
+    <ul>
+      <li>Flash graphic design, plus a social media or website audit and improvement. We can make you a cute Insta profile image and write a platform appropriate bio, based on a short interview beforehand.</li>
+      <li>Copy ghostwritten on the spot for your newsletter, introductory post, or special occasion posts. You are right there. This is flash creation, and you're an important part of it.</li>
+      <li>Photo sessions in front of the beautiful red and white Switchyards quilt. Red is a great color for creativity!</li>
+      <li>An overarching remembrance of GX (guest experience). Who is looking for your service, and what is their experience like at each touchpoint? Every single one.</li>
+      <li>A reframe of "social media marketing" as the quantum field: simply your offering to the world, so the people looking for you can find you. Together we can explore ways to offer your gift with grace, joy, and ease.</li>
+      <li>You can keep anything we make together.</li>
+    </ul>
+  </section>
+
+  <section class="sec" data-mem="feeling">
+    <p class="k">What you get</p>
+    <h2>Feeling</h2>
+    <ul>
+      <li>An invitation to see how things feel in your body as we put them on the whiteboard.</li>
+      <li>A chance to remember why you started and why you want to keep going.</li>
+      <li>Positive coaching to remember all you've already accomplished! You're likely already doing a fabulous job and have a lot to be proud of.</li>
+      <li>A chance to feel excited, happy, and inspired about your business or project. It is intended to be fun as well!</li>
+      <li>Complimentary freshly ground and brewed coffee, a selection of hot teas with honey, and a cookie.</li>
+    </ul>
+  </section>
+
+  <section class="sec" data-mem="bring">
+    <p class="k">Before you come</p>
+    <h2>Bring nothing but yourself.</h2>
+    <p>Or whatever you care to reference. Some people prepare their own document to help them remember what they'd like to refer to. You can bring your laptop, and there are pencils and paper in the room too. You can record the session if you'd like.</p>
+    <p>All activation sessions begin with a simple, short meditation and end with the co-creation of a to-do list with the highest priorities at the top.</p>
+  </section>
+
+  <section class="sec" data-mem="closing">
+    <p class="k">In the purest sense of the word</p>
+    <blockquote>Not that I am activating anything for you, but that through presence, witnessing, and creation together, you leave feeling activated in your own dream.</blockquote>
+    <p>Excited about what you're creating, why you're creating it, and what comes next.</p>
+    <div class="acts"><button class="btn gold" data-act="request">Request a session</button><button class="btn ghost" data-act="other">Take the other path</button></div>
+  </section>
+
+  <p class="group">The details</p>
+
+  <section class="sec" data-mem="studio">
+    <p class="k">Studio Grace</p>
+    <h2>An independent hospitality arts and design house</h2>
+    <p>Devoted to original creative works, meaningful collaboration, and cultivating the clarity, insight, and inspiration that help others bring their visions to life.</p>
+  </section>
+
+  <section class="sec" data-mem="where">
+    <p class="k">Where and how long</p>
+    <div class="fact"><b>120</b><span>minutes max</span></div>
+    <p>Sessions can be fast paced, so we can cover a lot of ground. They take place in a private meeting room in downtown Asheville at the bottom of Coxe Ave, where there is usually free street parking. The Ironhorse Parking Garage ($3 an hour) is within walking distance.</p>
+    <p>You're invited to come ten minutes early to settle in and get a coffee, so we can fully maximize the 120 minutes.</p>
+  </section>
+
+  <section class="sec" data-mem="price">
+    <p class="k">The investment</p>
+    <div class="fact"><b>$150</b><span>for the two hour session</span></div>
+    <p class="code">Use code <strong>ACTIVATE</strong> for $50 off!</p>
+    <p style="margin-top:16px">You are also able to keep anything we create together.</p>
+  </section>
+
+  <section class="sec" data-mem="book">
+    <p class="k">Book a session</p>
+    <h2>How can I schedule one?</h2>
+    <p>Fill out the one question request form, or send an email to claim a spot, and we will return correspondence accordingly.</p>
+    <div class="spots"><span>Wednesday morning</span><span>Wednesday afternoon or evening</span><span>Thursday morning</span><span>Thursday afternoon or evening</span></div>
+    <p>Special accommodations can be made upon request, for example if you'd like to meet on a Sunday.</p>
+    <div class="acts">
+      <button class="btn gold" data-act="request">Fill out the request form (it's one question)</button>
+      <a class="btn ghost" data-k="email" href="mailto:studiograce@protonmail.com">Email Studio Grace</a>
+      <a class="btn ghost hide" data-k="whatsapp" href="#">WhatsApp to chat, then schedule</a>
+    </div>
+    <p class="mail">studiograce@protonmail.com</p>
+  </section>
+
+  <section class="sec" data-mem="faq">
+    <p class="k">Follow ups and paying</p>
+    <dl>
+      <dt>Can I book follow ups to continue this work?</dt>
+      <dd>Yes! Follow up sessions are a slightly discounted $120 for two hours.</dd>
+      <dt>Are there smaller, digital sessions?</dt>
+      <dd>Yes. A quick 30 to 40 minute inspiration or activation session on Zoom is $50. We dive right in, and a follow up email is included. These are promptly scheduled over phone or email to best fit your schedule.</dd>
+      <dt>How can I pay you?</dt>
+      <dd>Venmo, a written check, or cold hard cash.</dd>
+      <dt>When do I pay you?</dt>
+      <dd>Room sessions can be paid before scheduling, or directly after our session and before leaving. Digital sessions are paid before the Zoom invite is sent.</dd>
+    </dl>
+  </section>
+
+  <section class="sec" data-mem="more">
+    <p class="k">What else Studio Grace does</p>
+    <p>Studio Grace produces original writings, photography, poetry, and digital art, offers private GX audits for businesses, and engages in select partnerships as a fractional creative producer.</p>
+    <div class="acts">
+      <a class="btn ghost" data-k="linkedin" href="#">LinkedIn</a>
+      <a class="btn ghost" data-k="substack" href="#">Substack</a>
+      <a class="btn ghost" data-k="instagram" href="#">Instagram</a>
+    </div>
+    <div class="acts"><button class="btn gold" data-act="request">Request a session</button><button class="btn ghost" data-act="other">Take the other path</button></div>
+  </section>
+
+  <section class="sec gold-path" data-mem="gx1">
+    <p class="k">The golden thread</p>
+    <h2>"I want to hire you to do a private GX audit of my place of business, products, or service."</h2>
+  </section>
+
+  <section class="sec gold-path" data-mem="gx2">
+    <p class="k">A private GX audit</p>
+    <h2>Bittersweet feedback with big ROI.</h2>
+    <p>A super juicy, exclusive service with limited offerings. White glove and highly private.</p>
+    <div class="fact"><b>$500 to $900</b><span>packages</span></div>
+    <p>For brick and mortar places like restaurants and hotels, we recommend at least three visits.</p>
+  </section>
+
+  <section class="sec gold-path" data-mem="gx3">
+    <p class="k">If you're serious</p>
+    <h2>Let's see if we're a fit.</h2>
+    <p>The first order of business will be an efficient 10 minute Zoom consult to make sure we are a fit.</p>
+    <div class="acts">
+      <a class="btn gold" data-k="email" href="mailto:studiograce@protonmail.com?subject=Private%20GX%20audit">Email Carolyn</a>
+      <button class="btn ghost" data-act="reveal">Reveal my personal number</button>
+      <a class="btn ghost" data-k="linkedinPersonal" href="#">Carolyn on LinkedIn</a>
+    </div>
+    <p class="reveal hide" data-reveal></p>
+    <p class="mail">studiograce@protonmail.com</p>
+  </section>
+
+  <div class="door">Some say there is a golden thread hidden inside. <button id="doorBtn">Or just open it</button></div>
+  <footer>Studio Grace &middot; Asheville, North Carolina &middot; studiograce@protonmail.com</footer>
+  </div>
+</main>
+
+<style>
+#modal{position:fixed;inset:0;z-index:9;display:grid;place-items:center;padding:16px;background:rgba(5,3,8,.72);opacity:0;pointer-events:none;transition:opacity .35s;touch-action:pan-y;-webkit-user-select:text;user-select:text}
+#modal.open{opacity:1;pointer-events:auto}
+#modal .box{position:relative;width:min(520px,100%);max-height:100%;overflow-y:auto;border-radius:26px;padding:34px 28px 26px;background:#140f1a;border:1px solid var(--line);box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 70px rgba(255,92,184,.12)}
+#modal h2{margin:0 44px 6px 0;font:italic 400 40px/1.05 var(--disp)}
+#modal p{margin:0 0 18px;color:var(--mute)}
+#modal label{display:block;margin:0 0 6px;font-size:14px;color:var(--soft)}
+#modal input[type=text],#modal input[type=email],#modal textarea{width:100%;margin:0 0 16px;padding:12px 14px;font:16px/1.4 var(--sans);color:var(--ink);background:#0c0910;border:1px solid var(--line);border-radius:12px}
+#modal textarea{min-height:110px;resize:vertical}
+#modal input:focus,#modal textarea:focus{border-color:rgba(242,195,91,.7);outline:none}
+#modal .q{font:italic 400 26px/1.2 var(--disp);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;border:0}
+.chips legend{margin-bottom:8px;font-size:14px;color:var(--soft)}
+.chips label{margin:0!important;display:inline-flex!important;align-items:center;min-height:40px;padding:7px 13px;border-radius:99px;border:1px solid var(--line);font-size:14px!important;cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label:has(input:checked){background:var(--gold);border-color:var(--gold);color:#1d1306}
+.chips label:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+#mClose{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:22px}
+#done{display:none}
+#modal.sent #reqForm{display:none}
+#modal.sent #done{display:block}
+#done pre{white-space:pre-wrap;font:14px/1.5 var(--sans);background:#0c0910;border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--soft)}
+</style>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="box">
+    <button id="mClose" aria-label="Close">&times;</button>
+    <form id="reqForm">
+      <h2 id="mTitle">Request a session</h2>
+      <p>It's one question. We will return correspondence accordingly.</p>
+      <label for="rq-q" class="q">What would you like to activate?</label>
+      <textarea id="rq-q" name="question" required placeholder="Your dream, project, business, service, or offering"></textarea>
+      <label for="rq-name">Your name</label>
+      <input type="text" id="rq-name" name="name" autocomplete="name" required>
+      <label for="rq-email">Your email, so we can reply</label>
+      <input type="email" id="rq-email" name="email" autocomplete="email" required>
+      <fieldset class="chips"><legend>Best time (optional)</legend>
+        <label><input type="radio" name="spot" id="rq-t1" value="Wednesday morning"><span>Wed morning</span></label>
+        <label><input type="radio" name="spot" id="rq-t2" value="Wednesday afternoon or evening"><span>Wed afternoon or evening</span></label>
+        <label><input type="radio" name="spot" id="rq-t3" value="Thursday morning"><span>Thu morning</span></label>
+        <label><input type="radio" name="spot" id="rq-t4" value="Thursday afternoon or evening"><span>Thu afternoon or evening</span></label>
+        <label><input type="radio" name="spot" id="rq-t5" value="Something else (Zoom, or another day)"><span>Something else</span></label>
+      </fieldset>
+      <button class="btn gold" type="submit" style="width:100%">Send my request</button>
+      <p style="margin:14px 0 0;font-size:14px">Have the code ACTIVATE? Mention it and take $50 off.</p>
+    </form>
+    <div id="done">
+      <h2>Almost there</h2>
+      <p id="doneMsg">Your note is ready. Open it in your email app, or copy it and send it to studiograce@protonmail.com.</p>
+      <pre id="doneText"></pre>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
+        <a class="btn gold" id="doneMail" href="#">Open in my email</a>
+        <button class="btn ghost" id="doneCopy" type="button">Copy the note</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/MaskPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+
+<script>
+{
+/* ============ Carolyn's details: fill these in ============ */
+const CONFIG = {
+  email: 'studiograce@protonmail.com',
+  phone: '',            // her personal number for the GX "reveal" button, e.g. '828 555 0123'
+  whatsapp: '',         // digits only with country code, e.g. '18285550123'
+  linkedin: '',         // Studio Grace LinkedIn URL
+  linkedinPersonal: '', // Carolyn's personal LinkedIn URL
+  substack: '',
+  instagram: '',
+  formEndpoint: ''      // Web3Forms or Formspree URL. Empty = the form builds a ready email instead
+};
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const body = document.body, readEl = $('#read'), modal = $('#modal');
+const coarse = matchMedia('(pointer: coarse)').matches;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+$$('[data-k]').forEach(a => {
+  const k = a.dataset.k, v = CONFIG[k];
+  if (k === 'email') return;
+  if (k === 'whatsapp') { if (v) { a.href = 'https://wa.me/' + v.replace(/\D/g, ''); a.classList.remove('hide'); } return; }
+  if (v) a.href = v; else { a.title = 'Link coming soon'; a.style.opacity = '.5'; }
+});
+
+const SECTIONS = {};
+$$('#read [data-mem]').forEach(s => SECTIONS[s.dataset.mem] = s);
+
+function openRead(egg) { readEl.classList.add('open'); if (egg) { readEl.classList.add('egg'); SECTIONS.gx1.scrollIntoView({behavior: 'smooth'}); } }
+function closeRead() { readEl.classList.remove('open'); }
+$('#doorBtn').onclick = () => { readEl.classList.add('egg'); SECTIONS.gx1.scrollIntoView({behavior: 'smooth'}); };
+
+function openModal() { modal.classList.remove('sent'); modal.classList.add('open'); setTimeout(() => $('#rq-q').focus(), 60); }
+function closeModal() { modal.classList.remove('open'); }
+$('#mClose').onclick = closeModal;
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+
+$('#reqForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const q = $('#rq-q').value.trim(), n = $('#rq-name').value.trim(), m = $('#rq-email').value.trim();
+  const spot = (document.querySelector('input[name=spot]:checked') || {}).value || 'Not picked yet';
+  const text = `What I'd like to activate:\n${q}\n\nName: ${n}\nEmail: ${m}\nBest time: ${spot}`;
+  if (CONFIG.formEndpoint) {
+    try {
+      const r = await fetch(CONFIG.formEndpoint, {method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify({subject: 'Activation session request', name: n, email: m, question: q, spot})});
+      if (!r.ok) throw 0;
+      $('#done h2').textContent = 'Thank you';
+      $('#doneMsg').textContent = 'Your request is in. Studio Grace will be in touch soon.';
+      $('#doneText').textContent = text; $('#doneMail').classList.add('hide');
+      modal.classList.add('sent'); e.target.reset(); return;
+    } catch (_) {}
+  }
+  $('#doneText').textContent = text;
+  $('#doneMail').href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('Activation session request') + '&body=' + encodeURIComponent(text);
+  modal.classList.add('sent'); e.target.reset();
+});
+$('#doneCopy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('#doneText').textContent); $('#doneCopy').textContent = 'Copied'; }
+  catch (_) { $('#doneCopy').textContent = 'Select the text above to copy'; }
+};
+
+/* actions shared by the page, the memories and the reading view */
+let goHome = () => closeRead(), goOther = () => {};
+document.addEventListener('click', e => {
+  if (e.target.closest('a[href="#"]')) e.preventDefault();
+  const act = e.target.closest('[data-act]'); if (!act) return;
+  const a = act.dataset.act;
+  if (a === 'request') openModal();
+  if (a === 'read') openRead(false);
+  if (a === 'unread') closeRead();
+  if (a === 'home') { closeRead(); goHome(); }
+  if (a === 'other') { closeRead(); goOther(); }
+  if (a === 'reveal') {
+    const box = act.closest('.mi,[data-mem]').querySelector('[data-reveal]');
+    box.classList.remove('hide');
+    box.innerHTML = CONFIG.phone
+      ? `<a href="tel:${CONFIG.phone.replace(/[^\d+]/g, '')}">${CONFIG.phone.replace(/[<>&"]/g, '')}</a>`
+      : 'Email studiograce@protonmail.com and mention the GX audit.';
+    act.classList.add('hide');
+  }
+});
+addEventListener('keydown', e => { if (e.key === 'Escape') { if (modal.classList.contains('open')) closeModal(); else closeRead(); } });
+
+try {
+  if (!window.THREE || !THREE.EffectComposer || !THREE.UnrealBloomPass) throw new Error('three missing');
+  initGL();
+} catch (err) {
+  console.warn('Showing the plain page', err);
+  body.classList.add('nogl'); readEl.classList.add('open');
+}
+
+function initGL() {
+  const canvas = $('#gl');
+  const renderer = new THREE.WebGLRenderer({canvas, antialias: false, powerPreference: 'high-performance'});
+  const DPR = Math.min(devicePixelRatio || 1, coarse ? 1.5 : 2);
+  renderer.setPixelRatio(DPR); renderer.setClearColor(0x09070c, 1);
+  const scene = new THREE.Scene();
+  const FOV = 62, TAN = Math.tan(FOV * Math.PI / 360);
+  const camera = new THREE.PerspectiveCamera(FOV, 1, 0.05, 1600);
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const dens = coarse ? 0.6 : 1;
+
+  /* three neurons: A = the session (scroll down), B = the details (scroll up), G = the golden thread */
+  const PATHS = {
+    A: {pts: [[0,0,0],[0,-0.5,-14],[3,-6,-45],[-4,-14,-80],[6,-20,-115],[12,-24,-150],[4,-30,-185],[-8,-34,-220],[-4,-40,-255],[8,-44,-290],[10,-46,-330],[6,-47,-370]],
+        mem: ['activation','who','get','clarity','momentum','creation','feeling','bring','closing']},
+    B: {pts: [[0,0,0],[0,0.5,-14],[-5,6,-45],[-12,14,-78],[-6,22,-112],[4,26,-146],[0,32,-180],[-10,36,-214],[-14,38,-248],[-12,39,-285]],
+        mem: ['studio','where','price','book','faq','more']},
+    G: {pts: [[0,0,0],[1.5,-0.6,-8],[8,-2,-35],[16,-1,-65],[20,2,-95],[18,4,-125],[16,5,-160]],
+        mem: ['gx1','gx2','gx3']}
+  };
+  const MEM0 = 30, GAP = 22, READ = 9;
+  const at = (p, d) => p.curve.getPointAt(Math.min(1, Math.max(0, d / p.len)));
+  const MEMS = [];
+  for (const k in PATHS) {
+    const p = PATHS[k];
+    p.curve = new THREE.CatmullRomCurve3(p.pts.map(a => V(...a)), false, 'centripetal');
+    p.len = p.curve.getLength();
+    p.mem.forEach((id, i) => { const d = MEM0 + i * GAP; MEMS.push({id, path: k, d, pos: at(p, d)}); });
+    p.end = MEM0 + (p.mem.length - 1) * GAP - READ;
+  }
+  const S = V(0, 0, -14);
+
+  /* Lichtenberg growth in 3D: midpoint displaced bolts that branch into dendrites */
+  function Tree(seed, density) {
+    const R = rng(seed), A = [], B = [], T = [], D = [];
+    const PB = [0.12, 0.24, 0.26, 0.18, 0], MAXL = [0, 22, 9, 4, 1.8];
+    const up = V(0, 1, 0), side = V(1, 0, 0);
+    const perp = d => { const p1 = new THREE.Vector3().crossVectors(d, Math.abs(d.y) < 0.9 ? up : side).normalize(); return [p1, new THREE.Vector3().crossVectors(d, p1).normalize()]; };
+    function disp(a, b, rough) {
+      let pts = [a.clone(), b.clone()];
+      const lv = Math.max(1, Math.ceil(Math.log2(a.distanceTo(b) / 0.9)));
+      for (let l = 0; l < lv; l++) {
+        const np = [pts[0]];
+        for (let i = 1; i < pts.length; i++) {
+          const p = pts[i - 1], q = pts[i], d = q.clone().sub(p), sl = d.length() || 1e-3;
+          d.divideScalar(sl); const [p1, p2] = perp(d);
+          np.push(p.clone().add(q).multiplyScalar(0.5).addScaledVector(p1, (R() - 0.5) * 2 * sl * rough).addScaledVector(p2, (R() - 0.5) * 2 * sl * rough), q);
+        }
+        pts = np;
+      }
+      return pts;
+    }
+    function bolt(a, b, depth, t0, rough0, noBranch) {
+      const pts = disp(a, b, depth === 0 ? (rough0 || 0.07) : 0.24), len = a.distanceTo(b);
+      let t = t0;
+      for (let i = 1; i < pts.length; i++) {
+        const p = pts[i - 1], q = pts[i], sl = p.distanceTo(q) || 1e-3;
+        A.push(p.x, p.y, p.z); B.push(q.x, q.y, q.z); T.push(t, t + sl); D.push(depth, R());
+        t += sl;
+        if (!noBranch && depth < 4 && i < pts.length - 1 && R() < PB[depth] * density) {
+          const d = q.clone().sub(p).divideScalar(sl), [p1, p2] = perp(d), th = R() * Math.PI * 2;
+          const pp = p1.clone().multiplyScalar(Math.cos(th)).addScaledVector(p2, Math.sin(th));
+          const ang = 0.35 + R() * 0.8;
+          const nd = d.clone().multiplyScalar(Math.cos(ang)).addScaledVector(pp, Math.sin(ang));
+          const bl = depth === 0 ? MAXL[1] * (0.3 + R() * 0.7) : Math.min(MAXL[depth + 1], len * (0.25 + R() * 0.45));
+          bolt(q, q.clone().addScaledVector(nd, bl), depth + 1, t);
+        }
+      }
+      return t;
+    }
+    const unit = () => { const u = R() * 2 - 1, th = R() * Math.PI * 2, s = Math.sqrt(1 - u * u); return V(s * Math.cos(th), s * Math.sin(th), u); };
+    const out = () => { let maxT = 0; for (let i = 1; i < T.length; i += 2) maxT = Math.max(maxT, T[i]); return {A, B, T, D, maxT, count: A.length / 3}; };
+    return {bolt, unit, R, out};
+  }
+
+  function pathTree(k, seed) {
+    const p = PATHS[k], tr = Tree(seed, dens), start = k === 'G' ? 4 : 14, tAt = [[start, 0]];
+    const strand = (d, j) => {
+      const u = Math.min(1, d / p.len), c = p.curve.getPointAt(u), tg = p.curve.getTangentAt(u);
+      const n1 = new THREE.Vector3().crossVectors(tg, Math.abs(tg.y) < 0.9 ? V(0, 1, 0) : V(1, 0, 0)).normalize(), n2 = new THREE.Vector3().crossVectors(tg, n1);
+      const a = d * 0.22 + j * 2.094, r = 0.26 * Math.min(1, (d - start) / 6);
+      return c.addScaledVector(n1, Math.cos(a) * r).addScaledVector(n2, Math.sin(a) * r);
+    };
+    let t = 0, t2 = 0; const prev = [at(p, start)];
+    for (let d = start + 4; d <= p.len; d += 4) {
+      const q = at(p, d); t2 = tr.bolt(prev[0], q, 0, t, 0.12); prev[0] = q;
+      t = t2; tAt.push([d, t]);
+    }
+    p.tAt = tAt;
+    MEMS.filter(m => m.path === k).forEach(m => {
+      m.t = tOf(p, m.d);
+      const nb = Math.round(42 * dens);
+      for (let i = 0; i < nb; i++) tr.bolt(m.pos, m.pos.clone().addScaledVector(tr.unit(), 1.1 + Math.pow(tr.R(), 1.5) * 3.4), 2, m.t);
+      for (let i = 0; i < 7; i++) tr.bolt(m.pos, m.pos.clone().addScaledVector(tr.unit(), 5 + tr.R() * 8), 1, m.t);
+    });
+    return tr.out();
+  }
+  function tOf(p, d) { const a = p.tAt; if (d <= a[0][0]) return 0; for (let i = 1; i < a.length; i++) if (a[i][0] >= d) { const f = (d - a[i - 1][0]) / (a[i][0] - a[i - 1][0]); return a[i - 1][1] + (a[i][1] - a[i - 1][1]) * f; } return a[a.length - 1][1]; }
+
+  function seedTree() {
+    const tr = Tree(7, dens);
+    const nb = Math.round(170 * dens);
+    for (let i = 0; i < nb; i++) tr.bolt(S, S.clone().addScaledVector(tr.unit(), 0.7 + Math.pow(tr.R(), 1.3) * 4.6), 2, 0);
+    for (let i = 0; i < 26; i++) { let d; do d = tr.unit(); while (d.z > 0.05); tr.bolt(S.clone().addScaledVector(d, 2.5), S.clone().addScaledVector(d, 7 + tr.R() * 15), 1, 3, 0.22); }
+    return tr.out();
+  }
+  function ambientTree() {
+    const tr = Tree(31, dens * 0.8);
+    for (let c = 0; c < 30; c++) {
+      const p = PATHS[c % 2 ? 'A' : 'B'], base = at(p, 30 + tr.R() * (p.len - 40));
+      const ctr = base.add(tr.unit().multiplyScalar(13 + tr.R() * 26));
+      for (let i = 0; i < 7; i++) tr.bolt(ctr, ctr.clone().addScaledVector(tr.unit(), 10 + tr.R() * 18), 0, 0, 0.22);
+    }
+    return tr.out();
+  }
+
+  const LINE_VS = `
+    attribute vec3 aA; attribute vec3 aB; attribute vec2 aT; attribute vec2 aD;
+    uniform float uWPP, uWBase, uFogNear, uFogFar;
+    varying vec2 vUV; varying float vT; varying float vDepth; varying float vSeed; varying float vThin; varying float vFog; varying float vNear;
+    void main(){
+      float u = position.x, v = position.y;
+      vec4 a = modelViewMatrix * vec4(aA, 1.0), b = modelViewMatrix * vec4(aB, 1.0);
+      if (a.z > -0.3 || b.z > -0.3) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
+      vec4 p = mix(a, b, u);
+      float za = max(-a.z, 0.05), zb = max(-b.z, 0.05);
+      vec2 dir = b.xy / zb - a.xy / za; float dl = length(dir);
+      dir = dl > 1e-6 ? dir / dl : vec2(1.0, 0.0);
+      vec2 n = vec2(-dir.y, dir.x);
+      float dist = max(-p.z, 0.05);
+      float ww = uWBase * pow(0.5, aD.x);
+      float w = max(ww, 1.0 * uWPP * dist);
+      vThin = clamp(ww / w, 0.12, 1.0);
+      p.xy += n * v * w * 1.3 + dir * (u * 2.0 - 1.0) * w * 0.4;
+      vFog = smoothstep(uFogNear, uFogFar, dist);
+      vNear = smoothstep(0.8, 5.5, dist);
+      vUV = vec2(u, v); vT = mix(aT.x, aT.y, u); vDepth = aD.x; vSeed = aD.y;
+      gl_Position = projectionMatrix * p;
+    }`;
+  const LINE_FS = `
+    uniform float uGrow, uTime, uFade, uCharge, uSlow, uDim;
+    uniform vec3 uCore, uMid, uDeep, uHalo, uFlash;
+    varying vec2 vUV; varying float vT; varying float vDepth; varying float vSeed; varying float vThin; varying float vFog; varying float vNear;
+    void main(){
+      float ahead = uGrow - vT;
+      if (ahead < 0.0) discard;
+      float reveal = clamp(ahead / 0.8, 0.0, 1.0);
+      float x = abs(vUV.y);
+      float core = smoothstep(0.5, 0.06, x);
+      float halo = exp(-x * 3.0) * 0.12;
+      float dn = vDepth / 4.0;
+      vec3 col = mix(mix(uCore, uMid, smoothstep(0.0, 0.3, dn)), uDeep, smoothstep(0.45, 1.0, dn));
+      float flash = exp(-ahead * 0.16);
+      float ph = fract((vT - uTime * 13.0) / 46.0);
+      float pulse = pow(ph, 8.0) * (1.0 - uSlow) * (1.0 - dn * 0.65);
+      float und = mix(0.8 + 0.3 * sin(uTime * 1.35 - vT * 0.09), 1.0, uSlow);
+      float ph2 = fract((vT * 0.7 + vSeed * 40.0 - uTime * 4.0) / 55.0);
+      float fire = pow(ph2, 40.0) * 1.4 * (1.0 - uSlow);
+      float flick = mix(0.88 + 0.12 * sin(uTime * 9.0 + vSeed * 70.0), 1.0, uSlow);
+      float energy = (flick + pulse * 2.8 + fire) * und + flash * 1.8 + uCharge * 0.9;
+      vec3 c = col * core * energy * 0.8 + uHalo * halo * (0.6 + flash + pulse * 2.2) * und;
+      c = mix(c, uFlash * 1.5, clamp(flash * core * 0.7, 0.0, 1.0));
+      float a = reveal * vThin * uFade * uDim * vNear * (1.0 - vFog) * (1.0 - dn * 0.5);
+      gl_FragColor = vec4(c, a);
+    }`;
+  const PINK = {core: '#fff3fb', mid: '#ff5cb8', deep: '#9a6bff', halo: '#6a2bd0', flash: '#ffffff'};
+  const GOLD = {core: '#fff6dc', mid: '#f5c451', deep: '#ff8fb1', halo: '#a0620e', flash: '#fff8e8'};
+  const lineMats = [];
+  function makeMesh(tree, C, wBase, fade) {
+    const g = new THREE.InstancedBufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute([0, -1, 0, 1, -1, 0, 0, 1, 0, 1, 1, 0], 3));
+    g.setIndex([0, 1, 2, 2, 1, 3]);
+    g.setAttribute('aA', new THREE.InstancedBufferAttribute(new Float32Array(tree.A), 3));
+    g.setAttribute('aB', new THREE.InstancedBufferAttribute(new Float32Array(tree.B), 3));
+    g.setAttribute('aT', new THREE.InstancedBufferAttribute(new Float32Array(tree.T), 2));
+    g.setAttribute('aD', new THREE.InstancedBufferAttribute(new Float32Array(tree.D), 2));
+    g.instanceCount = tree.count;
+    const m = new THREE.ShaderMaterial({
+      vertexShader: LINE_VS, fragmentShader: LINE_FS, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending,
+      uniforms: {uWPP: {value: 0.001}, uWBase: {value: wBase}, uFogNear: {value: 20}, uFogFar: {value: 105}, uGrow: {value: 0}, uTime: {value: 0}, uFade: {value: fade}, uDim: {value: 1}, uCharge: {value: 0}, uSlow: {value: reduce ? 1 : 0},
+        uCore: {value: new THREE.Color(C.core)}, uMid: {value: new THREE.Color(C.mid)}, uDeep: {value: new THREE.Color(C.deep)}, uHalo: {value: new THREE.Color(C.halo)}, uFlash: {value: new THREE.Color(C.flash)}}
+    });
+    lineMats.push(m);
+    const mesh = new THREE.Mesh(g, m); mesh.frustumCulled = false; mesh.renderOrder = 2; scene.add(mesh);
+    return {mesh, u: m.uniforms, tree, rev: 0};
+  }
+  const N = {
+    seed: makeMesh(seedTree(), PINK, 0.1, 1),
+    A: makeMesh(pathTree('A', 101), PINK, 0.075, 1),
+    B: makeMesh(pathTree('B', 202), PINK, 0.075, 1),
+    G: makeMesh(pathTree('G', 303), GOLD, 0.085, 1),
+    amb: makeMesh(ambientTree(), PINK, 0.07, 0)
+  };
+  N.amb.u.uGrow.value = 1e4;
+
+  /* the dark around you: faint violet nebula on a sphere that travels with the camera */
+  const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 32, 16), new THREE.ShaderMaterial({
+    side: THREE.BackSide, depthWrite: false, depthTest: false, uniforms: {uGlow: {value: 0}},
+    vertexShader: `varying vec3 vD; void main(){ vD = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+    fragmentShader: `uniform float uGlow; varying vec3 vD;
+      float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+      float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f); return mix(mix(h(i), h(i+vec2(1,0)), f.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), f.x), f.y); }
+      float fbm(vec2 p){ float s = 0.0, a = 0.5; for (int i = 0; i < 5; i++){ s += a*n(p); p *= 2.07; a *= 0.5; } return s; }
+      void main(){
+        vec2 q = vD.xy / (1.2 + vD.z) * 2.2 + vD.z;
+        float c = fbm(q * 1.4 + 3.0), w = fbm(q * 3.0 - c);
+        vec3 col = vec3(0.034, 0.024, 0.046);
+        col += vec3(0.055, 0.016, 0.07) * smoothstep(0.45, 0.95, c) * (0.5 + 0.5 * uGlow);
+        col += vec3(0.02, 0.012, 0.05) * smoothstep(0.5, 0.9, w);
+        gl_FragColor = vec4(col, 1.0);
+      }`
+  }));
+  sky.renderOrder = -1; scene.add(sky);
+
+  /* drifting motes, like dust suspended in glass */
+  const MOTES = coarse ? 900 : 2200, mp = new Float32Array(MOTES * 3), mr = new Float32Array(MOTES), R0 = rng(99);
+  for (let i = 0; i < MOTES; i++) { mp[i * 3] = (R0() - 0.5) * 170; mp[i * 3 + 1] = -75 + R0() * 135; mp[i * 3 + 2] = 20 - R0() * 420; mr[i] = R0(); }
+  const mg = new THREE.BufferGeometry();
+  mg.setAttribute('position', new THREE.BufferAttribute(mp, 3)); mg.setAttribute('aR', new THREE.BufferAttribute(mr, 1));
+  const motes = new THREE.Points(mg, new THREE.ShaderMaterial({
+    transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending,
+    uniforms: {uTime: {value: 0}, uPR: {value: DPR}, uShow: {value: 0.4}, uGold: {value: 0}},
+    vertexShader: `attribute float aR; uniform float uTime, uPR; varying float vR; varying float vTw; varying float vF;
+      void main(){ vec3 p = position;
+        p.x += sin(uTime * 0.11 + aR * 20.0) * 1.6; p.y += cos(uTime * 0.09 + aR * 31.0) * 1.6 + sin(uTime * 0.05 + aR * 7.0) * 2.0;
+        vec4 mv = modelViewMatrix * vec4(p, 1.0); float d = max(-mv.z, 0.1);
+        gl_PointSize = clamp((0.35 + aR * 1.2) * uPR * 60.0 / d, 0.0, 30.0);
+        vR = aR; vTw = 0.4 + 0.6 * sin(uTime * (0.6 + aR * 2.0) + aR * 50.0); vF = 1.0 - smoothstep(40.0, 150.0, d);
+        gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform float uShow, uGold; varying float vR; varying float vTw; varying float vF;
+      void main(){ float d = length(gl_PointCoord - 0.5); float a = smoothstep(0.5, 0.0, d); a *= a;
+        vec3 e = vR < 0.33 ? vec3(1.0, 0.82, 0.45) : (vR < 0.7 ? vec3(1.0, 0.42, 0.76) : vec3(0.72, 0.58, 1.0));
+        e = mix(e, vec3(1.0, 0.8, 0.4), uGold * 0.7);
+        gl_FragColor = vec4(e, a * vTw * 0.55 * uShow * vF); }`
+  }));
+  motes.frustumCulled = false; motes.renderOrder = 3; scene.add(motes);
+
+  /* somas: a glow where each memory lives, and the seed in front of you */
+  function orbTex(c1, c2) {
+    const c = document.createElement('canvas'); c.width = c.height = 128;
+    const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+    g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.1, c1); g.addColorStop(0.3, c2); g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c);
+  }
+  const texPink = orbTex('rgba(255,220,240,1)', 'rgba(255,92,184,.32)'), texGold = orbTex('rgba(255,236,190,1)', 'rgba(242,195,91,.35)');
+  const sprite = (tex, s) => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: tex, blending: THREE.AdditiveBlending, depthTest: false, depthWrite: false, transparent: true, opacity: 0})); sp.scale.setScalar(s); sp.renderOrder = 4; scene.add(sp); return sp; };
+  const nucleus = sprite(texPink, 3.2); nucleus.position.copy(S); nucleus.material.opacity = 1;
+  MEMS.forEach(m => { m.sp = sprite(m.path === 'G' ? texGold : texPink, 3.4); m.sp.position.copy(m.pos); });
+
+  const composer = new THREE.EffectComposer(renderer);
+  composer.addPass(new THREE.RenderPass(scene, camera));
+  const bloom = new THREE.UnrealBloomPass(new THREE.Vector2(256, 256), 0.6, 0.5, 0.24);
+  composer.addPass(bloom);
+
+  let W = 1, H = 1;
+  function resize() {
+    W = innerWidth; H = innerHeight;
+    renderer.setSize(W, H, false); composer.setSize(W, H);
+    camera.aspect = W / H; camera.updateProjectionMatrix();
+    const wpp = 2 * TAN / (H * DPR); lineMats.forEach(m => m.uniforms.uWPP.value = wpp);
+  }
+  addEventListener('resize', resize); resize();
+
+  /* memories in the DOM */
+  const memLayer = $('#mems');
+  MEMS.forEach(m => {
+    const el = document.createElement('div');
+    el.className = 'mem' + (m.path === 'G' ? ' gold-path' : '');
+    el.innerHTML = '<div class="mi">' + SECTIONS[m.id].innerHTML + '</div>';
+    memLayer.appendChild(el); m.el = el; m.mi = el.firstChild; m.vis = false;
+  });
+
+  /* where you can come to rest: the seed and a reading spot before each memory */
+  const RP = {A: [0, ...PATHS.A.mem.map((_, i) => MEM0 + i * GAP - READ)], B: [0, ...PATHS.B.mem.map((_, i) => MEM0 + i * GAP - READ)], G: [0, ...PATHS.G.mem.map((_, i) => MEM0 + i * GAP - READ)]};
+  const SIGNED = [...RP.B.slice(1).map(x => -x).reverse(), 0, ...RP.A.slice(1)];
+
+  /* spine navigation */
+  const LABELS = {activation: 'The activation session', who: "Who it's for", get: 'What you get', clarity: 'Clarity', momentum: 'Momentum', creation: 'Creation', feeling: 'Feeling', bring: 'How it begins and ends', closing: 'In the purest sense', studio: 'Studio Grace', where: 'Where and how long', price: 'The investment', book: 'Book a session', faq: 'Follow ups and paying', more: 'What else'};
+  const spine = $('#spine');
+  const dot = (v, label, cls) => `<button data-rp="${v}" class="${cls || ''}" aria-label="${label}"><span>${label}</span><i></i></button>`;
+  spine.innerHTML = '<p class="lab">The details</p>' +
+    PATHS.B.mem.map((id, i) => [-(RP.B[i + 1]), id]).reverse().map(([v, id]) => dot(v, LABELS[id])).join('') +
+    dot(0, 'The beginning', 'seed') +
+    PATHS.A.mem.map((id, i) => dot(RP.A[i + 1], LABELS[id])).join('') +
+    '<p class="lab">The session</p>';
+  const spineBtns = [...spine.querySelectorAll('button')];
+  spineBtns.forEach(b => b.onclick = () => { if (grown) { travT = +b.dataset.rp; goldT = 0; lastMove = performance.now(); snapped = true; } });
+
+  /* state */
+  let holdP = 0, holding = false, grown = false, charge = 0, burst = 0;
+  let trav = 0, travT = 0, goldD = 0, goldT = 0, maxA = 0, maxB = 0, maxG = 0;
+  let lastMove = 0, snapped = true, time = 0, dim = 1;
+  const HOLD = reduce ? 1.2 : 3.4;
+  const atStart = () => Math.abs(trav) < 1.5 && goldD < 1.5 && Math.abs(travT) < 1.5 && goldT < 1.5;
+  const holdTxt = $('#holdTxt');
+  holdTxt.textContent = coarse ? 'Touch and hold to begin' : 'Press and hold to begin';
+  if (coarse) $$('#choices .sw').forEach((s, i) => s.textContent = i ? 'swipe up' : 'swipe down');
+
+  function move(amt) {
+    lastMove = performance.now(); snapped = false;
+    if (!grown || goldT > 0.01) { goldT = Math.min(PATHS.G.end, Math.max(0, goldT + amt)); return; }
+    travT = Math.min(PATHS.A.end, Math.max(-PATHS.B.end, travT + amt));
+  }
+  function step(dir) {
+    lastMove = performance.now(); snapped = true;
+    if (!grown || goldT > 0.01) {
+      const list = RP.G; const i = dir > 0 ? list.find(v => v > goldT + 1) : [...list].reverse().find(v => v < goldT - 1);
+      if (i !== undefined) goldT = i; return;
+    }
+    const v = dir > 0 ? SIGNED.find(x => x > travT + 1) : [...SIGNED].reverse().find(x => x < travT - 1);
+    if (v !== undefined) travT = v;
+  }
+  goHome = () => { travT = 0; goldT = 0; snapped = true; };
+  goOther = () => { travT = trav > 0 ? -RP.B[1] : RP.A[1]; goldT = 0; snapped = true; };
+
+  function scrollInside(target, dy) {
+    const mi = target && target.closest && target.closest('.mem.live .mi');
+    if (!mi || mi.scrollHeight <= mi.clientHeight + 2) return false;
+    const b = mi.scrollTop; mi.scrollTop += dy; return mi.scrollTop !== b;
+  }
+  const blocked = t => t.closest && t.closest('button,a,input,textarea,label,#read,#modal,.top,#spine');
+
+  addEventListener('wheel', e => {
+    if (e.target.closest && e.target.closest('#read,#modal')) return;
+    e.preventDefault();
+    let dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1);
+    if (scrollInside(e.target, dy)) return;
+    dy = Math.max(-120, Math.min(120, dy));
+    move(dy * 0.017);
+  }, {passive: false});
+
+  const ring = $('#ring'), ringFg = ring.querySelector('.fg');
+  let ptr = null;
+  addEventListener('pointerdown', e => {
+    if (blocked(e.target) || e.button > 0) return;
+    ptr = {id: e.pointerId, y: e.clientY, x: e.clientX, moved: 0};
+    if (!grown && atStart()) { holding = true; ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }
+  });
+  addEventListener('pointermove', e => {
+    if (e.pointerType === 'mouse') { mouse.x = e.clientX / W - 0.5; mouse.y = e.clientY / H - 0.5; }
+    if (!ptr || e.pointerId !== ptr.id) return;
+    const dy = ptr.y - e.clientY; ptr.moved += Math.abs(dy) + Math.abs(ptr.x - e.clientX); ptr.y = e.clientY; ptr.x = e.clientX;
+    if (holding) ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
+    if (ptr.moved > 14) {
+      holding = false;
+      if (!scrollInside(e.target, dy)) move(dy * (e.pointerType === 'mouse' ? 0.04 : 0.07));
+    }
+  });
+  const release = e => { if (ptr && e.pointerId === ptr.id) { ptr = null; holding = false; } };
+  addEventListener('pointerup', release); addEventListener('pointercancel', release);
+  addEventListener('contextmenu', e => { if (!(e.target.closest && e.target.closest('#read,#modal'))) e.preventDefault(); });
+  addEventListener('keydown', e => {
+    if (modal.classList.contains('open') || readEl.classList.contains('open')) return;
+    if ((e.key === ' ' || e.key === 'Enter') && !grown && atStart() && !blocked(e.target)) { e.preventDefault(); holding = true; }
+    if (['ArrowDown', 'PageDown', 'j'].includes(e.key)) { e.preventDefault(); step(1); }
+    if (['ArrowUp', 'PageUp', 'k'].includes(e.key)) { e.preventDefault(); step(-1); }
+  });
+  addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') holding = false; });
+  const mouse = {x: 0, y: 0};
+
+  /* frame loop */
+  const clock = new THREE.Clock(), v3 = new THREE.Vector3(), look = V(0, 0, -10), lookT = V(0, 0, -10), camOff = V(1.5, 1.7, 0);
+  const welcome = $('#welcome'), choices = $('#choices');
+  let running = true;
+  document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running) { clock.getDelta(); requestAnimationFrame(frame); } });
+
+  function frame() {
+    if (!running) return;
+    const raw = clock.getDelta(), dt = Math.min(raw, 0.05); time += dt;
+    const now = performance.now();
+
+    // growing the figure
+    if (holding && !grown) {
+      holdP = Math.min(1, holdP + Math.min(raw, 0.25) / HOLD);
+      if (holdP >= 1) { grown = true; holding = false; burst = 1; spine.classList.add('on'); }
+    }
+    charge += ((holding ? 0.35 + holdP * 0.65 : 0) - charge) * Math.min(1, dt * 4);
+    burst = Math.max(0, burst - dt * 0.6);
+
+    // resting on the nearest reading spot after you stop
+    if (!snapped && now - lastMove > 650) {
+      snapped = true;
+      if (goldT > 0.01 || !grown) { let best = null, bd = 10; RP.G.forEach(v => { const d = Math.abs(v - goldT); if (d < bd) { bd = d; best = v; } }); if (best !== null) goldT = best; }
+      else { let best = null, bd = 10; SIGNED.forEach(v => { const d = Math.abs(v - travT); if (d < bd) { bd = d; best = v; } }); if (best !== null) travT = best; }
+    }
+    const k = 1 - Math.pow(1 - (reduce ? 0.3 : 0.04), dt * 60);
+    trav += (travT - trav) * k; goldD += (goldT - goldD) * k;
+    maxA = Math.max(maxA, trav); maxB = Math.max(maxB, -trav); maxG = Math.max(maxG, goldD);
+
+    // how far each neuron has grown
+    const gr = (M, target, speed) => { M.rev = target < M.rev ? M.rev : Math.min(target, M.rev + dt * speed); M.u.uGrow.value = M.rev; };
+    const sp = reduce ? 1e4 : 26;
+    gr(N.seed, grown ? N.seed.tree.maxT : holdP * N.seed.tree.maxT * 0.92, reduce ? 1e4 : 34);
+    gr(N.A, grown ? N.A.tree.maxT : holdP * 22, grown ? (reduce ? 1e4 : 38) : sp);
+    gr(N.B, grown ? N.B.tree.maxT : holdP * 22, grown ? (reduce ? 1e4 : 38) : sp);
+    gr(N.G, goldD > 0.05 ? tOf(PATHS.G, maxG + 45) : 0, sp);
+    N.amb.u.uFade.value += ((grown ? 0.85 : 0) - N.amb.u.uFade.value) * Math.min(1, dt * 0.4);
+    lineMats.forEach(m => { m.uniforms.uTime.value = time; });
+    N.seed.u.uCharge.value = charge + burst; N.A.u.uCharge.value = N.B.u.uCharge.value = burst * 0.6;
+
+    // camera rides the active neuron
+    let P, d;
+    if (goldD > 0.01) { P = PATHS.G; d = goldD; } else if (trav >= 0) { P = PATHS.A; d = trav; } else { P = PATHS.B; d = -trav; }
+    const f = Math.min(1, d / 14);
+    const pos = at(P, d).addScaledVector(camOff, f);
+    const g = grown ? 1 : holdP * 0.55;
+    const ovb = 1 - Math.min(1, Math.max(0, d / 20)) ** 0.7;
+    const ov = V(0, 3 + 10 * g, 6 + 40 * g), ovLook = V(0, -4, -80);
+    if (!reduce) pos.add(V(Math.sin(time * 13.1) * 0.012 * charge, Math.sin(time * 11.3 + 1.7) * 0.012 * charge, 0));
+    lookT.copy(at(P, d + 10).addScaledVector(camOff, f * 0.6)).lerp(ovLook, ovb);
+    pos.lerp(ov, ovb * (0.35 + 0.65 * Math.min(1, g * 2)));
+    lineMats.forEach(mt => { mt.uniforms.uFogNear.value = 20 + 80 * ovb; mt.uniforms.uFogFar.value = 105 + 300 * ovb; });
+    if (!coarse && !reduce) lookT.add(V(mouse.x * 2.2, -mouse.y * 1.5, 0));
+    camera.position.copy(pos);
+    look.lerp(lookT, Math.min(1, dt * 2.6));
+    camera.lookAt(look);
+    sky.position.copy(camera.position);
+
+    // glows
+    nucleus.scale.setScalar((5 + charge * 6 + burst * 16) * (reduce ? 1 : 1 + Math.sin(time * 1.25 + 1.2) * 0.22));
+    nucleus.material.opacity = goldD > 2 ? Math.max(0, 1 - goldD / 30) : 1;
+    bloom.strength = 0.62 + charge * 0.45 + burst * 0.6 + (reduce ? 0 : Math.sin(time * 1.35) * 0.08);
+    sky.material.uniforms.uGlow.value = Math.min(1, holdP + burst);
+    motes.material.uniforms.uTime.value = time;
+    motes.material.uniforms.uShow.value += ((grown || goldD > 1 ? 1 : 0.45) - motes.material.uniforms.uShow.value) * Math.min(1, dt);
+    motes.material.uniforms.uGold.value = Math.min(1, goldD / 20);
+
+    // welcome text, hold ring, and the two choices
+    welcome.style.opacity = grown ? 0 : Math.max(0, 1 - holdP * 1.8) * Math.max(0, 1 - goldD / 6);
+    ring.style.opacity = holding && !grown ? 1 : 0;
+    ringFg.style.strokeDashoffset = 251.3 * (1 - holdP);
+    choices.classList.toggle('on', grown && burst < 0.7 && Math.abs(trav) < 4 && goldD < 1);
+
+    // memories fade in as the neuron reaches them, then you pass through
+    let focus = 0;
+    MEMS.forEach(m => {
+      const camD = m.path === 'G' ? goldD : m.path === 'A' ? trav : -trav;
+      const on = m.path === 'G' ? goldD > 0.3 : (grown && goldD < 0.3 && (m.path === 'A' ? trav > -0.5 : trav < 0.5));
+      const delta = m.d - camD;
+      const M = N[m.path];
+      let op = 0;
+      if (on) { if (delta > 19) op = 0; else if (delta > 12.5) { const q = (19 - delta) / 6.5; op = q * q * (3 - 2 * q); } else if (delta > 4) op = 1; else if (delta > -1.5) op = (delta + 1.5) / 5.5; }
+      op *= Math.min(1, Math.max(0, (M.rev - m.t + 4) / 10));
+      if (m.path !== 'G') op *= Math.min(1, Math.max(0, (Math.abs(trav) - 2) / 5));
+      m.sp.material.opacity = Math.min(1, Math.max(0, (M.rev - m.t) / 6)) * (on || m.path !== 'G' ? 1 : 0) * (delta < 3 ? Math.max(0, delta / 3) : 1);
+      m.sp.scale.setScalar(4.6 * (reduce ? 1 : 1 + Math.sin(time * 1.25 - m.d * 0.09) * 0.25));
+      if (op <= 0.01) { if (m.vis) { m.el.style.opacity = 0; m.el.classList.remove('live'); m.vis = false; } return; }
+      v3.copy(m.pos).project(camera);
+      if (v3.z > 1) { m.el.style.opacity = 0; m.vis = false; return; }
+      let sx = (v3.x + 1) / 2 * W, sy = (1 - v3.y) / 2 * H;
+      const s = Math.min(3.6, Math.max(0.2, READ / Math.max(delta, 0.5)));
+      const pull = Math.min(1, Math.max(0, (18 - delta) / 9));
+      sx += (W / 2 - sx) * pull; sy += (H * 0.54 - sy) * pull;
+      m.el.style.transform = `translate3d(${sx.toFixed(1)}px,${sy.toFixed(1)}px,0) translate(-50%,-50%) scale(${s.toFixed(3)})`;
+      m.el.style.opacity = op.toFixed(3);
+      m.el.style.zIndex = 1000 - (delta | 0);
+      m.el.classList.toggle('live', op > 0.75 && delta > 3.5 && delta < 14);
+      if (delta > 3 && delta < 17) focus = Math.max(focus, op * Math.min(1, (24 - delta) / 8));
+      m.vis = true;
+    });
+
+    dim += ((1 - focus * 0.5) - dim) * Math.min(1, dt * 3);
+    lineMats.forEach(mt => mt.uniforms.uDim.value = dim);
+
+    // spine marker
+    if (grown) {
+      let best = null, bd = 1e9;
+      spineBtns.forEach(b => { const dd = Math.abs(+b.dataset.rp - trav); if (dd < bd) { bd = dd; best = b; } });
+      spineBtns.forEach(b => b.classList.toggle('now', b === best && goldD < 1));
+    }
+
+    composer.render();
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

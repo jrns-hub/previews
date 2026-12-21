@@ -39,7 +39,7 @@ def places_photos(d):
     for i, u in enumerate(d.get("photos", [])[:MAX_PHOTOS]):
         try:
             (dest / f"p{i}.jpg").write_bytes(urllib.request.urlopen(urllib.request.Request(
-                u + "=w1800-h1800-k-no", headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+                re.sub(r"=[^/=]*$", "", u) + "=w1800-h1800-k-no", headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
             files.append(f"p{i}.jpg")
         except Exception:
             pass

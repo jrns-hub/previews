@@ -1,0 +1,67 @@
+{
+ "id": "WF003",
+ "name": "CARTAGENA AUTO REPAIR",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "339 Weaverville Rd, Woodfin, NC 28804",
+ "street": "339 Weaverville Rd",
+ "town": "Woodfin",
+ "phone": "(828) 808-8243",
+ "hours": "Mon Open 24 hours; Tue Open 24 hours; Wed Open 24 hours; Thu Open 24 hours; Fri Open 24 hours; Sat Open 24 hours; Sun Open 24 hours",
+ "rating": "4.7 (14)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPNwZWFUI1h3obIopY8H0N0Vng6gYCXKQQQ3Ri5b1LiyFJodrLPMVdyqhR0IG7zK1mPycMlI_97wgDbrK8SFhzCD6XfA2164Joy7zLTIltW8C53YxbhxbalP1NVOjxCC9PMNQxB6mFN42o=w1024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOBJ73nZ50wptXBnBOyhr7Y0bK7avwEHnBO_zt05wh-ohzYOg2C9udeoQz_53stpDQnzAcbdCEHfzYfWkEmAlai77Dx7FZCqCEPrv6_-vIhjf8pXqb-LTbDW3NM69_BMn0_guYizVpJuczQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMWjD6NEjPp5-rMilRiEpuzRpU5rrmK2PDSBvdVQ6FAedLnO7FnHe_Q5ugpDnQ_jetNUxqUxHEIYnAcY-GyMDDn_IeyFkqMaBPH3ZEgy3EAIGRKiQlwb2L19Ei3T8nChSWyidPR4IYQgexF=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMVZ_zLDAjMjNVp0LhcJMXEn2cE2qNpRcw1Yy1su-9iiGYL7Mfr81Bt9sD2wuUhvA19Fb9m4_EVTNEPwp1ikZNEx50fHZAjeJc4rc4ItkgJyrA9vF_tywhTh55gO3b54EvllZ6LfLx64Q8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMa_NzCH-tdgjdp8lc6uphBiAlkK0q-r7IetuMXvW-LTSo4lFOneigaCJjRLYfw9tOByX8teaZ6OYZTbsTA8L6YaV1fO0N5dbtGbSstBPzjd_Q4GMwIY1X0TtGn5zt1c8A3cclTo0Ycsdaj=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM9a2lhzeLgcwviUhN9LECN6gY-Hv3RQwkiMuS5UIjmVT54btZ7EK8Wmf-XxzPFqB-vY276Zx6FI_3wQhJKZSb_Aq9bgfWQYAAfmhWn1KMuMA16fDmlrWdxZf-046St4rqteAK6RpBps_vu=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMv42TmyDg3kgKou06S18vvZGG0L91zevSd8N9iK9Z9bGMmWS-Z3iOM5DPqHYcPo_QaZYr7qjdzFgLO7O6b28epsAQsvhLKO94ZM-gdzCsF3sVuSvv27RVrz2kQeHuWFtCv-i-Et2qGCeb6=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Savannah Hankins",
+   "s": 5,
+   "t": "We were stuck after a crazy Thanksgiving week with a flat- Cartagena came to our rescue and towed our car to a tire shop quicker than we had thought possible on a holiday weekend. True professional and so kind- thank you for going above and beyond!"
+  },
+  {
+   "a": "Marcos Juarez",
+   "s": 1,
+   "t": "I came to this shop to repair my vehícle, and I do not reccommend this place at all\nI went for a simple brake pad replacement. Afterwards my brakes were making scrubbing noises, I took me car to another trusted mechanic and it turns out the brake pad were installed in the wrong direction for this reason I wouldnt take my car here, as well as it being overpriced the services were done at a home not an actual shop"
+  },
+  {
+   "a": "John Ballou",
+   "s": 5,
+   "t": "These guys are excellent they did a great job on my Nissan that had a lot of issues that a previous mechanic caused and also overlooked. But when I brought my car here they had a great communication. they sent me pictures throughout the whole process of the repair to let me know what they were fixing. If you bring your car here your car will be in good hands."
+  },
+  {
+   "a": "Kerosene Heights",
+   "s": 5,
+   "t": "Quick, friendly and helpful! Thanks so much!"
+  },
+  {
+   "a": "Nick Owens",
+   "s": 5,
+   "t": "Jose was sent out by Hagerty to tow my Porsche. He was fast, careful, and very, very good at his job. I'd trust him any time I need a tow, but hopefully I won't any time soon!"
+  },
+  {
+   "a": "Katie Klinker",
+   "s": 5,
+   "t": "Highly recommend! They got me in the same day, finished the work quickly, and charged a very fair price. Super kind and easy to work with—great experience all around."
+  },
+  {
+   "a": "Elena Alas",
+   "s": 5,
+   "t": "Good service."
+  },
+  {
+   "a": "DINA SANTOS",
+   "s": 5,
+   "t": "Un muy buen servicio y amabilidad súper recomendable"
+  }
+ ],
+ "score": 63
+}

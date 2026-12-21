@@ -1,0 +1,67 @@
+{
+ "id": "CA004",
+ "name": "The Current Tavern",
+ "kind": "business",
+ "group": "food",
+ "cat": "Bar & grill",
+ "addr": "339 Park St, Canton, NC 28716",
+ "street": "339 Park St",
+ "town": "Canton",
+ "phone": "(828) 492-0249",
+ "hours": "Mon 11 AM–10 PM; Tue 11 AM–10 PM; Wed 11 AM–10 PM; Thu 11 AM–10 PM; Fri 11 AM–11 PM; Sat 11 AM–11 PM; Sun 11 AM–10 PM",
+ "rating": "4.5 (99)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFFEQ7J4iiFXIgEz6QUBGRkeVkSXZz1DY37mYL3pQ4or5Ezeq0EdySMSb3y7Ryy6ch8Koii2g1wZHInXBR2-ZKM4-ntfX8lfd66wdKsPkEchSVBFtBYeyoPs1ojbT_eJGyziuavvq0VwtO=w1440",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNqArgh_BRpUFv9mlbHF-dsLQCu_rN6jg1LrbLltZ1tkkpcCub0gGE697XRmxyBZBI-5n1sKrDmiGCmuwlAFUFZKgrI-TEMV9W5DAWlMkejBDVSC6zT2IcwgUtvpV88Nbp8kHCeCIe4QR3u=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO8On73nIsd3Lvg-L2l5JLhBTk8JEi1HGaVMcYZb8fJMMMins8XHJFKodfhUiy8AftGewMYTmhYCBCYdnGd32R-58qnmiS6A5QEop2cTwBYI-MEICzM17el91BlOR-c3aODlMlEZlC0g-N_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNNJjLAFLS0epzjXoKRpuLg5EAwB0sPRfzWx7g1ZWSZQipXcM2WZEO8P8g-01xmRkX5Tr7q76R4NZmV31ouewDJsODS0KBd_xKqA_biFM520VEHDHjLrb_0aYk-yJbYGEyHV1RbO28hIT4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPj-sa1qEpCzFSikLTcyiQS0jTjt9x76WM3c7uf0nHJ-rjYOiDogNlh-MI-SnQAyi4_tpKZ9jD1pK2VzSJ3kTS0hSAUXyJpohHesOX_XhOevRrF-T707Q2mHSEU2VGE2d_OrzM3Ma3dPr6i=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOgL14nDpwGyF8PWMZ5YHzLI5-vB-6qYSOQf0q9yAT8VDC42r_8np9QrieSQiMGwxKvktcTlyGK8SClXzsqXbfN5gGORQGZdxSB9UKZL1SaGFO-F6cbeDNF8KTD21RbYmKLBhg6qIDxQaA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMd7lLGhNgmE2fONFB5LaE49C52S0-rt-l4l31ELwAgiVw-Q-T0YO5U96dEOZRDwZeZ9b9zbRtICiVK4DhJBXc6CIozp4BkBItL3pSaZBGwr9AVTk8iGPaVVSB9NCHqSVcO8IK6XhBjrg4=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Eddie Hendrickson",
+   "s": 5,
+   "t": "Thursday night dinner was fantastic. We were greeted and chose our table. We were brought menus and our drink orders were taken by our waitress. We enjoyed the clean dining room and the bar atmosphere was pleasant. I had chicken tenders done on the Memphis hot sauce and waffle fries. My wife had the Southwest wrap with onion rings. Everything was delicious and we will be back again soon."
+  },
+  {
+   "a": "Kerry Hill",
+   "s": 5,
+   "t": "Very cool place, great beer selection great outdoor seating, couches inside with coffee tables, great service and dog friendly."
+  },
+  {
+   "a": "Carol Pandis",
+   "s": 5,
+   "t": "Such a great local spot in Canton! We had a great time at Current Tavern—the food was really good, the atmosphere was fun and relaxed, and everyone was so friendly. It has that neighborhood feel where you can grab a drink, enjoy some good food, and just hang out. Being right on the river makes it even better! It’s also kid-friendly and dog-friendly. It’s definitely a place the locals can enjoy and feel at home, and a place we’ll come back to when we’re in town!"
+  },
+  {
+   "a": "peter ruppert",
+   "s": 5,
+   "t": "Everything was great!  Chatted with one of the owners Greg and what a cool, down to earth guy!  They are still not finished working on the place and its awesome!  Got a couple arcade games in a side area.  River is awesome. Nice indoor/outdoor options.  Great selection of brews.  Awesome!"
+  },
+  {
+   "a": "Making Memories",
+   "s": 5,
+   "t": "Great place!  Dog friendly and good food."
+  },
+  {
+   "a": "Amber",
+   "s": 1,
+   "t": "Came here again to see if it has gotten any better since rebranding and sadly it still hasn’t hit the mark.\n\nPaid 30 dollars for a quesadilla with chips, an appetizer of fries and a PBR. I ordered togo and sat outside.\n\nI waited 20 minutes to order and was greeted by a blonde bartender that seemed like she either wasn’t happy to be there or didn’t care for female attention.\n\nThen i waited an hour for my food and the fries came out cold to the touch and hard. Queso was congealed and cold. The quesadilla was fine but not worth $30 dollars when only 4 strips out of it had filling to it 😂\n\nI guess that’s what you get when you go to a place that only is interesting in catering to tourists who will only come through once.\nI’ll be back for beer because I love being able to enjoy sitting by the river with friends but that’s about it."
+  },
+  {
+   "a": "Lyndsay Cordell",
+   "s": 5,
+   "t": "Great local bar and grill in Canton, NC. Love the vibes, the servers are great, and the waterfront views can’t be beat! The food is simple and perfect for a hot day. They also serve a wide range of local brews which I appreciate!"
+  },
+  {
+   "a": "Kristina Castaldo",
+   "s": 5,
+   "t": "Okay, so I wanted to give this place a few tries before I gave it my review. We have now dined here 4 times over the past few weeks and overall had decent experiences! Honestly I’d say really only had 1 not great experience BUT because I have worked in restaurants in the past I do understand this is still a new restaurant and there will still be some hiccups!\nSo starting with the environment, this restaurant is very clean and nice, I love that they have stuff for the kids to do. My kids love playing darts, and the game room is a great touch! I would say they have ALOT of wasted space they could definitely have more tables because on one night it was raining out and the “covered” outside areas are not covered for rain so you can’t sit outside and they don’t really have a TON of inside seating so we waited for a hot minute I’d say about 45 minutes. Which really will suck come winter time hopefully they find a way to bring more tables inside 🤷🏻‍♀️.\nI do love the simple decorating very minimal, I saw the bar area, very classy, they did a very nice job!\nSo as far as the food goes, we haven’t really had anything that we didn’t like and we have tried a good assortment of things. Burgers, salads, the wings are DELICIOUS. My favorite has been the buffalo chicken quesadilla soooo good! The brats were good! Oh and the chicken egg rolls oh man. Everything seems to be cooked fresh as well! Prices here are great which is a huge bonus!\nSo as far as the service goes….. this one’s a bit iffy….. on our first visit it took 15 minutes for a server to get to us and we had to finally go ask the host if he had told anyone…. No big deal everything was fine after that she was awesome again new restaurant everyone is just figuring things out.\n2nd visit we had an AWESOME server his name was Aj. I believe he said he had just started but you would have never known it, he was great! He interacted with my kids he was a great server.\n3rd visit we had a rough visit super busy the girl barely came to the table it was a Friday night it is what it is.\n4th visit (Memorial Day) we go in and get Aj again he rocked it. Was awesome great server. Was awesome with my kids. Zero complaints.\nFood was great service was great!\nBeautiful weather thank goodness!"
+  }
+ ],
+ "score": 66
+}

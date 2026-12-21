@@ -1,0 +1,70 @@
+{
+ "id": "MG016",
+ "name": "Salty Dog's Seafood & Grill",
+ "kind": "business",
+ "group": "pets",
+ "cat": "Seafood restaurant",
+ "addr": "3567 Soco Rd, Maggie Valley, NC 28751",
+ "street": "3567 Soco Rd",
+ "town": "Maggie Valley",
+ "phone": "(828) 926-9105",
+ "hours": "Mon 11 AM–10 PM; Tue 11 AM–10 PM; Wed Closed; Thu Closed; Fri 11 AM–10 PM; Sat 11 AM–10 PM; Sun 11 AM–10 PM",
+ "rating": "3.7 (1512)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/Salty-Dogs-Seafood-and-Grill-166186853422162/",
+  "https://www.facebook.com/profile.php?id=166186853422162"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdABxNxRKvjdZqk3I60IGlob9xw03FuMqDb0KE4DIMHfnF7wOonBOcZ7A7Wdqqur4gqKYE1Cal8OyIC6w67uMGsqTVdC4Xz2UNonJ9hWjEpq5vUFO944ApWtkyPO4mQd3sMenFYfjWNCg=w3021",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN_O3Y3rjtXOm3ZQ6c3I2JB_ycJn0FLWJ5unAd6S6hzcTGrL0u5opLF9DOTMS8wWQ1iO9kFsOeSxVsHJsEMhLrkKZOpF6xhPgRgYce3QrFPh1Xsq2rMA9xpu29dx7dcEln1fy6fDC_OWUs=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNh_TFumLmx2MuaYjdgox7Rx8RxculeZmiWkrhrjhm6wUiTas0xFv4lsTzV1TcgXhCSKQj4iV1zCO1lbnsh4ec2vjBto9BAzOfXmFXmCSnxywof9bm69ku6jP0oRHbyMZcxXk1iBKySDvos=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNIoRJTR2Mvbyev1FS4qL5zQX7V-zow8qGyyJvDYvmsYdEe7N4ZCVgQUt8TUK36lexOcGaCys882wyzswXJ4eAoixUCJpv858s3OcpnaaNuZWmr78r0hrANWY6U8XMlOupCq7dsNhvUu4tY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM11QWPezx7XMzwmzLO-XU4jhTUF0l4FPl4wEWcYqXeoME1oFyoUZpKrl19qsQp96SE337gkt2_M_J3MsfxcNVyLa7XXkaylZ7KYMl8LS2UFLGcpWpXGRqzc13AJctED4n6nIBgVSpujUWE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN1JSc_yOUCJnNi7Gcx0-TsJBnTV6n_mz-GCEKTMahyEoO3hsMcL7LFzJ_Y7jEU6TQs2mvnYmEvedYn7v_-ukkaJAo7P19WW60tAcEabFstWeVIFEmK1EOMVd57TAFt-ERWdsAh=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOSoDnfwnmGyhUo6A8bvKfA9sj0nrx-a5Pqi8qShBUZmEqVWEtRjQdKf-26M5Hqw7RQZu4PP_f8G_x79qfvN4J2xZJZL-uY-xIUap_wyOhlZS6sVYB0dWgppmmh-R_KBXzXp4Eh=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Cheeseball Shiper",
+   "s": 1,
+   "t": "We were recommended this place by our neighboring hotel guests. Its seat yourself so no one really pays attention to who comes in. We were seated for 10 min before being acknowledged. We ordered our food and drinks, while other people sat down. They ordered, ate, and left before we even got ours. 1.5 hours to get a chicken sandwich, and fried fish meals. As for the food. The menu states chicken breast sandwich. When it came out it was 4-5 bite size chicken pieces on a bun which is hard to hold onto all at once. The onion rings were so small, it was basically just eating the breading. The hand cut fries were bland and not seasoned. The people were nice and the band was good. But they need to do better with service!\nIf anyone is seeing this, try legends first before you come here."
+  },
+  {
+   "a": "Eddie Hendrickson",
+   "s": 5,
+   "t": "Stopped in for dinner on a Sunday evening. We seated ourselves and it took a few minutes before we were acknowledged and received the menu. We ordered water to start and ordered a couple of beers to go with our dinner. I ordered popcorn shrimp plate with homemade chips. My wife ordered a hotdog and chips. It was fairly quiet we were able to enjoy a conversation while waiting for our food. There weee plenty of tv’s to keep you occupied as well. The food arrived fresh and hot. The shrimp was delicious and we both enjoyed our meal. We recommend Salty Dog’s."
+  },
+  {
+   "a": "Michael Combs",
+   "s": 2,
+   "t": "Ordered food. 15 minutes later a different server came to our table and told us that they were out of the ribeye that I ordered and suggested the prime rib which I'm not opposed to but at the same time I did not want it so I suggested the blackened grouper and they insisted on the prime rib so I got the prime rib and it was absolutely horrible it was cold it took 30 minutes or so to get our food my wife's food was cold the baked potatoes were hot but they felt like they had been under a heat lamp we were the only people there eating and there was a couple people sitting in the bar so I found in that kind of weird. Our server admitted to forgetting about our food and never checked on us after bringing us the food. They offered to take the prime rib off but ended up charging me for everything individually so the bill was still $80. I never dressed my wife's food being called or trying to comp anything. There's too many other places to choose from the food and service don't match the prices so I would definitely suggest going somewhere else."
+  },
+  {
+   "a": "Fotogirl Travels",
+   "s": 5,
+   "t": "While traveling on the road as a photographer, I found this place nestled in Maggie Valley, NC. Nice, local, very casual, hang out kinda bar.\nWas nice to see vegetables, as in soul food veggies. Sometimes I like something other than french fries with my fried oysters. I have never been served so many! It seemed like it was 25 or more. Very good, highly recommend!"
+  },
+  {
+   "a": "Ashley Gibbons",
+   "s": 4,
+   "t": "The food looked delicious. Some food was under seasoned, and some was too salty. I would be willing to try it again, but maybe not as much food. It was on the high side for the taste. Loved the environment, and our waitress was great! It was only her 2nd day!"
+  },
+  {
+   "a": "Frankie Freeman",
+   "s": 1,
+   "t": "Entered in around 7:45, excited to finally have found a delightful place for a drink/snack.  I am sure that I have found it but it needs a little love in the hospitality department.  However, in an almost empty bar/grill it took more than 15 minutes to be acknowledged.  I had to walk over to the ladies at the end of the bar and ask to be served.  This is happening because? I would really  like to think it is a coincidence and that it wasn't because I was gay or had a black partner. Just in case it is, a review is definitely warranted ;)\n\nI have made great friends here, B & B ill call them! For them I would definitely be back. But until I see that others have a better experience, I will not be returning or sending any of our guests. There's no room in our sweet small town to have to chase down a server for  ANY reason, much less the ones I was thinking of..\n\nIll hopefully update my review soon !  waiting on food now :)"
+  },
+  {
+   "a": "carmen barnes",
+   "s": 1,
+   "t": "We had a disappointing experience here. Our server was curt, dry, and never smiled during our interactions. Despite ordering 10 to 15 minutes before two other groups who sat near the bar, they received their food well before us.\nThe food quality did not match the price. We were charged $6 for onion rings, but received thinly slivered red onion straws instead of actual rings. The fish was incredibly greasy and not drained, and the burger was dry and overcooked past the requested medium."
+  },
+  {
+   "a": "K. Bry",
+   "s": 2,
+   "t": "Stopped by on a Sunday afternoon and there were only 6 other patrons seated. Bartender and server were friendly and the atmosphere was nice. Ordered a burger which was just okay, popcorn shrimp that was too salty and a kids pizza that honestly tasted super cheap and not good at all, it also took a good while after ordering our food to receive it. Not worth the near $60 spent. Disappointing to say the least."
+  }
+ ],
+ "score": 68
+}

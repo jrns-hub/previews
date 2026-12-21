@@ -1,0 +1,67 @@
+{
+ "id": "SW015",
+ "name": "Ovenbird Kitchen & Bakery",
+ "kind": "business",
+ "group": "food",
+ "cat": "Bakery",
+ "addr": "131 South Ave, Swannanoa, NC 28778",
+ "street": "131 South Ave",
+ "town": "Swannanoa",
+ "phone": "(828) 767-6638",
+ "hours": "Mon 9 AM–4 PM; Tue 9 AM–4 PM; Wed 9 AM–4 PM; Thu 9 AM–4 PM; Fri 9 AM–4 PM; Sat 9 AM–4 PM; Sun Closed",
+ "rating": "4.9 (118)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkTdgPmfMpbdlQkY9b-4ylTGmWpe5XwXOc8plyy-OEgRQv_tPoEM5y-nkku2Hd4_wwv996607p6GfPYzMPpjfc3o-BFTOrhF8oMzOlEjAvBsnQrbq7ccq8lln8ia3dx6zA8f_f_qF7VSo=w3463",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMJT2DHpX_LAsC7-I11m2LQ905zUNrp5_-DDKQH22uEewias3zBba4_GipZHNsmvBPWkpUWhJFeVoqF9ZFNSI2kmqYKGRlVC5qAQGV8eDm-ml5pXLLcF2-HtuqZaPRZfKfpPtgHaeAeKqw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPa9PZ-wtAz0RjUhLrMOgWljfD7aU63bg2uQpCH3SntqN-qJWlcNeQoeh9mZrZiIM1cOpFAPlnDXFTtiey2crEOrPIXMcnwHh1_90tDKj-3H_bgQkXUk5JrnfbQ-DMrksHot-tuJsVleCXr=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNj7Xs7Hlp0jW7_JZcCmodu0mOmj7WJjhodhIIp8iV1zB-HNc17LC5m8M_pCuk6nEM8is-qRl9UKJcqaNDN_J6yt2TpLqCEJ9AQGBX_BWFzeCUITk-8FMM-xEbGov2vw63SeeMT11L4wA8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPeMeklJ2WZh4lcfTshcc7xscFN3cpqcvwzGiT8TUOesjVxgnUt_nMezXXzAU9QMXDF3wCd6xdv_sWA34GyBV5CtOMOTDSfpPDj9b9dHF1I8hh9U45CGJGFChtR2rntjp9HdWRoje9u0sY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOKnmUNCWY9W6Ejuv_TdKM-m01Oo2WTQleY94ZwK-0OKEs1l6SUyKd7F353kyK8HMsJOew09JhCDsR25qYEBgpaNPZzKdlrqfrzwTQcLRQm7Rxgg-AlKHBprYmczi8zrseKJ5ZH7RIJMMAG=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOvrHafdco460zHQde-5eLEwXbOka5EcGyTZtrZUf-miRD38jIJaZ90RvU9eGtziAFse_J6_DLKd3mfA_GXNy9vPRD12mKswNqlfz-DLSj1xgma6dvav3yrGowWF9e8Wts9b8JGGorp2qSX=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Tyler Nals",
+   "s": 3,
+   "t": "🥯 Great Local Bread, But Watch Out for the Bagel Upcharges (3/5 Stars)\n\nThe Food & Hidden Pricing\n\nI ordered a Toasted Sesame bagel. It was decent, but they didn't have classic options like plain or poppy. The cookies were good, but not elite.\n\nThe Butter Tax\n\nWhile the base bagel price is reasonable, they charge an automatic $2 service fee just to butter it. A single bagel and a small bag of three cookies came out to $9 (with a $1 tip), which stretches the value.\n\nLogistics & Amenities\n\nThere is no customer bathroom. The front cashier was incredibly polite and offered to walk me through the commercial kitchen to use the employee bathroom, but that is a bit too awkward for a quick stop.\n\nTech Limits\n\nThere is no option to print a paper receipt.\n\nThe Verdict\n\nThe shop boasts great customer service, a cool vibe, outdoor seating, and impeccable cleanliness. If you are a local looking for high-quality artisan bread, you will likely love it. However, if you are on a road trip on I-40 and just want a quick bagel and a restroom break, this might not be your best option."
+  },
+  {
+   "a": "Jessica Judson",
+   "s": 5,
+   "t": "We found this place on Google Maps while driving home from Brevard as it's an easy and quick detour off the highway. My husband, daughter, and I all loved it (and that trifecta doesn't happen often!) It was super charming and cute inside where you order, and the mountains are beautiful scenery on the patio. The homemade bagel was the best I have ever had (I ordered the everything bagel with chive and onion cream cheese.) Extra points for not skimping on the cream cheese! All of our coffee drinks were delicious (black coffee, iced coffee, and chai latte.) Staff was super friendly and kind. Can't wait to make another trip out and stop again!"
+  },
+  {
+   "a": "Sandy Fricke",
+   "s": 5,
+   "t": "Ovenbird has the most fantastic bread, bagels, and baked goods, actually the best I've tasted in a long time. Their cream cheese spreads are delicious, too. This isn't really a \"sit and hang out\" kind of place. It's cute but small, though they do have a couple of seats outside. It's a great place to stop in, and the people who work there are very nice. Love having this local spot for delicious breads."
+  },
+  {
+   "a": "Naria Dangers",
+   "s": 5,
+   "t": "Fantastic baked goods, sourdoughs, muffins, cookies, scones etc. This bakery is tucked away 2 minutes off the highway in Swannanoa and is the best bakery in buncombe county."
+  },
+  {
+   "a": "Lauren Stefaniuk",
+   "s": 5,
+   "t": "Ovenbird is fantastic!!! Everything was baked to perfection and I absolutely loved the Cozy Bear cider drink! Terry Lee and Anna were exceptionally kind, patient, and accommodating - they were very knowledgeable about the menu when I asked for caffeine free drinks. Yay for decaf espresso too! The service was relatively fast and the outdoor seating was enjoyable. I can't wait to see what I get to try next! 😊"
+  },
+  {
+   "a": "Ricky C",
+   "s": 5,
+   "t": "My wife and I found this on google maps as we were leaving Asheville. We wanted a light breakfast and decided to get some bakery items to go. This place was right on the way and we decided to stop here. At first we were a bit apprehensive because of the building and the fact that they only had a few items out. We were VERY pleasantly surprised. We got a couple items and everything was good and very reasonably priced. We have been to bakeries literally all over the country and this is one of the best, even better than the hyped up bakeries in LA and NYC. Very unpretentious and like I said, affordable. If you are in Asheville you need to go here!"
+  },
+  {
+   "a": "Michelle Raines",
+   "s": 5,
+   "t": "Fantastic coffees, bagels, breads, and sweet treats. I was so thrilled to see this place thriving. Stop in and get one of their amazing scones or freshly toasted bagel."
+  },
+  {
+   "a": "Debi Sarandrea",
+   "s": 5,
+   "t": "Being from Philly, we know bagels. Such a fabulous treat to discover that Ovenbird's bagels exceeded our expectations in taste, density, and variety. While we love their whipped cream cheese to spread on the toast we make with their seeded sourdough, I have to confess that we still prefer good old Philadelphia Cream Cheese on our bagels. But that's just us being picky! The chocolate chip pecan scones can't be beat. And the guava flaky pastry brings me right back to the Bahamas. Delicious!"
+  }
+ ],
+ "score": 78
+}

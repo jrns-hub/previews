@@ -1,0 +1,67 @@
+{
+ "id": "XE003",
+ "name": "Taco Truck",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "2313 Spartanburg Hwy, East Flat Rock, NC 28726",
+ "street": "2313 Spartanburg Hwy",
+ "town": "East Flat Rock",
+ "phone": "(828) 551-9748",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–9 PM",
+ "rating": "4.6 (227)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgG-UIhA6vBrWjwv9p_odn-BibfEOHeY9RKtQAM4tfjL4eBu4L9oMLodYGPUoR5V1m1J11gkt1lcwLqgHrEdQ-s8Mq3eFCtZXV2HYrvKOMQeogjo8PPmOAefavPZF7KhC5wvVQq1A=w3120",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM8sLoqSRV8WsRB_sne7iKmCmFpcduZFkYBdXUm9i4nzVu_dD2aOlaPCtkezSmT3g9XYD0azV0y83XruIubyrGvfaQoLWbjlUfdwdHp-p2KUxhyAJMOHAjFQr2AxHm1_sdWjvW9GA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMGhEqXYx8_CDbO0Bkp1rUlBqOoZkgjEd_Eh9jDGYcpJMrwVEcyZI-vnlwLBssYbwwUJg9R52nM2MafvFM-qJ5o5cL8-bD2CxB-Wtn2NBUZyhYNNU8yMScSpgoKhlOjUlXbW2RMew=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP1EslzsRdcilRUP_G23igb3SG-HZf1Pdu8A2aK11RLwAPi4ZCNYgoY_FDfz7mO6Goe46ZeYzwDaRfLf3qbOultL6RzwB1vs4GFkTCt3CEHk13cQU1zV-nqED5H3v2euOw3DIDn=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMiPtnNziFDxk3QXD_LEtFr_SD5unaMXCZgvztQFWNqmuFWMmcp8YAVP9SO-VcXVTSHg9H7t4RlCblcIZg19Nr-f9cblEb_6WqQc8yypTNUmFHr8JcNkOUmP5wrbdSCIBCnwfMV=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPw7RPe7uUUp0MUxrqdFn1OIqOXjjs0CLPPtbE7hf-BnwQcgllj4oLuGRe9pGoU9U0lttDXEWVC09Jm48BqJ1DxqzkJeP9uXTvWLoJmg2SwrLibBz7RwZ1-AQ_l34FYUgjmxk5V=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNhpDqFcpemUWvbgVJdYcSe96OakYli8uTbBGNyyd49ip7cKyaCLL22I90ZVf0_PDwsHQ9npYizQDXJktOzwKDElaTBEp7l-hXrBnluUm8-z1Mtvu9g4k7J5TLHHc5BBgQ2vEBIxw=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Lila Navarro",
+   "s": 5,
+   "t": "The food was fresh and they offer Coca Cola from Mexico. My daughter got the pastor tacos with shrimp and really enjoyed them. We got the vegetarian tacos with no cheese or sour cream they were delicious. Of course got some churros to go and wow they were delicious. The service was fast and very friendly."
+  },
+  {
+   "a": "Ryan Mesa",
+   "s": 5,
+   "t": "Awesome locally owned and operated taco truck located on Spartanburg Highway/US 176 conveniently located near both interstate exits for the East Flat Rock area. The taco truck sits next to/in the parking area of a Spanish store/tienda. The food was amazing and the prices were great too! The lady working the register is very friendly. Little English is spoken but lots of Spanish. This taco truck only takes cash no cards. They have a seating area for those that wish to get their food and eat there. They also accommodate ordering ahead for pick up, and out course the classic grab and go of food truck dining. I highly recommend this taco truck for anyone in the area, local or tourist! $3 for a single taco"
+  },
+  {
+   "a": "Eridanus Revna",
+   "s": 5,
+   "t": "Really good fresh food and salsa, I wish the meats had a little more seasoning but everything was still delicious."
+  },
+  {
+   "a": "Sam Reynolds",
+   "s": 5,
+   "t": "Very good burritos with a wide selection of authentic Mexican food, they have a nice sit down picnic setup with shade"
+  },
+  {
+   "a": "Wayne Montpetit",
+   "s": 5,
+   "t": "My first ever experience eating from a food truck in Hendersonville. Tried this place on the recommendation of a Mexican friend, was not disappointed. The food was outstanding!"
+  },
+  {
+   "a": "Kincade Tax",
+   "s": 5,
+   "t": "The tacos were so fresh, authentic and delicious!\n\nWhat a great find for us on our visit to North Carolina."
+  },
+  {
+   "a": "Austin B",
+   "s": 5,
+   "t": "Very good taco truck! Nice place to stop by on the way home. They're cash only though so keep that in mind before you stop."
+  },
+  {
+   "a": "Phil",
+   "s": 5,
+   "t": "I had the tacos pastor and they are some of the best in town!!!\n\nI highly recommend this food truck if you want delicious authentic Mexican style tacos and food.\n\nFast and delicious.\n\nI ate the tacos before I could take a picture, because the tacos were so good. I will update with pictures next time. 😃"
+  }
+ ],
+ "score": 70
+}

@@ -1,0 +1,67 @@
+{
+ "id": "AV052",
+ "name": "Rosita's Authentic Mexican Food",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "503 New Leicester Hwy, Asheville, NC 28806",
+ "street": "503 New Leicester Hwy",
+ "town": "Asheville",
+ "phone": "(828) 412-3346",
+ "hours": "Mon Closed; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–3 PM; Fri Closed; Sat 8 AM–9 PM; Sun 8 AM–8 PM",
+ "rating": "4.3 (72)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Whdqcd3TuhULS0voTcYDx6-iGq35OsBJsEbL5JnYj4wGsDzPmjj9Nx2EMTXIRRDFV94YRpf4Akcd32OY-T2cbSECNn9qLsGk86cDQC1ON8IrUt65YlYViA3autyQp56h7VlVuCZorESXGg=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMpe_z-Ga6oyrTxya_ExuikqfnY-RoRn6sTb21FToNcktBSJiY7udvT99QJ-AAID5HMnK9fxQy_lgAvfVrOCWLARpx2IlWIoA6wTKNYD1Hn4PgpXkEDB7RidF2hKjzDFoACQhsmMjQNXww=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMXcc1sPILL5_s7kxvbOlswDSNU3VYG4KFPMhBhREYCW8WlOD01lvqiAL70kDKbj6-cmpk7LEuNQBEXhZEYgtvE9BFwHczwyhT_cfoobuVLUHowa9j2E4No0MCu3Mnoj1ULaG6lUanHXrh1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOM6nvQtHlfkFEp5yC7hVjPMlgmMEvw9wbfH15gMFjrL_1xUzAWBuFWbu2YjzNGCjTcw4Wn0cNY3lgyKYeIuWKxpN-9gH6k9rEyvp9vYWayEvj3xjX7p6_uxBd_x8ra3QmxYIPfXov3bh-U=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPbZTz6yv0BNJTjiPcuZE3XjyLCGgb_9xD8--tSKP_WyJRMYK-8owmDx8pbXXmRm9Ig-VgEarVXOO1MFW6pstMkl_bqZEuNMAi8tNuiwi8uofk0QPGeU74RtXAQVP7oiPn4yP-LQnLdQzMT=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOko6eDi8hhshKShJes80GSqej1xFcwcrRsAJiYVZhyUFoDuMUbcOEsKeB3HgCBSSkQslyyus5RAV9PFektsN7TbE-dIk5aooSci_RuFnGouIJXvU1vE9Ait9HuTxjqNZfPSdjZuGkL8oN6=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN8HJqN8bw0TauVhNdNBy9CNeWqYI-rfn_tBXDigXZ7X-1Ap1TV-WZkFA2Cuh-uQeoe0o3pq-hp3fzKQKmgqTPtDTqgBTA9Fb88O-cd6mnxM2boWw0zs5pEArSWN8YWxzEJx_mSmNMsGnxr=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Michelle",
+   "s": 2,
+   "t": "Ordered a torta for dinner. While the service and the portion size was great, the quality was different. After opening the torta, I realized something was sticking out - only to find out it’s a hair cooked into the cheese."
+  },
+  {
+   "a": "Dain Vossar (Galaxy Wanderer)",
+   "s": 5,
+   "t": "If you find yourself wandering this side of the galaxy with a craving for true Mexican flavor, Rosita’s is a delightful stop. From the moment I walked in, the Force of friendliness was strong — great service with genuine smiles that could rival twin suns at sunset.\n\nThe chips came out warm and crisp, practically lightsabers of crunch, paired with a flavorful salsa bar that lets you choose your destiny — mild to spicy, smooth to chunky. My quesadilla was simple, cheesy perfection, with fresh lettuce, crema, and crumbly queso fresco on the side.\n\nThe atmosphere was bright and festive, banners dancing overhead like flags of the Rebel Alliance — colorful, cozy, and family-friendly."
+  },
+  {
+   "a": "Nancy Hyler",
+   "s": 5,
+   "t": "First time there. The staff were very friendly and helpful. The food is absolutely delicious! They make the tortillas and chips on the premises. Restaurant was clean and the atmosphere was spot on! You can taste the fresh quality! Chicken fajitas were fantastic! The seasonings are authentic. Portions are large! Highly recommend. Laura was very sweet!"
+  },
+  {
+   "a": "hermetic moth",
+   "s": 5,
+   "t": "I'm from the West Coast and spent a lot of time in Mexico while growing up. This place made me think of that. I just had the best chicken taco I've had in years. The chips are clearly made in house. Staff are so nice. I can't wait to come back."
+  },
+  {
+   "a": "Cole Ford",
+   "s": 5,
+   "t": "They have a variety of tacos that you don't see many places like beef tongue. The marinated pork was fantastic and they have the best chorizo I've iver had (I'm a white guy though so take it with a grain of salt). I found out that they make their chorizo fully in house. They also have house made tortilla chips which are a nice change of pace from many \"typical\" Mexican restaurants. Give this place a shot as soon as possible!"
+  },
+  {
+   "a": "Austin Chandler",
+   "s": 5,
+   "t": "Great food, good family environment, relatively fast for a sit down place and if you’re looking for good Mexican food without tempting your sobriety with a XX or Margarita definitely check it out!!! They don’t have much of a food selection, but what they do have is legit! Not sure if it’s just because they haven’t received a liquor license but they don’t serve alcohol as of 8/7/25. Unfortunately their salsas resemble those from a jar at Sam’s club but they do have a choice between Mild, Chipotle, Spicy..etc. Not a deal breaker for me because their AMAZING tortilla chips were flawless BY THEMSELVES. 110% best Tortilla chips in WNC!!! I’m sure this place will only get better as it goes!"
+  },
+  {
+   "a": "Jazzy Jimenez",
+   "s": 5,
+   "t": "I saw this place online and through the reviews, it looked like the food was good because it was originally a food truck before it became a restaurant. We came in as a group of 10 and everyone enjoyed their food. As a daughter of a Mexican family, I can say this place is worth it and authentic. Would definitely come back again on our next trip :) I got the chilaquiles with salsa Verde and chicken, as well as 2 tacos de lengua."
+  },
+  {
+   "a": "Neil Tidwell",
+   "s": 5,
+   "t": "Big fans of the food truck and wanted to try the restaurant. Extremely friendly staff, clean, and great food. Authentic flavors and even had nopales - new Mexican go to in the Asheville area."
+  }
+ ],
+ "score": 66
+}

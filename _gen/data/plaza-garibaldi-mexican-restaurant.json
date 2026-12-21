@@ -1,0 +1,70 @@
+{
+ "id": "BR032",
+ "name": "Plaza Garibaldi Mexican Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "76 E Main St, Brevard, NC 28712",
+ "street": "76 E Main St",
+ "town": "Brevard",
+ "phone": "(828) 884-2090",
+ "hours": "Mon 11 AM–2 PM, 5–8:30 PM; Tue 11 AM–2 PM, 5–8:30 PM; Wed 11 AM–2 PM, 5–8:30 PM; Thu 11 AM–2 PM, 5–8:30 PM; Fri 11 AM–2 PM, 5–8:30 PM; Sat 11 AM–2 PM, 5–8:30 PM; Sun Closed",
+ "rating": "4.6 (475)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/plazagaribaldibrevard/",
+  "https://www.facebook.com/plazagaribaldibrevard"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgobJNFxrrutYiBeMsgm4dTFU3v-o-pNkpCaKgzeDxvdeDzJSrHeiFbSZbLa0JNr9YyETW3D0y--JkbzOKNoF44iHWsmw8XFG2Jq81bRwausXnOSt6hUdvutaghMWSaZJmZ_7sToA=w4608",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMfIiNyGd6XQYuKpCcqOO02RghpAdq-SjMoj226S0W9evD0klPU2w3u6wVse4eHHo0-PuYmWi-ZWbyIZ-h_B0EgLw-2ZDji8YRoUAUB59-kC1Ni6tF9A5-abK9mMke68CCzthS5YA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMZe6nEav03x6UlYe60kachs2j2TJz0MUNzhJLWABIREWVUrGYBx-sjjGhHd1rXLi1b5TVsmBcLFud05hlcZs9qji1ankeWWGG7JGHbYfhjRaoyNhrwvqeIaocEYzit7EIiV76PTLsGCJi3=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNRmmwEJWUF_qaD0b8gYlrp_c5jOoJ_c07IKVATYsy-y_ijX7JSwKjlnnlEVoupnWVidn7lSI6PeVqAm9gp0FArxIwe3wwQM5xpDWwgOHOya33xIZiv8naS61ucCg_if1-80jk8IHgcsg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOOIaizcCAsgc-y8lQ_HQ4vvnhJ2JOm517FO4HmUQ1Id4z0sgkxO_3jfyf2o1MUHXukfRa22IiX1wuWEaL23k3Jo9u_Zo-Zx2oYSJUl_pDxtzBxyGBSwUytEfgmanN0eBlp0MFWwVn6I8-o=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPiwUbkvaNoHTm4HU6ro9H5DB6vJHmSZ6uvbDC46KjkSNb9ZVTJ64bR9cuSJSAr4GF-SE-GzW_98SN76JVijkGvaV-ZQLipBkghCfY5XxFdl0VoLHBhhsvMi1OsEp4f9G3JWslWzW6UIIc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMVNYIcqH625kH6-ruBBlyWVqPt-f0_MblXoWvSpm27P_urC3Ym9CpTwW1wLEb9FkIdQZcvZukChG9aBVQOdmNQlcg-B1UK3q1Pn66nJSGYEmoNe3ka1aOqiLUv5GmDWg7F3as4hgJ3mLWj=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Richard Webb",
+   "s": 5,
+   "t": "Fabulous meal! All cooked to perfection. Great flavor and sides. Best prices of any restaurant in town. The owner is an accommodating gentlemen that attends to all his guests as friends.\nWe enjoyed all the festive Mexican decorations like carved & painted artwork in the booths. The painting above our seats was done by an artist supremely skilled at rendering fabrics. Look closely and enjoy.\nThe relaxing music suited us beautifully in a Christian genre instead of head-banging noise.\nDon't miss the salsa bar.\nWill highly recommend to friends, and we recommend to YOU."
+  },
+  {
+   "a": "Betty Hunt",
+   "s": 5,
+   "t": "Beautifully decorated and family friendly Mexican Restaurant in Downtown Brevard. The first thing we noticed was the serene Christian music playing.\nPrices are so much less than all of the surrounding restaurants!\nWe ordered the Texas Fajitas, which included chicken, shrimp and steak with peppers, onions and tomatoes. A side plate of guacamole, sour cream, Mexican Rice and Refried Beans accompanied the sizzling fajitas. This is the FIRST time I have had Fajitas that were NOT overcooked. The beef, chicken and shrimp were all perfectly cooked and tender!"
+  },
+  {
+   "a": "Alex Werner",
+   "s": 5,
+   "t": "its a quiet restaurant with excellent service and authentic mexican food. its is probably the best mexican food ive had in brevard. its locally owned and the restaurant owner is always there working.  the food is relatively cheap and inexpensive and the food is very filling. they provide chips and a salsa bar. this is an amazing restaurant."
+  },
+  {
+   "a": "Rich Brown",
+   "s": 5,
+   "t": "Good food, very friendly staff. Everyone is greeted with a welcome, it’s so nice to see you. Not sure if it’s the owner or not but he sure is happy. Lol\n\nThe hand carved chairs and tables are a really nice touch. Lunch was very reasonably priced at about  $8.50"
+  },
+  {
+   "a": "Ariana Ownbey",
+   "s": 5,
+   "t": "The food and service is amazing! The owner is so nice and you can tell this is a well run family establishment! You won’t be disappointed with your food, service, or atmosphere!"
+  },
+  {
+   "a": "Luke Darling",
+   "s": 3,
+   "t": "The food here is okay, but leaves a lot to be desired. The rice is very dry and fairly bland. The food is not very authentic. The salsa bar doesn't have many good options, either. The staff was very friendly!"
+  },
+  {
+   "a": "Derrick Gardner",
+   "s": 5,
+   "t": "One of favorite local spots. They have plenty of seating. The owner and all the staff are extremely nice. The food is great. Pretty anything you want to get will be good. HANDS DOWN.. THE BEST ENCHILADAS YOU WILL FIND ANYWHERE!"
+  },
+  {
+   "a": "Ronnie Cole",
+   "s": 4,
+   "t": "I had the chori pollo which is chorizo sausage, with chicken, mushrooms, and bell peppers, covered in white cheese. Excellent dish. They also have a salsa bar which is a bonus. Super friendly service.  Will definitely be back."
+  }
+ ],
+ "score": 72
+}

@@ -1,0 +1,65 @@
+{
+ "id": "MH017",
+ "name": "Town & Country Hair Fashions",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Beauty salon",
+ "addr": "705 Carl Eller Rd, Mars Hill, NC 28754",
+ "street": "705 Carl Eller Rd",
+ "town": "Mars Hill",
+ "phone": "(828) 689-4650",
+ "hours": "Mon Closed; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu 8 AM–5 PM; Fri 8 AM–5 PM; Sat 8 AM–5 PM; Sun Closed",
+ "rating": "4.9 (50)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7B9tGcu2cL9Ln63rXAyvhrNT2sIWNvrQww2KUcMNnY8dnBHbj1xYz7O9w_z8DeQW-pkIT9EOiKgcXhzEs7byqHDq38--2c220NBRBaNXafQOshja3DPnlFa6uG1azz4b7Aox6Aw=w1529",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPqJrHlSdu0UDQrocXCb5iYJIU4xG_P3UI_UvLZprMml-iJSrxU6jlzFmTWqWHiO4odkealGf_pxxNAA6rqjIWdQ5ehtfC4huYla7ZeuNHDxU77gNWrwsd1r09nRUM__eAY7QmNUQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOtla3E0MRXIZ1YQpBFMiJ6318Hyu1QMzXPimX0oH6xVz04_oAxyaM82mpm0uBnrgTjkeMjizo7R6eL11LQ2tGfBPZEhtabJqGfkSTk9KDQdeNdZyJCBmS0qV6tdx7S2wjQvA3K=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMQlRy4vilwVSrbTDZ0_pfmCyrmjL-ULLeryz8sP6mYyqGP9PWAqfKRK6mTkj4vhdGIM0bqURbexq7nlP4Mz1JEOGTEn47Ov1H68P-Q283pjutEpx4Nru3hHfgObLwrE1naIcYh=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN3VnhFKgAppfylu4aI2UAiPfmelLrt865j1NQRrxXcxbl9EVzu72jTFl9LE_l1gP5u3pKHA4iw5ix7kgFId6cN5-nDof7Hm5xet4_xJGz8KQ-lDOoom7Pu9jjdUsDuWbFClqto=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "S F",
+   "s": 5,
+   "t": "I’m always weary of going to a new place to cut my hair, as I’ve had plenty of bad haircuts, but Donna was great! She was very sweet and listened to what I wanted. The haircut was quick and very reasonably priced. I would definitely recommend Donna and plan on seeing her again in the Future."
+  },
+  {
+   "a": "Amanda Swaney",
+   "s": 5,
+   "t": "Lisa took care of my daughter and I, has our hair in the best shape it has been in years.  Won't do anything to your hair that she don't believe will do you justice.  Wants you to look your best when you leave her shop."
+  },
+  {
+   "a": "Kim Barnes",
+   "s": 5,
+   "t": "I had to take my grand baby with me to get my hair done and she had a rough day with her tummy. All the wonderful ladies helped with her so I could get my hair done and my hair turned out beautiful. It was done by Lisa. I recommend T&C!"
+  },
+  {
+   "a": "Angela Buckner",
+   "s": 5,
+   "t": "Lisa Davis Arrington has don mine and my daughter’s hair for over 15 years. She does our cuts, perms, color, straightening and styling. I wouldn’t trust anyone else with our hair."
+  },
+  {
+   "a": "R A Link",
+   "s": 5,
+   "t": "Wonderful salon! Lisa is my stylist and has been for several years. She does beautiful cuts, styles and color for my Mom and myself."
+  },
+  {
+   "a": "Sharon Phillips",
+   "s": 5,
+   "t": "We always love getting our hair done at Town and Country Donna and Lisa are the best!"
+  },
+  {
+   "a": "Shannon Blalock",
+   "s": 1,
+   "t": "Cut wasn't good - didn't fix my hair at all after cutting it and charged me 25."
+  },
+  {
+   "a": "Jannetta Clark",
+   "s": 5,
+   "t": "They are amazing Steven did an amazing job I couldn't  be happier"
+  }
+ ],
+ "score": 66
+}

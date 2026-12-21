@@ -1,0 +1,67 @@
+{
+ "id": "HV060",
+ "name": "Feta Flav",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "147 1st Ave E, Hendersonville, NC 28792",
+ "street": "147 1st Ave E",
+ "town": "Hendersonville",
+ "phone": "(828) 243-6094",
+ "hours": "Mon Closed; Tue 12–2:30 PM, 4:30–9 PM; Wed 12–2:30 PM, 4:30–9 PM; Thu 12–2:30 PM, 4:30–9 PM; Fri Closed; Sat 12–2:30 PM, 4:30–10 PM; Sun 12–5 PM",
+ "rating": "4.6 (231)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgopkvGGqker9immokUX5YmhRQ-zoy1_vc2_xap0fugbJBZjXJnmVP1Bfl6zwZWBBv99FJET-4eIv0LHcwDsNyjoccbXOD5fvhi6TO7sCGHGO610Un8Qhl92jFmYppmlIIdk6Yot6Z8gYWK=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMOuvVY9Yenc7_qcHGxNWMYF2T8VFeGtRcIvddF8koq38BXAgpZ0MFfeCQhImyB8cRBPPUhFWt2o27i3jWcksO4TKPS8g1nNSwoRKPnVgS9mszx2MOaTw8eP_cpSeUZ6mympbr40hKwobjD=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMP3hD7Ix_sXPHxF5PVPyBNKj9f9UhFyd2v98l6TEvlbYTyqIT9dTm9HEo0-7xf3_c6dBVab9rf1G8XeYzm_vElldvSNXOn45jILw7k6H8tqmVseSU4cEeR3pzRv_5D03wN9rEE5xZbzmw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNsDvBGIiiUbyDrw79J_FaR3uZ3lWYUfAO1Zo-nSGJfXI4DvIw_7A17LUsQlle1K7ingCY3fsprLc2FG5W538Im5vUbkq1t_CqIPXR9-2Tmq8L_YNn25HAgsWH9MEoYvbDT3hqOqSBd3Qs=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO2pj2jtl2R44R9gqakVbFKhUvpKuBqEiBBHK66sq4rdeFSTGv0fgR-TwS8woVMU00q3cX2pmtD0AjBji0JFmSRZQFXEgWfQ-FNCAYOU2uWs5cPv9pPy7XfZM-ViqjJnV35OQon=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPJKzV0pbhXVid9Nhhs7ng9ba_nGoaZUbMLxHdJHWRPfI-V6R4OLmTio2bjrmz5IICaG6RgrWv7av1siLIjMB0Rq6pZXzJes7nz41sQYTWIVMNd6XzbFpNcbVrdaSCNwhYXhqPfrw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO71YpQUJmHQMTv4GINEXMtbBB7lZHbRe2gcD3Bfwqdj-fkd1z4VXMh8FXUcygAb66_qFT_4VtsmaHHD07gz4DWOnp5ghjkGjWi_7vV6D38KAMqNl2dl9aRybHOLblqU3aLcJqv_40AUMg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Kelsey Varga",
+   "s": 5,
+   "t": "So grateful Feta Flav is now in a permanent downtown location! I grew up with Greek takeout being a staple in my house and this menu satisfies all my cravings. They have the freshest ingredients - their tomato’s are always perfect. The hummus and tzatziki are perfectly garlicky. It’s really the ideal pairing with Oklawaha beer and always a fun time! It’s great to have a new lunch time spot as well for the working crowd and those just getting off the golf course"
+  },
+  {
+   "a": "Hung Do",
+   "s": 5,
+   "t": "We had the lamb gyro and the Greek salad with pork, they both were delicious and tasty.  The grilled octopus was just ok.  Good service & a very clean restaurant. We enjoyed our lunch, on the way to pick apples at Stepp’s."
+  },
+  {
+   "a": "Joe Dinan",
+   "s": 5,
+   "t": "Feta Flav is one of my favorite spots in Western Carolina. The gyros are incredible: perfectly seasoned, generously portioned, and wrapped in warm, soft pita. The salads are fresh, vibrant, and full of flavor, not an afterthought like at so many places.\nWhat really sets Feta Flav apart is that they do so much more than Greek food. Their burgers are amazing, juicy and cooked just right, and honestly rival any burger joint around. And whatever you do, save room for dessert. They're to die for!\nJust as impressive as the food are the owners, Alex and Ashleigh. They're kind, patient, and professional, and you can tell they genuinely care about every customer who walks through the door. It makes every visit feel welcoming.\nWhether you're craving a classic gyro, a great burger, or something sweet, Feta Flav delivers. Highly recommend!"
+  },
+  {
+   "a": "Chad Green",
+   "s": 5,
+   "t": "We have heard about this little spot in Hendo for a little while and today we decided to try it.  We spent a week in Greece in 2022 and had some great food.   This was the most authentic food I've had since that visit.  We started with the spicy tzatziki and pita which was not too spicy and wonderful.  The best tzatziki I've ever had.   We shared a lamb gyro and a Horitatiki salad.  Best gyro around and the salad was amazing!!!   The service from the friendly family owned restaurant was also great.  We loved our experience!  We are definitely going back soon!!!!"
+  },
+  {
+   "a": "Eliza Brooks",
+   "s": 2,
+   "t": "Everyone working when we went in seemed pretty uninterested in being there (on their phones and sitting down). The venue itself was kind of cool, but very limited on regular drinks since they share space with a brewery and all drinks are ordered through that side. The tzatziki sauce didn't have any cucumbers in it, so no nearly as refreshing, and the fries were not great, everything tasted heavy. None of the food wowed us, the Greek nachos had queso as well as tzatziki and was just weird. The only nice part of the meal was the chicken and that was well cooked."
+  },
+  {
+   "a": "Janae Daley",
+   "s": 5,
+   "t": "My husband and I love this place. The atmosphere is great, the food is phenomenal, and the service is wonderful. We've been a few times and met both the owners, tried numerous dishes and were always impressed and leave happy. On our most recent visit we got the spanikopita and rice, lamb platter with potatoes and green beans, and baklava and loved every bite. We've also had the crab cakes, lamb chops, Greek burger, sea bass, and pork kebabs and it's all been so good!\nI included pics of the lamb platter and baklava, we devoured the spanikopita before I remembered to take a pic"
+  },
+  {
+   "a": "Jensen Beaty",
+   "s": 5,
+   "t": "Glad to have another family owned restaurant in Hendersonville. They were great as a food truck, nice to see them grow into a stable location. My mother and I had the chicken gyros and split a baklava. Both items were excellent. The feta fries are seasoned to perfection. Stop in and give them a try!"
+  },
+  {
+   "a": "Sarah Friedell",
+   "s": 5,
+   "t": "We finally got to try out HVL's new Greek restaurant Feta Flav tonight. It was delicious! Some of the best spanakopita I've ever had anywhere. Service was wonderful and we got the most insane piece of baklava I've ever seen (desserts made by an in-house pastry chef!).\n\nPortions are hearty- my husband and I both have great appetites but took half of our meals home. The prices seem very fair for the high quality and quantity of food served.\n\nLoved the colored pencils and white paper tablecloths so you could amuse yourself while waiting for your food to come out :)\n\nI'm so excited that this is local and we will gladly add this to our dining out rotation."
+  }
+ ],
+ "score": 70
+}

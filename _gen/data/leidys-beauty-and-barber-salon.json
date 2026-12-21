@@ -1,0 +1,67 @@
+{
+ "id": "FL086",
+ "name": "Leidy's Beauty and Barber Salon",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Barber shop",
+ "addr": "2958 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "2958 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 301-3953",
+ "hours": "Mon 10:00 AM – 7:00 PM; Tue 10:00 AM – 7:00 PM; Wed 10:00 AM – 7:00 PM; Thu 10:00 AM – 7:00 PM; Fri 10:00 AM – 7:00 PM; Sat 9:00 AM – 6:00 PM; Sun 10:00 AM – 1:30 PM",
+ "rating": "4.8 (52)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbmG0tCPgk3NIKNUP8Czq3jy5YLOWcNipae_skT3Y26otPdzuIQxd9fQOdT0flDd8dhDKlo--I98e7SzhJduerpyvbfOSgjjvCzY67Vi8Wza_sla9updfO-ck4dKFJaPyWkRYyA1aXuh_f=w3216",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP-90na1nFDiYigeBt4PJedycXXKa9vAgwG6R3KcFXa8fcWFTzv4nt3W43xzoWUSEoOXL6jebpJFuUfPvYK4ZqUI8wQldjN0Ql0r_OLOwOw5XqeX4qdqSRAH4xNzdjlHchp_5Ah7Tlgtpoe=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOuGJTONDdjjuMQ3xjgmXrkUbkgEMkwFKPh1rfAlMRGRSGWtwPS18UiPnQJcE28XCAqz3jyBz4xxblqXJqpsxHnsMt1NIfXK4H3XRhEoU1i20XCE61-EsDdB8UKrC7xyNPHDphgocm84X1R=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMkf_d5UcGZmOC9xJpV6Kj9QV7LQR3Vn2LfqqHo0aA8yl2PaYw9yIuF8hNl19NbojXlljhCBOdU37PQp8BNhaMC5Tzqwf9KYNhzuV_1dT0Jy_qR1hR-uWcthGIKQ1hSpPPtsi5hfdrrAp1d=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP3AfQx8UAoO4ZDNKb6R57ryV44YfFAtQiWBFZ6g6NTVpnz_NyGOrxdJ-hyCtOIsX-6cGsQe4ON6QV7PgRsxRTAKV70tofObh_8Qiudp2bSIVhESNVWda7N_YTaYwA2wCqQlCLa7ZxRl9F5=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM-w6V9qHDTUIkrkCrLS0kQeSugJ7C6h1pJKTdJUhXo02CExChIeXXoANT8imlszqSZ30OAfZ1JgqAbpShLqVjN9e92igoTgPzIabovYR32aKZQTNSaH2Y-GLiDDDLqq_fvQ9fjJyBXKyq0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPZY20cynzaIMCp-MwEXhw4uiWE-8SVGcMKDf6A-4pwdin-cBiX5ItzjRrIWHw_RRYZ0zfx9EZkdesZgyRsrbuGc4q6YfAa4fCZVQ1rAoyAAxDKge3waw0NJwC3s6IaGcKf5pp6xBVP6-c=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jocelyn Morales",
+   "s": 5,
+   "t": "Such a welcoming and pleasant experience. I just found my go to person for all my hair needs. Such a beautiful cut and attention to detail. Leidy was the best! My boyfriend also got his hair cut a we loved it. Both hair stylists are amazing! We’re definitely coming back as regulars."
+  },
+  {
+   "a": "Walter Irizarry",
+   "s": 5,
+   "t": "Valentin is just amazing. I went from really long to short and he helped me find the perfect cut. He really did a tremendous job. I'm very happy. I would feel good sending anyone here."
+  },
+  {
+   "a": "Elizabeth “Nicole” Long",
+   "s": 5,
+   "t": "Leidy gave my 9 year old son the best haircut he has ever received! She did exactly what he wanted and he left so happy. We will be going here from now on! Fantastic job, such nice people and great prices!"
+  },
+  {
+   "a": "Nery Noveron",
+   "s": 5,
+   "t": "If you’re looking for a good barber I highly recommend leidy! I’ve been coming here for a while now and never fails to impress me, definitely my go to spot when it comes to getting haircuts. Very professional, Great cuts, Fair pricing, and very friendly environment wouldn’t go anywhere else!"
+  },
+  {
+   "a": "Jay Breez",
+   "s": 5,
+   "t": "If you want a great haircut for an even better price, check them out! :D\nLeidy and her co-worker do absolutely fantastic work! I found them about a year ago and for the price, they cannot be beat! Under $25 for a FANTASTIC fade with line and they are quick but the quality is still exemplary! :D"
+  },
+  {
+   "a": "Juana Rodriguez",
+   "s": 5,
+   "t": "If you ever need a Taper, Family Hair Cuts, Fades, Hair Colors, Eyebrows, Hair Styling, Manicurs, Pedicures Leidy's Beauty Salon is the place you need to go. Her employee and her are amazing. Her salon is always clean. They both have a great personality. I love coming to get my hair and kids hair."
+  },
+  {
+   "a": "Emily Lopez",
+   "s": 5,
+   "t": "Leidy salon an excellent place for a balayage 😀, excellent service and very friendly, I felt at home thank you leidy salon for your excellent service"
+  },
+  {
+   "a": "Sean Brown",
+   "s": 5,
+   "t": "Valentine sure a great job.  He's been my go to for my monthly hair cut."
+  }
+ ],
+ "score": 70
+}

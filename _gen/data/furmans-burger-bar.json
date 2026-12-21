@@ -1,0 +1,69 @@
+{
+ "id": "CA010",
+ "name": "Furman's Burger Bar",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "738 New Clyde Hwy, Canton, NC 28716",
+ "street": "738 New Clyde Hwy",
+ "town": "Canton",
+ "phone": "(828) 492-1777",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–9 PM",
+ "rating": "4.4 (312)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/FurmansBurgerBarCanton"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrM8Co40NNoIWLIDdPL0V-uS24nP0e31mxlyCED17zkDYadKnmzWkfC0JlIGM_-n06kUcCHqUdYIJUg04m225nqLdPKzQHZpC7Qh2AP-WoviQmWAd1O5Pt0AHH5Rk5GQ82hTjFZRc3AR0J=w2856",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNg-1YnIm6E7NsV3qQuWjew7XwmpRofM4EvOxihvVkzhl_Lv6C5flAXzXAdvdtuE_SHkpu9FKdEgLkrSJOzILMym76bMYyRXKie4U42Am-FGZ5vyyEASgf2NtYG30e2jaXzAEVuD5APAu1v=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNNu6M9595D-ZbophgKXxy8o1xN2tRQPQwxWSGdZ1Z-_fjEQ474CEeqC60lJuObKkcGmKyBZH5_TN1jjsU0APX2PzLxveAnUVMkkcaz_VthKOcKrFB2jxpMuKQ2OG697EDpx2C3=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOgBfkT9SJbJMXn5V0djix16qrRGxlmoRKEPRkz7cG0wsiYwyYXe_fLqsfEpawglskFP1sTvUMWDf4KXEzekLy5v9a18K0ud-ldMyRtLvjgHBs46dx3fIhYOIRYUMGNpy6eOWWRmeZBIXms=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNnJRB-177gfKJGN6MqVawBCFOf-U87okva8p42DepLhnDNfXspNLawCF0l9rtRSExvfa78saGYYDMV-fGjx47WIyCFidQBxZjbDiL3chO-5csOJ6RMwSZkyiHgWrheLsUegZAIJ_kIqDSv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMtdlSAf4d3H2UO8fN3Urvle1SijQs-DStu3KXnmm5FHGO5kWXYboGxPRL6J4cI9DICSXK5W00fxqCbcYFNNqY0sDy1zjmIggGtiHwefGml8mKlM5Y3HJJ_B-XPq9Xwcokq_MH4XA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOcT-diSTa-3a9NOazVsCWybGZweeh07GIu4Erm56eJEK02doyROloAy20KOKw37lERsSrpbHJC68wk98upcoqMBN5-ViR9hG9aihsqFAgGnpEfOy8knTCT4vUHOxzjdwwm2ANo=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Shannon L",
+   "s": 4,
+   "t": "This was an awesome pit stop on the way up to Pigeon Forge from Greenville. Service was friendly and attentive, the fries are outstanding, the burgers are decent with a great variety. Next time I’d get the nachos because they were massive and looked amazing, but overall this was a great stop."
+  },
+  {
+   "a": "rose spivey",
+   "s": 2,
+   "t": "This was our first time and we were looking for something different. It was different okay. Our waitress and the ice was the best things about the whole visit. We ordered the cheese curds which we both normally love and they were burnt. I asked if that is the way they always were and was told they use various brands and some of them cook differently than others. She did offer to have them redone for me but if it had something to do with the brand that would not have helped. My husband ordered a cheeseburger which he said was very good and fries. His fries were about the only thing that was not burned. Even though his cheeseburger had a good taste, it also was black. I ordered the Hawaiian chicken sandwich which the flavor was good but the onions Were burned as well as some of the pieces of chicken. My side was okra and it was also too well done to try to eat. It was clear to see that we had Not eaten our appetizer or my sides But no offer was made to remove anything .\nWhen you pay 50 dollars for a meal for For lunch and it's sandwiches ,you expect it to be a little better done than that.\nMy husband felt like The people who were cooking were too busy talking and watching ball games to really pay attention to what they were doing .\nIt was our first and last visit ."
+  },
+  {
+   "a": "Lettie C",
+   "s": 5,
+   "t": "This place has the best hamburger steak with mushrooms and onions. It was cooked as requested and I appreciate that. It also came with mashed potatoes and fried okra. Our waitress was friendly and kept check on us the whole time we were there. I also had a bloody Mary and the drink was phenomenal. So I will be a repeat customer being this was my first time eating here. So I highly recommend you trying this place if you're in town. You'll be pleasantly surprised."
+  },
+  {
+   "a": "Steven",
+   "s": 1,
+   "t": "Quality of ingredients and standards have really went down hill at Furmans. What used to be the best place in town to get hotdogs, is now the worst. Seemed to be no supervision the night of 11/13 as the kitchen staff spent more time harassing the servers than putting out quality food. Cold cheese on a stale bun? No thank you!"
+  },
+  {
+   "a": "Alley",
+   "s": 5,
+   "t": "Wait staff was very nice and knowledgeable of celiac /gluten allergy . Food was amazing . Price was good too .  Alexi was are awesome waitress"
+  },
+  {
+   "a": "Jon Ortiz",
+   "s": 5,
+   "t": "Furman’s Burger Bar in Canton, North Carolina is an absolute gem, especially if you’re a wing lover.\nThe prices alone are incredible, and the deals make it even better —\nWings Wednesday at just $0.75 per wing is hands- down one of the best values around.\nYou do have to order them in increments of six, but trust me, that’s not a problem once you taste them.\n\nThe teriyaki wings were a surprising knockout — a solid 10/10.\nThe flavor was perfectly balanced, not overly sweet, and incredibly satisfying. What really sets these wings apart, though, is the size.\nThese are not tiny, itty-bitty, random miscellaneous pieces of chicken — they’re big, bulky, thick wings absolutely loaded with meat.\nJuicy, filling, and cooked just right.\n\nBetween the delicious wings, unbeatable prices, and generous portions, Furman’s Burger Bar has officially earned a spot on my must-return list.\nHighly impressed and highly recommended! 🍗🔥"
+  },
+  {
+   "a": "The Mad Biscuit",
+   "s": 5,
+   "t": "What a great find. Long day after paddling... wanted a burger and saw Furmans on the way through Canton. Girlfriend and I sat at the bar and there was a good crowd in the restaurant for a mid- afternoon lunch. Kelcie was super responsive and friendly. She digs working there and it shows. We discussed the menu and ordered a couple of burgers with a few changes. The burgers were huge... double patty smash burgers... the bun was perfectly toasted, veggies crisp and the patties had flavor.  Fries were crisp and hot. They have beer on tap, with a few good spirits. As good as the food was, the positivity of the staff and the warmth of the local community really stood out. This may be a staple afternoon after Sunday Fundays."
+  },
+  {
+   "a": "Julie Bloodsworth",
+   "s": 3,
+   "t": "Service was good, restaurant looked clean, but the food is mediocre for the price point.\nWe don't eat out very often, so $36 on two overly salty diner-style sandwiches with some fries seemed quite high.\nJ-Ro's has better quality and prices; just have to check their hours before going."
+  }
+ ],
+ "score": 72
+}

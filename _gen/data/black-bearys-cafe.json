@@ -1,0 +1,67 @@
+{
+ "id": "OF008",
+ "name": "Black Beary's Cafe",
+ "kind": "business",
+ "group": "food",
+ "cat": "Ice cream shop",
+ "addr": "14 W Main St, Old Fort, NC 28762",
+ "street": "14 W Main St",
+ "town": "Old Fort",
+ "phone": "(828) 668-6242",
+ "hours": "Mon 10:30 AM – 6:00 PM; Tue 10:30 AM – 6:00 PM; Wed 10:30 AM – 6:00 PM; Thu 10:30 AM – 6:00 PM; Fri 10:30 AM – 6:00 PM; Sat 11:00 AM – 4:00 PM; Sun Closed",
+ "rating": "4.6 (158)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIwe1TDv_NYKFqR9lvgQFldNIY3U_NxdqX0TeSfZQrGLhNkHArp3GCFTEH9byWYtP4lSRMQS8a371_xwrO8nq1yKWlJbNfTlxoKpyRgf55X76UnWzf9VG-Ezfqo5Z5R7fEHe4hBg=w1920",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOhrsuHjFTfqt6IMhjwUi-2RLMPZ_k8oDAtKD-Ow5VyrfUxeL3Q8iELX84vgcuebQEg_1AQjNSoiADA8YqL-svhQs1KWgf9adT0k8Fs_SVUhlx8a0AvYGDuYXD2ymG0DmlscNrJNQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPf-iDmS1OU_6NBpHUo5M7b19RjHhDTL73hRwhu6aTuis2jdH3F56pocJFRqnnb2ApYN2-CHgRzXrfxRBzzraGo0e-ow-LmrXY-r9NlsVP3GBqHZb7yphEYlUsV3gUPeNCSm0s_8g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP9_EKcHO3aj_oSXLUcUyNwS6Km8BdgIzsa8KFVI2G91b6UDfGTO-B7028uIQom-iMRD_wxp6dpVP_4-in_GnROpI06qEOgPDFXkFcLID-QxdgHHcBvKdg10SazcqazoG19IoL4poNtMRrX=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPnkLaW5FM1bnYrjD3TVWhPWad37WH56C5LiUn32i7wh4OXEJqtQgG7T2krONJE6X_IzNw2AR2qHOjMP2OcACi4B8bMiMQ537tYjNSNy8JdPYpPt2vIIpCBbHPP5Z0zUB7QLwa50xbR6Rom=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPCZKJfYGKWY9_UlD9e4f481j2lE5wLeIDmBIChJxR9jqr9GlsLa7r1ij29a9Ekpo6NV8mE7qHThGjAN8rpsTA4H7JmFp5lv_T-5HwwJ2wsE9UQiAyq9NQT6PmITZBSLXozz-0B=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOnOavJJvCE3d5I4K_RK6NQpl6C3XLc_OdRptHDSfLcR23LsY25A8p0dL0k1O1MYe3YReNzu8ZZKn4Tcx4zKqrp-1gxGH_d0vSmCKV6WuGfH7EzZG4jcnGMIMCkYsichsYMFsE=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jesus Sanchez",
+   "s": 5,
+   "t": "If you ever find yourself in Old Fort, do yourself a favor and stop by Black Beary’s Cafe—it’s one of those places that instantly makes you smile.\n\nFrom the moment you walk in, there’s a nostalgic charm that feels like stepping back into childhood. The atmosphere is warm, simple, and full of that small-town magic that’s hard to find these days. It’s the kind of place that brings back memories you didn’t even realize you missed.\n\nThe milkshakes and malts are absolutely delicious—rich, creamy, and made just the way they should be. Every sip feels like a treat, and honestly, they alone are worth the visit. You can tell everything is made with care, not just thrown together.\n\nWhat really ties it all together is the service. The staff is incredibly kind, welcoming, and genuinely happy to have you there. It’s the kind of hospitality that makes you want to linger just a little longer.\n\nBlack Beary’s isn’t just a café—it’s an experience. A sweet little escape that takes you back to simpler times, with amazing treats and even better people. Definitely a place you’ll keep coming back to."
+  },
+  {
+   "a": "Sylia Smith",
+   "s": 1,
+   "t": "Not a fan. Fried pickles aren’t fried at all. No crunch or crisp to them at all. I’ve never seen thin, liquid ranch before and it did not taste that much like ranch. Onions on burger when there wasn’t supposed to be. Double fudge brownie shake tasted like it was made with something old. This was my first time eating there and I think I’ll choose the places I truly trust and know have good food."
+  },
+  {
+   "a": "Ashley Taylor Gouldthread",
+   "s": 1,
+   "t": "Local food spot. Food is average and service is horrible. Me and my husband went for lunch the other day, had 2 different people bringing drinks with no communication between them and our actual waitress got a personal phone call on her cell in the middle of taking our order and she ANSWERED it!!! It may be a mom and pop restaurant but that was HIGHLY unprofessional and really rude. Unfortunately with that experience we won't be returning."
+  },
+  {
+   "a": "JENNIFER WARD",
+   "s": 5,
+   "t": "Blackberry burger, add pimento cheese was amazing! Burger steak, gravy, potatoes and veggies were good, as well. Milkshake was Delish and even bought a few 99 cents ice cream pup cups for our dogs. Plenty of ice cream flavors to chose from. Cheese curds were super tasty. Prices were very fair. $32.00 for everything! Recommend!"
+  },
+  {
+   "a": "Will H",
+   "s": 5,
+   "t": "They are proud of their food, and for good reason. Classic southern cooking perfectly prepared, and good specials too. I’ll certainly return to try the rest of the menu."
+  },
+  {
+   "a": "Michael Nuckols",
+   "s": 5,
+   "t": "Good burgers and amazing fried Okra!! I’ll be coming back here often. Service was a little rough around the edges but didn’t influence my rating. 😉"
+  },
+  {
+   "a": "Holly Calloway",
+   "s": 4,
+   "t": "My husband and I enjoy your restaurant. Great service and food. Only complaint, don't change hours and days without updating Google and other platforms. I visited Saturday with family. Was very disappointed to see that the hours and days had changed. I even checked online before driving from Marion and family from Hickory. I love your restaurant but if you change days and hours this will show the public your not dependable and they will go elsewhere. I have seen this with several mom and pop restaurants. We love your establishment and hope you continue to grow."
+  },
+  {
+   "a": "Kitsy Rose",
+   "s": 5,
+   "t": "This places is so yummy! If you like good old fashioned cheese burgers and fries you will not be disappointed. Everyone is also very friendly and fast!! I love sitting in the dining room and watching the cars go by . I definitely recommend this place."
+  }
+ ],
+ "score": 78
+}

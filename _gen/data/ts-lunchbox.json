@@ -1,0 +1,71 @@
+{
+ "id": "FL041",
+ "name": "T's Lunchbox",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "5360 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "5360 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 222-9241",
+ "hours": "Mon 10 AM–5 PM; Tue 10 AM–5 PM; Wed Closed; Thu Closed; Fri 10 AM–5 PM; Sat 10 AM–5 PM; Sun 10 AM–5 PM",
+ "rating": "4.8 (73)",
+ "desc": "",
+ "social": [
+  "https://linktr.ee/tslunchbox",
+  "https://www.facebook.com/profile.php?id=100087601778180",
+  "https://www.instagram.com/ts_lunchbox_"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgmEJLFRJWHZQODQYIWPQ9q2Znx1H1BboySupicv_uOKAjBl2Tl9qxOVLFlZPs9bs86A_XpdFSw2ax6U7P6tCEgsvawHOnK5AJXbq1IMFH5kusEgUrYHfmVB4pRc3AU8eS_lC8w=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPbq0D8MfDBGpnOaS1OpkMBqIn7O4mV23gsnEtmYs9VTcEtqCwG0Psj-kGMlN6bMd4zTdDvsbDiWonlRP-jThrh-khxF6FvkmDzhQrgG6vKfuQ7wXuDba9PbsWJQ3nlxjicQLcU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPq2np2gL2CMRVJa0mHGZjpH8uCkGanW8VNRkVkFtxDMcEWoSfF7y1M6vla9N9pI7FHr8J539CynhANXq5mMVrHVWjUGxN4mk9RtDihFBDcPJqKJEBGuUTEefmJoAmEhze2Fx-z=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN14cfnJDfnYz8mg29LjXPTQ49ZlFptJAqI_TXYZ48ni8qExAyBd8cBYMvls2JEY1YdiFsPS-JvNXUkf-HvRE-WDUAjCgAod_5ki0uYxdXOLdmhv4fcTbqUENmpdCvEjk-RTL29=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPXvJnJ_Gya16NHQHv6J5xw5c5Pbrr-NNroRgnLFuFeRMO5W-1QZ9YmZBD37ZylAYNVD2gEYz4AbQF1jamjfIQLilQHf2ihroKXzi1ztutqG-BuY_BWBSZdxA8gwXOmYGzXlJaY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMbuglr4CuXAMDWhEwsBa_CSbPGL223b4EwLt3qVkAcgRJh2ErN5oZ62dazDmAdnZNloBtfGthsptmh81lKittCPFgpl4xGhHupkGFEso55KZFa9tp3aQt35Q85C-_EKkoLVVY2VQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNRYNyM-_NNiZhVeJTOWoH958IP9_G277NOsi-e1_nGxspMG-RJClxjvkGmvPquhCr-JCHSEMPmYc8PiWEPxQMj8FbrjDCGfMibLthxUjn7l_IV3nMElaS-Dn3AG04Boo9ZTZr8=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "anna cisneros",
+   "s": 5,
+   "t": "I had an excellent experience at this lunch truck today! The food was absolutely delicious—fresh, flavorful, and perfectly cooked. The service was just as impressive: friendly, fast, and welcoming. You can tell they truly care about quality and their customers. It’s rare to find a place where everything hits the mark, but this lunch truck delivers every time. Highly recommend to anyone looking for a great meal on the go!"
+  },
+  {
+   "a": "Gerald",
+   "s": 5,
+   "t": "I ordered the jalapeño burger and fries , Jill had the fried pickles both were very fresh and delicious.  They let us sample the breakfast fried potatoes they were delicious.  The restaurant was very clean you can see the kitchen which was neat and clean too"
+  },
+  {
+   "a": "Karen Thomas",
+   "s": 5,
+   "t": "This place is so good. I've only had the slaw dog thus far. Crinkle cut fries and a drink served with the combo. The slaw is homemade.  Very, very good. The people there are real nice . My second time here in a week. I'm a truck driver."
+  },
+  {
+   "a": "Sean Pegg",
+   "s": 5,
+   "t": "It's my first time eating here with the new owners I'm going to go ahead and give him five Stars very friendly I got the hot dog combo for $8 you get a quarter pound of 100% all beef hot dog covered with whatever you want a large portion of fries and a soft drink it was so good that I ate almost all of it before I took the picture so sorry about that. Great for truck drivers you can eat good and get your truck washed."
+  },
+  {
+   "a": "Zach Tannehill",
+   "s": 5,
+   "t": "Nice little local place. Great for road trips if you don't want a chain restaurant. No nonsense owner and good staff. Food was way better than we expected. Do yourself a favor and stop in!"
+  },
+  {
+   "a": "Jill Warren",
+   "s": 5,
+   "t": "This family run restaurant is my new favorite quick grab go to! The owners, Tenisha Calderos and her husband Ricky Garcia are good people  and friends of mine"
+  },
+  {
+   "a": "Ernesto Salas",
+   "s": 5,
+   "t": "I found Gem diamond family owned restaurant the owners tenisha and her husband Ricky are amazing ppl, customer service 10 and food amazing 10 and atmosphere 10\nCome check them out, and you won't  be disappointed."
+  },
+  {
+   "a": "Bob Stanley",
+   "s": 5,
+   "t": "Today was my first time stopping in here.  I got a double cheese burger, fry, and coke.   Let me tell you....   It was absolutely Delicious !   Very High Quality meat and bun !    Very Friendly staff !  And all around very enjoyable experience and trust me here,   the Food was Absolutely Amazing !   I highly recommend this place.   Certianly the best in the area nearby for absolute Certainty !   Delicious !"
+  }
+ ],
+ "score": 76
+}

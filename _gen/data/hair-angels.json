@@ -1,0 +1,70 @@
+{
+ "id": "WV061",
+ "name": "Hair Angels",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Beauty salon",
+ "addr": "334a Merrimon Ave, Weaverville, NC 28787",
+ "street": "334a Merrimon Ave",
+ "town": "Weaverville",
+ "phone": "(828) 645-8224",
+ "hours": "Mon Closed; Tue 10 AM–6 PM; Wed 10 AM–6 PM; Thu 10 AM–6 PM; Fri 10 AM–6 PM; Sat 10 AM–2 PM; Sun Closed",
+ "rating": "4.8 (63)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/HairAngelsSalonAndSpa/?ref=br_rs",
+  "https://www.facebook.com/HairAngelsSalonAndSpa"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0GcaCbFu1noSkx54ikvL7NvivUxO3Ts2O1cA-TA4y5yFGlkQLLmcdb7YCsxxBJi5_JMTeaoL3QniGcz0ELYIkg6Rz9gDFoJe3b1xw_169t8WeZvKNoP9q7MBSMY0pzjiSae5UVQ=w2048",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN4Hk0B9ZpfXjKZKEB3Bx0vLaFQZmmbPsu86leKPmEhkFR1DqlsYdcI2bwZq7nmp_dA4wG0JjWdD4SuTYpFfFKI6citiQ8hkoIC04j6v1nqbIyyTLwOU9__xR-TpSe-JeHuQQ_QvQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPJjlaDLv6gIoAO39JKaJ4HeDXfz210qvlxNhqeL5iy_SDQR3MqCnSrvEhEK_T2258TZlbEyr0eAkGuGAuLyknb-vImYjTyl4ei1S1igp3sEsOsJhU6khPeo9i5FQ_TPv8ZjeBi=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPLT1hrkRhQ1cUmTFgLLuleZBn1FL0OZHTgU9hs1Geq9qjEG7f-Nlm_YfaF1Ewp1hZP7cLssboaeIB7ZdRgI8UNwdXMWuoGG04APiXSCQOb0A8kl5PCqF6I6jAt1tHN_oEC9RZ2IQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOMjaXGDM8PmH-z4-gpKX81W5QZt4A95nTP6OhnTm2yjGzunh22zKXwIqf9jQbx5T43RnD5L0bXMOlQGcvyxaRk_9zPZAFWttHcoqN7qTmukxX3tBek3Wnfk-ZCDohvYrVKjVWJVQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvObm7EubFTFEa42hsZi__0JlLY4pLyajwxRMVjQvC5ye4k_X1NwJLPL2ZcT4xf8_bMI8uB4hYMmz8urjg_ACEHj7aqqQrwJaxF2Sfuabp94tLlBgt39ncVhlRVP4mM9vQMh8jye=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNo4IE_qEqFfSMI2WIbHcJFAEcE8NZzQdb1cpwWJjDEgFH5vEAes7qR0T-OyZgCB24JenOcJs_wMQFExOJBgM1eDGjPYIQywHJ3GQo04NhvmccfaAuC9CciSDQ_SvaUK4cwvXsY=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Holly Sluder",
+   "s": 5,
+   "t": "I've sat in Micahs chair many times. I've always left loving my hair. She puts so much care into all her services and genuinely loves her clients and what she does. You can certainly tell it through her work."
+  },
+  {
+   "a": "blackandgold978",
+   "s": 5,
+   "t": "I just came from an appointment with my stylist Micah. She always provides excellent service and pays close attention to detail. I highly recommend her and this excellent little place for your hair needs."
+  },
+  {
+   "a": "Garrett Phillips",
+   "s": 5,
+   "t": "I recently had the pleasure of a haircut from Keri. She is talented, chill to hang out with, and reasonably priced for a basic men's cut. So happy to have found a good new hair person, since I moved her only recently. Check Keri out!"
+  },
+  {
+   "a": "Leah Cantrell",
+   "s": 5,
+   "t": "Hair Angels is amazing! Samantha has done my hair for years! She knows me, know the effort I will exert styling and she's not afraid to tell me Not a good for me doo..... I couldn't be more pleased."
+  },
+  {
+   "a": "Caroline Candler",
+   "s": 5,
+   "t": "Hair Angels is my go to Salon for cut, color, eyebrow waxing, and all my nail needs. I love all the girls at the Salon and trust any of them to do my hair! Keri is my go to , but if she couldn't do it I would let Amanda, Samantha, Kelly or Sondra any day! Thai and \"Q\" are amazing with the nails as well!! Its a one stop shop for all your pampering needs."
+  },
+  {
+   "a": "Mary Bradbury",
+   "s": 5,
+   "t": "All the hairstylists are so friendly.  Amanda cuts my hair excalty how I prefer, she is so friendly and such a great person all around. Makes conversations and makes me feel so welcome. I will be back."
+  },
+  {
+   "a": "a e",
+   "s": 3,
+   "t": "The stylist I had was very nice and I liked the cut. However, the atmosphere was lacking. There was another client in there who took a long FaceTime call and afterward the second the client walked outside the other stylists started talking about her and their opinions on everything she was talking about on her FaceTime. Obviously if it was that personal then the client shouldn’t have talked about it on FaceTime in front of a bunch of other people, but it just made the atmosphere feel very catty so I never returned."
+  },
+  {
+   "a": "Miss. Jordy C",
+   "s": 5,
+   "t": "Everyone there was so nice and accommodating. Kelly did a great job on my hair and Q did my nails and they are absolutely perfect. I feel like a queen. The place is very clean and comfortable."
+  }
+ ],
+ "score": 76
+}

@@ -1,0 +1,67 @@
+{
+ "id": "WV011",
+ "name": "Smith's Excavating and Landscaping LLC",
+ "kind": "business",
+ "group": "trades",
+ "cat": "General contractor",
+ "addr": "38 Hidden Frks Dr, Weaverville, NC 28787",
+ "street": "38 Hidden Frks Dr",
+ "town": "Weaverville",
+ "phone": "(828) 713-7932",
+ "hours": "Mon 9 AM–5 PM; Tue 9 AM–5 PM; Wed 9 AM–5 PM; Thu 9 AM–5 PM; Fri 9 AM–5 PM; Sat 9 AM–5 PM; Sun Closed",
+ "rating": "5 (14)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhamECkVUOXwGPEnclSvKyQxbg6VXHnqpGpeD96d5Qo5HUdnCkqH3GmWhAiuvPX15J7rK3hspsJpClbX97vwRkDoSn8LczuI7dMuM5mmxT-DuMqmiMgi4ZcLGQM1lO9eOrqUgq6iA=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNY4cHBlrncZIzs-NlxWPaXvXSXdUk-YRr3QoUzTUDqdlePI02eojk0v0xkaQAiCsBitFQpJKfcZO4zuUd8JttkH-DBlja9jfvDdPSf9HU5ImVZnOHWSZqdmOgwAV5paUl1aT1cKg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOD541Y2_jJCNwTDkhH71geZV3LY5pQimKZZpTDMszOsfYnk07baVNRehQ6WrJSxFuFvuRC9V09c_tXe-vVFJgUBxKm5JVOT1OWbwWNXLmnTsPT4XN0sN-rG1ciT7H1ex5njdEg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP6U-kF9qdXfP1nrhbuIqVCsVJ3KVlnSKVgfbwbcK7s65OzCd3sQHqg98X-swp1nvie1gl7RLEMe_rHJeAns3fdN5X0P8dw313HiPaC2n3v8PJRFX4YGhQF6SbZsqj4c0m462Pu=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO_gxR9W7XLW7bgdmrwElDnCeNxFun1gxUwoDMyIXAVycGsaNFf3t8cUwGq2010iCg95o-wjVrGuSbr25mwK-A45eyWpgVId5AUOsVDWK95XIwC0TlKxj0_gcCFnMe-RK1UQjl2=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPGhqNv9xnt8djT5AiCDdv3Zk6a0Mch1xM1l_g9YL9-nNZZAKOFjptZqc_H8nVU0hragiZxVgBpgvoU3LY5c2Hk7Zu-AVULnURcIiThJtoC68dOQp6nJlr9WwPmbnHc6h0wprseJg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOyel3TP5JPZmFrHyf8TyfOBAdgTLGO6oE9gqKmIF0g_2p3si1XAO1mpiI22g3CBvA1tSK6zz1uA3i3dHJr1kVIo1j37o8uZeT66e_RVUu8CliP8vFrWIm6HdT59ANKCoY_BjEb=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Krissy Esparza",
+   "s": 5,
+   "t": "Jeremy and his staff are professional and get the work done in a timely manner. Our lawn always looks great!! He always answers any questions I have and  gives me suggestions on what I should do. Plus my pitbull Jackson loves to see them too!! I highly recommend them with any services that they have able!!"
+  },
+  {
+   "a": "Joey Russell",
+   "s": 5,
+   "t": "Jeremy done an outstanding job! He doesn’t stop until the job is done. He created an outdoor living space for our family to relax and unwind. We love it!"
+  },
+  {
+   "a": "Amanda Collins",
+   "s": 5,
+   "t": "Smith’s Excavating and Landscaping are always just a phone call away. They have helped my family for years and we refuse to use anyone else!"
+  },
+  {
+   "a": "Dr. Tiffany Sanchez",
+   "s": 5,
+   "t": "Smith's Excavating and Landscaping provided our business with white-glove service following an ice and snow storm when we were in a bind!! Couldn't be more pleased with their service and quality of work!!"
+  },
+  {
+   "a": "Erin Greene",
+   "s": 5,
+   "t": "We used Smith's Landscaping and Excavating to repair a road for us. Jeremy did an outstanding job. From the beginning he was professional, he was open about what would work and what wouldn't work, he completed the job in the exact amount of time he quoted us, and stayed within his given estimate to do the job. We had water issues in some areas, and they installed french drainage systems and we have not had a problem since. We would recommend Smith's to anyone needing any excavating work done. A+ job."
+  },
+  {
+   "a": "Robin Brown",
+   "s": 5,
+   "t": "We used Smith’s for a landscaping and hardscaping project at our home. We were very pleasantly surprised by Jeremy’s vision for the space and the execution was top notch! Jeremy was responsive and always available to answer our questions. We couldn’t recommend them more highly!"
+  },
+  {
+   "a": "Erika Heumann",
+   "s": 5,
+   "t": "Beyond excellent experience, where Mr Smith responded to a tiny job and knocked it out of the park.  Now looking around to see what further, bigger jobs I can call him about.  If you get a chance to work with Smith Excavating and Landscaping - take it!"
+  },
+  {
+   "a": "Pippa Reding",
+   "s": 5,
+   "t": "I am so pleased with Smith excavating. Polite, fit me in his busy schedule, did over and above what I wanted/asked and reasonably priced. What more could I want? Will definitely use again should a need arise"
+  }
+ ],
+ "score": 63
+}

@@ -1,0 +1,67 @@
+{
+ "id": "HS004",
+ "name": "Taco Fiesta Mexican Kitchen",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "3754 Brevard Rd #108, Horse Shoe, NC 28742",
+ "street": "3754 Brevard Rd #108",
+ "town": "Horse Shoe",
+ "phone": "(828) 595-9092",
+ "hours": "Mon 11 AM–8:30 PM; Tue 11 AM–8:30 PM; Wed 11 AM–8:30 PM; Thu 11 AM–8:30 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11:30 AM–8 PM",
+ "rating": "4.7 (653)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhT2dVjrbTDUD8YahQxha2kx0pMRLKqQZ6dDkJQ6LEaeMZUXVRldhC120ezLR1dCiQVcWAuh0UHKOyw5fTOjcxmomhJ3qlyWNXAULvcu9rEQ4mY1f9Kks6FMVrW6niZn5DrIwqy4A=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNuKsu0vYwB8TAQ_fxlWzt18Buzr6uv4kcEHtJVuHFZGZUl9-Lr15pQdm-usCpoE1HcGPKMuyau6exj3WgAnJJtNpyBCO0-WnV7IRZLPajmqsFqj2q3O81Lu8q71KfZNimLh_nN3A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPKTIdg8w0PFo850bGGz77iHazOvHaLsnNCKVBRxHIeFZJ_krSFgzA8m8wLjKsVjHVwYHLHonbIFyj-psufxD9R7TFaA9AwYJca7Yesr3NBSYsbqN4e29kJxjpRNR08K-5fA8x7WG8rDQoJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN9m6F82tDa0kJtbcVRbl4xKy92mdmqwTK28KU5Ur_8SHAUCHWaaAPun4JHyobxhI2KQ5J8tpzvY1uAW7JyuaDfCGQtLDggqLxuZriaPhQvOOx5v1d52kafdo5-nzIS00HF3T-lA4duYF3z=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5ZaV9t2_7ubi4wQ4b1u1HnGhqnl8N2CgcLKE0dwaI8Gw43Y9Mn_dVKuvgkdd6R7pjRuZk78Z09N7qdyRH7xCv6LiRLrutLYeZ4vjRGlk4GOos8rNB0wN9fva9DYWUYEsO_sg0OY90HI5a3ovPy3nGS_KShr3ynNtTtehihz4NeWvby9S4GSqMlj=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPBKmyand3GfuLXZbixgqKJ0kiTiydrLu94U84wexhWDAxtMLE7DcVYxvvRmO9p-IGceupQ3XumokLBv7Fi8kNDPUK8wEOp4eazt-m23ui3yqhgfQYi9SEXhZntMcwb3I33YJuA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5aRTH_gkUcYIWZ-_aWOpCQLhE6OtK32_qagO0swTyESz3VC0ylFpWIieBnkEoFfeQTjnhMS-GHCaafXw2P1ipIigOnAoZDHFKdBquheL0EBujCWO6CaTmI1Cr3RyQuHNApdU4Ek6RBdMoSddl__z5_n9kfq5g4b3UtktaaKC1ZxTK__mRsvLDgBxg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Marcesa Harper",
+   "s": 4,
+   "t": "This was our first time going to Taco Fiesta. It was recommended by friends that said the tacos were great. The restaurant was very clean (bathrooms were very clean) and bright. We ordered the Taco Delligados and Mexico City Tacos. Each came with 3 tacos, rice and beans. Generous portion of food for the price. The salsa bar had a great variety of house made salsas.  The salsa verde was our favorite. The only thing I wasn't \"in love with\" was the beans and rice. They were lacking the flavor that the tacos had. Even though they are a \"side item\" I always feel like the rice and beans should shine too. Still a good meal and we left feeling good about our choice. Would recommend for a quick dinner out for good mexican food. It was packed, so definitely a local favorite!"
+  },
+  {
+   "a": "Laurie Powers-Shamone",
+   "s": 5,
+   "t": "This place is unexpected jewel, located in an unobtrusive strip mall. We did not expect the thoughtful atmosphere and attention to detail. Management is obviously on top of things. The food is great, service is friendly and prompt. A lively atmosphere that makes you comfortable right away. Highly recommend them! Try the Southwest Chicken Chipotle salad for something fresh, flavorful and healthy. You cannot go wrong, the menu is huge. Love this place!!"
+  },
+  {
+   "a": "Lori King",
+   "s": 5,
+   "t": "I had to get out of Asheville to have the best Mexican food in all the 18 years I've lived in AVL. It is worth the 40 minutes drive and the heavy traffic. Can't wait to eat here again. Delicious!!! And the service is fast, friendly,  and extremely attentive - also a refreshing change. What a fantastic experience! Thanks to everyone at TFMK!!"
+  },
+  {
+   "a": "Susan Irizarry",
+   "s": 5,
+   "t": "Delicious, affordable, and a lovely atmosphere. The server was kindand wasn't condescending at all as we jumbled our pronunciations and ordered our food without cilantro. We had the shrimp wrapped in bacon(wow), the sizzling enchiladas(yum), and the fajitas for two to take home(huge). I'm impressed and highly recommend this place"
+  },
+  {
+   "a": "Andrea R",
+   "s": 5,
+   "t": "My family went for dinner after a walk at the Ecusta Trail. The food was great. I had the taco salad with grill chicken, and the ingredients were fresh and delicious. The space is incredibly clean and beautifully designed. I loved how the artwork and décor represent Mexican culture while still feeling modern. Karina is the best; she is attentive and always kind; she was honest about the menu and provided suggestions. I had all intentions of posting a picture of my meal, but my stomach won."
+  },
+  {
+   "a": "Taylor",
+   "s": 5,
+   "t": "Unbelievable food, professional staff, kind, fun, small town feel. Food is always fresh and hot, seasoned to perfection. The staff at Taco Fiesta always do a great job… I had Ramon today, he was great. Always remembers what I like, always friendly, always smiling. They have an awesome porch area to sit outside as well. Check this place out."
+  },
+  {
+   "a": "Ashleigh Jones",
+   "s": 3,
+   "t": "Food was decent but overall bland and lacked seasoning. My husband's steak was overcooked and uneven. The rice in particular was bland and had no visible seasoning, which I have never seen at a Mexican restaurant. I looked at online reviews before we visited and saw the blackberry margarita was highly recommended. I disagree. It was pulpy, full of ice, and undersized. I ordered a 32 oz and they served it in a 24 oz mason jar. At least half of the glass was ice."
+  },
+  {
+   "a": "Joseph Bovat",
+   "s": 5,
+   "t": "Great experience!  We were in town on vacation and found this lovely Mexican restaurant.  The staff was friendly, the food was delicious and came out quick.  I absolutely loved the salsa bar."
+  }
+ ],
+ "score": 70
+}

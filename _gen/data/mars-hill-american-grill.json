@@ -1,0 +1,67 @@
+{
+ "id": "MH007",
+ "name": "Mars Hill American Grill",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "844 Carl Eller Rd B, Mars Hill, NC 28754",
+ "street": "844 Carl Eller Rd B",
+ "town": "Mars Hill",
+ "phone": "(828) 680-9700",
+ "hours": "Mon 6 AM–6 PM; Tue 6 AM–6 PM; Wed 6 AM–6 PM; Thu 6 AM–6 PM; Fri 6 AM–6 PM; Sat 10 AM–5 PM; Sun Closed",
+ "rating": "4.3 (305)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNZEUrQHThgCZBAq8orjwOVynPJQ34dZzgEqgc3G-N1Mb6aNTQ-vAJE9jaPBnqEZ7KCxUYWH7EVXrHT9SdBBzm7PxP_gbZi30wU2WaWVxckJX9W0Jkz1CKwSq-XJvq9EgTTgMYzA=w1440",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMCOktF7qxGgBXl8C_dbgpIuuuWbZNWOcti-SUjRhsjL2P4zBRs-6g_RdUjpCH1Es-XSnXAn96cmsrYtWjIEP2g5jRhiahch2szblevJc2_G5Z0OsdpOGEgpfPLX9sBzrD38pDhvA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMmzrb2jhDgCz_hLL0KNhGUkaXGYSF54ftKb5jiy0eEuzeoGVe1duoq8f0glRq86lhDpWQR02r0KNIcEM6aq1DH98dfgu6L7-tPXFx_s6u8w-0pRObzgVSdsJE-zrRtXVdFtd7S=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOGvrnIGatM1iVyzw33ugDfxmfXpThqkMTuPsfl6aAVWcNUgIZzoOVn1eX-L0X66CFkibfeKf9f3i1kcWDcmG4CdWaHG6ZpGjgQEo9tkDzFv3w3Mej78HJs1jMvQ9veA0VBlGclJYkCTFGV=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNGaCBUso3wt9s5KFuUWhFoMpyPkggszUpHGYsa-t6R9dCNADtVhrXkCwWKt_J4m1JssmMj76tofJhJlpGhda1nVyoPl2XOtHeyfRTYW_toXspJV3LMrjQcRrDnjTotynpoLl0c=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPTUgOvvzBUthQxxY8gQ74cQ0BFDR-0TPXDtcyqCxCIkqQaFWu6wgvc6dB0novGDao7bYFN9ZufnE_rqzN6N-BeD6nUOYlBftVHYS6QQyxaCErFAHWlwOXWv91sRxWWyqadZE0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPvnEURfU2P8etaArGj1bcDBugM5_Y2CGmw05j1rNKAImKLQQwbdeSYPVkk7YJl6d9mC3pGIzJ_nJ4yYxGtxfn8iiqOTiEkkvdGD6lFuVBVyNqrIpmPZPkguMjq0s3etHoYF7uW=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Michael Omen",
+   "s": 4,
+   "t": "*simple place to get a good burger & fries for lunch at a fair price.\n*friendly staff\n*no frills\n*quick service\n*plenty of parking (also a drive-thru)\n\n🍔     🍟     🥤    🌭    🍕"
+  },
+  {
+   "a": "Melissa Bridges",
+   "s": 5,
+   "t": "The food was made fresh and tasted delicious. Great prices too! The cheeseburger meal included onion rings and a drink. The chili cheese fries were crispy. Shake options are vanilla, strawberry, and chocolate."
+  },
+  {
+   "a": "Sarah Hassell",
+   "s": 1,
+   "t": "Today was the last I will go to the American Grill. I got a double cheese burger that would have been good except they cook the burgers until they are tough\nTheir prices are to high 1 Hot dog with chili mustard and onions no coke slaw today is almost $8 it’s only $6:50 at the Wagon Wheel. Guess I’ll stick to the wagon wheel"
+  },
+  {
+   "a": "Mitchel Hathcock",
+   "s": 5,
+   "t": "No marks against this place. Not an extravagant dining experience. Basic tables and booths. But, that price point of $13.50.  For a double cheeseburger and fries with a 32oz drink. Well I think that speaks for itself."
+  },
+  {
+   "a": "Lordocasl",
+   "s": 1,
+   "t": "This must be the worse fast food restaurants I've ever been to.\nThe prices were low, but still not worth it."
+  },
+  {
+   "a": "Alaina Bodford",
+   "s": 5,
+   "t": "This is a great place to grab a quick burger. The drive thru is convenient. It's a diner caliber meal you can grab from your car. The girls and guys that work there are always super kind, friendly, and professional. Everything is clean and cared for. The food is always fresh and the price is comparable to fast food but tastes so SO SO much better. Great hidden gem tucked into the gas station. Also, you can't beat a place that offers burgers, dogs, and pizza! No arguing over what to get cause there's something for everyone!"
+  },
+  {
+   "a": "Scotty Smith",
+   "s": 1,
+   "t": "I called at 3pm to see if they were open because the day before they had closed due to staffing issues, the day before that I stopped by to get some ice cream and they were cleaning the machine so I also wanted to also double check that it was working. They said they were cleaning it and it would take 30 minutes to an hour. That was fine  because my wife is pregnant and has been craving soft serve ice cream so I was determined to get it for her since I’ve been trying for what is the third day in a row. I called again at 4:30 to see if it was done being cleaned because I didn’t want to drive the 20 minutes there if it wasn’t done yet. When I asked, the guy that answered the phone proceeded to laugh at me and tell his coworkers why I was calling. Another guy told him I had called 4 times today, which is not true, and then laugh about it too. The guy that answered then told his coworkers he didn’t want to talk to me and hung up the phone. I was already a little aggravated that I couldn’t get my wife the ice cream she’s been wanting but I understand that you can’t control cleaning machines and staffing issues. This behavior towards a customer over the phone however is completely uncalled for. My sister in law also stopped by on her way home from work to get it for her and they told her it would be tomorrow until it’s up again. I would’ve been fine with that answer which would have took him 5 second to tell me but hanging up on a customer is just completely rude and uncalled for. This employee needs to learn to show some basic human decency. And when I tried to call back it doesn’t even ring, just goes to a message about their voicemail not being set up."
+  },
+  {
+   "a": "Charlie Rogersky",
+   "s": 5,
+   "t": "This place is excellent 👌\nStopped here traveling from Georgia to Ohio and found this jewel of a restaurant. Amazing food , friendly staff and low prices on quality food .\nWe will actually add this place to our \"road trip\" locations to return to and eat again (all the way from Ohio) it was so good..\nWe had the pizza and the burgers and fries.. old school style place well worth the stop .."
+  }
+ ],
+ "score": 70
+}

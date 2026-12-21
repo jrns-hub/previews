@@ -1,0 +1,67 @@
+{
+ "id": "MR067",
+ "name": "Rosie's Dream Salon & Spa",
+ "kind": "business",
+ "group": "wellness",
+ "cat": "Beauty salon",
+ "addr": "45 S Main St, Marion, NC 28752",
+ "street": "45 S Main St",
+ "town": "Marion",
+ "phone": "(828) 559-2900",
+ "hours": "Mon 9 AM–6 PM; Tue 9 AM–6 PM; Wed 9 AM–6 PM; Thu Closed; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "4.8 (44)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjsERaxytgcI1TOrt1F9ZYZ_P_uvR__bBBS5YraPBOQaiW0gBx0nifatsS04WhCnJZYWp3PDqS-nNvIpVHKVlh6rNUEZjJwviqit1qIRvkAR6ZRTo9TFN44_XyZe20AoFKneK7u=w2100",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNu38Gz_XQ68XEH6CobLq-b4ZuWT0jBU0PcAEW2sF5GYTfs-jGOxc23vH9k0Qgl6uI4g57dYU9NnoBRjU2KInC8JH-Drjz6XoWRvRi42_9Cm6fUslf-lh5zY8MT75BwdjXa8XkY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO4epC1BimklFAitITljH09ZGX9-5YZa1NpNGWMR5KkMK6J-CthMOZWFIdNwbiRG_VAUFG1vXSsg2cQFBs6Aj1b0tjMuokCi4H5sNYBfuc6WNjZ017lYpoiwqffmmyrUo2WsEg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOxA-uUSE_f6Wk3Q9qvJzWXvyZ6QNkLx88vlClVEcdqSrXyeePa-elxc0d4CDo2lImujr4FAVtywiO1iE_QiozQE3T-lXUP2F7Ex3fTPuj5ObfRtpADGwN-ZkyQp_VkoC_BXrbT=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPZAGQ3B3CW3bU7Tkvh5u5TQl2k2LlfCfB3mhoKGZrDz5anIAH9kpzbk109Wad_v0kZfRjtYgXEz3tCjHjq74LXc1jGwV4VR9_QW__0VIPibI3GA7QNKRNG-ecMq8tLhd-_QN920g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM0nqbREFEw80QPbdgX8tayiMB5hOYEGf9IRIK3mymG_gfyed9PVzck0tk_5iUM4TYWrLCRRfXp1NqYFIrgx9RlWkySOGfh1QasJjnsnnGOjmswq6i0BdlFDZsO0EdhrVnT_5Tf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN6NCd3IVn6mgF90TnSBRUfUhNXosKnnWpREywrQkO_-L3EPkqGKnR3VMxfFrvxfTZmCG9mkc9rSi0ULH1jLQzCSZdHWLg0heoI4k7Dl3poTv4DPoI1TQvAWKZghByuDzCNUBYl=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Shannon Raab",
+   "s": 5,
+   "t": "Hannah does an excellent job every time I come in for highlights or low lights and cutting hair in general."
+  },
+  {
+   "a": "Kylie Epley",
+   "s": 5,
+   "t": "My stylist was Maria Santaclara .  She is the sweetest person ever!  She listened and took her time . Answered questions . I didn’t feel  rushed in any way and I never had to share her time or chair.\nShe foiled every piece of hair she highlighted and the toner was placed precise .\nDefinitely recommend!!\nI thank you !!! Kylie Epley"
+  },
+  {
+   "a": "amateur_ckaiyion",
+   "s": 5,
+   "t": "Haven't went to a salon in over 10 years so I was nervous. Maria was my stylist and she was very sweet, attentive, and made me feel at home! I adore my bang cut and will be back again! Thank you Ladies, this is a great shop."
+  },
+  {
+   "a": "Rebecca Price",
+   "s": 5,
+   "t": "I needed my hair trimmed and shaved. And I walked in. Explained to her what I needed done. She did a phenomenal job! The way she cut, shaved and curled my hair is just stunning. Making my self confident so much better! Thank you so much! I can 100% recommend this place! I plan to get my nails done next time!"
+  },
+  {
+   "a": "Jaeger",
+   "s": 5,
+   "t": "I love this salon. All its stylists are wonderful! My husband, myself, and my daughter get our haircut here. Professional and talented, Rosie is the best!"
+  },
+  {
+   "a": "Katherine McLaren",
+   "s": 5,
+   "t": "Hannah is the best! I am always nervous finding a new hair stylist — but Hannah is excellent and puts me at ease. Never leave with a bad style or a dead end, and she is the sweetest. Thanks Hannah and Rosie’s!"
+  },
+  {
+   "a": "Savannah Tedesco",
+   "s": 5,
+   "t": "Couldn't be happier!! I came in for the first time after a bad experience at another salon.  The environment is so peaceful and relaxing, and my pedicure is absolutely beautiful! The color selection is amazing and the staff is absolutely wonderful. Definitely recommend!"
+  },
+  {
+   "a": "Deb Gellert",
+   "s": 5,
+   "t": "Amazing, I feel like a new woman. I went In with an idea, but I was open, Maria went beyond what I was hoping for.\nI had highlights & color. My gray is gone. I turned 60 a couple of months ago. It’s a new year. New client who will return."
+  }
+ ],
+ "score": 66
+}

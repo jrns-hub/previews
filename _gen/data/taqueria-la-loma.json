@@ -1,0 +1,67 @@
+{
+ "id": "AV195",
+ "name": "Taqueria La Loma",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "678 N Louisiana Ave, Asheville, NC 28806",
+ "street": "678 N Louisiana Ave",
+ "town": "Asheville",
+ "phone": "(828) 280-9515",
+ "hours": "Mon 10 AM–10 PM; Tue Closed; Wed 10 AM–10 PM; Thu 10 AM–10 PM; Fri 10 AM–10 PM; Sat 11 AM–10 PM; Sun 11 AM–8:30 PM",
+ "rating": "4.4 (203)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxFyBtxd0XQVLcToMwoZj83J-5mZNTHbmTJHvyBocK0uYn53mWWSYe7Eyd8J0eqA8UXGAlcx3HhiLk5tz6fXFg9tv5R6QaoSdbUmrQqt9oQvge1fH4G-GplALZQT1WRItWhHGFZj7tiZkD=w1440",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNHQuWw2cILxGyIJlRhxGHNCtNXsoFl7Z7BG6ihrWJAFHolZg123nfPmTTnMP_-tDXBKw_MGLVtP6n5kVleSV5WemC_Oif4OFl8buyniUw8q34Zj0amAd_o-VG9WZ4mgocl7cRzmwZBeC_Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPewM5tlF42n2homfjdRCVSWf5jXIxtD1GQmQ-selVpFwV8pYmMMj9UU8fgCz8rq6-La9AZMnDrQHxxaYf4YBAa2r0YKRigvkVWxymVdy4wSUmQ68-w_GXskUgzbAP1bgT9ljGl=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNvTtSwBzRBuxiI7ZYJSyyeO_NopNYXxMSE2wFoPSTC876Et2yUddzwlsyG9_fmopKhT4X34QAwYlKMEYzf3Nj5rWo2blRadAn6FNrwZf68IyniCs7JNdiKegeTgfUROcGHNBv5gA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPDf3zMVHQvy0SpfRbnk9ZZ4ufRObgPIEGIFWMMweviAEqHq0eY6tXOE_vzbgUT0YoSayRv0ESQT_vgkMYFjsZ73i7vIdA9vUMJk39e3lW6U2sVSYuR_yPqHjyJrFmYlhmMmfTscg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPzA2Np32z_4X5jVzcR5f1e1v7d8gZ4MaDIF6yKH2quPL9LeMwhKKjlPesoQrPHLqa3IB52AVMAIaqXsJ_DNaeoinWkau6xwGFyzZXFH11YgBtV5A7Y1JVenjaruVjfJgDOuidzJOwaJRkE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOt_HP_7FNQYzPehAYvlMExMgmSJqeAsuZ63-KZmW-ZiD4_2viX_IF_EAgXrV1M1nIEReO3q7I9UR2X8nKQ-JQIPF-NFYTgCoiJnlgGqYkmkyFWowG39gNJLpQbQlY6Q9jardKo=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Nicki Moore",
+   "s": 5,
+   "t": "You’ve gotta try this place—I went in to order 33 tacos, and they handled it like pros. The service was fast, super friendly, and they made the whole experience easy. The team there is genuinely kind, welcoming, and goes above and beyond. And the tacos? Absolutely delicious. Definitely worth checking out!"
+  },
+  {
+   "a": "Mark Darwin",
+   "s": 5,
+   "t": "Delicious tacos, affordable prices, and coke with real sugar? Yes please. The menu, while small, is concise and ensures quick service. The salsa bar is a nice touch, with a range of spice levels. Doesn’t look like much from the outside, but worth the effort to find it. Parking can be a little tight."
+  },
+  {
+   "a": "Eliza Alden",
+   "s": 5,
+   "t": "My partner is a San Antonio native, so we have very high taco standards. La Loma is the only place we've found here that even comes close to meeting them. They're authentic; none of the bougie, gentrified stuff most of the taco places here sell. Not that weird tacos are bad, but sometimes you're just in the mood for the real deal. And when you want simple, legit tacos, this is the place. It doesn't look like much from the outside but it's clean, affordable, and delicious. Plus everyone is super nice. 🌮"
+  },
+  {
+   "a": "Alberto Miami Real Estate (MIAMIReal Estate)",
+   "s": 5,
+   "t": "The Best authentic Tacos en Ashville! Try Lengua, chorizo and carnitas! We are traveling around the country in search of the best Tacos in the USA. Then.. the world!\nBy the way.. it's new name is Taqueria La Potosina. Same place.\nFollow our pics and reviews on Instagram @travelinglamas"
+  },
+  {
+   "a": "Austin Chandler",
+   "s": 5,
+   "t": "If you are looking for awesome authentic tacos... LOOK NO FURTHER. This little joint is a perfect pit stop to top off your hunger and enjoy tacos. A micro FAMILY owned  taco shop. Support these awesome people by enjoying their amazing food. Wouldn't recommend if you are looking for a traditional Mexican restaurant experience - this is more like a taco stand with a place to sit. A++++++"
+  },
+  {
+   "a": "Dan Forrester",
+   "s": 1,
+   "t": "I don't get it. I got two steak tacos. They were the most chewy, dried out, gross tacos I've ever had. I've been eating tacos by the thousands since 1992. People who say this place is good must be family. It was embarrassing eating it in front of people staring at me and I had to throw it away."
+  },
+  {
+   "a": "skdjhfkdhfa",
+   "s": 5,
+   "t": "The food is UNREAL. So good. It's just a little place in a gas station but they are absolutely 5 stars.\n\nI got the Steak & Cheese Philly sandwich + Fries. Literally 10 times betters than any other I've ever had. I'll never get a Philly anywhere else."
+  },
+  {
+   "a": "Aaron Vied",
+   "s": 5,
+   "t": "Finally ate here after working so close to it for so long.\n\nNot disappointed at all.  I haven't had a taco like this since I lived in Vegas and ate at El Gordo.\n\nMy coworker believes this place is better than papas and beer.  Give this place a try.  I will be going back.\n\nOh and they included 3 different types of amazing hot salsa for our meals."
+  }
+ ],
+ "score": 70
+}

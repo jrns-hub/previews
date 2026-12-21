@@ -1,0 +1,67 @@
+{
+ "id": "HV104",
+ "name": "New China Garden",
+ "kind": "business",
+ "group": "food",
+ "cat": "Chinese restaurant",
+ "addr": "1410 Asheville Hwy, Hendersonville, NC 28791",
+ "street": "1410 Asheville Hwy",
+ "town": "Hendersonville",
+ "phone": "(828) 692-8087",
+ "hours": "Mon 11 AM–9 PM; Tue Closed; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9:30 PM; Sat 11 AM–9:30 PM; Sun 11 AM–9 PM",
+ "rating": "4.3 (384)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBVBpKLj5X0pQBQJe4ouG9Hr08OrtxQr2QvvR2WWvx2LA3nNA0vA-MK5l3LxMhUjNWgpwwCLc0wmLRmBdjLScvtumFl_2Tbzt9oDJP-c04EpOWKWnYRlCBU5n0TwWCxkRi4YRf=w4160",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM46vX2jiyhpDqO3O7qKCWuonS_BfOqTSR5Fgp7DcXQx-qBpp2AD1HJuPmgaRh6J1_GjFFEdW5U58-UyvSyLTQQsnpj6IqDWxgO-WGVF6sD6EgkGXa4na8PbjgfZfbpcVJK7mGS=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPGr1tf_DxjoMXPE6tWUZPzUmn2x5BiR-mHe2AgkDr6c-uFb-e75_EA_PVFqBN98yDuogFgTNLstYnahv1Ms32uCBPpp0DKvj0cnTev8aeIWOxDJdz2zkWfTL9fWWvs8-IiOWgNiTMTWxSo=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNp3NtqZ-1aei1hudrH5lUDaB9TDdJ1ws6NFfjc88q0o0YptQOGBw1lWJKTzjGhtzacHZ-H29oCvP60jh_FaV73HeGR0CKuxajUXXhK7jPnE2apOd5nIATKa6-ePVfBOBmDC-ErTMY2504F=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMBqrhqHAx2v_AneNy5J4pIZPyG5bsfN3X9lWFBBhq9FWDkgH04nyomoslfPo6FVVoTdBhVQESitZ8WwhaKEnVb-izQjH-9A0ZQa3yM-4c1H7irUo4Gg7JHaN-tr_fIUzVZRlyM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPg0hf9V3pa7H6FcpQHtThtOn2Q7tl81tVDxfWbxG-9Yw9kDnC2N44C-tUoSD0PlIoSRyVtbqZ03-a2kgiJ5cyBHaYPpX5vi68m21rJpTFWJIv4gwkMmDHzm2hLm7lpQnLAMLc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMCBL-1I_1K7IrKAOPQQ6gTmYvPDlz0kR5-qTf9C0zzBgomJNkcrbeIIdEHz4Ww1lKXkMkC71qU_zMz1SdaVTrWBXx3yHvsDVOjZ1g2oAAgBed6Aw_A_8m7bayx_sChVIhjBPzH=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mallorie Frasure",
+   "s": 5,
+   "t": "You want Chinese food? Go here. The food is always hot and very fresh. They are always so nice and helpful. Egg foo yung is always a go-to, and they have the BEST egg rolls in town. (We like eggs) Egg drop soup is to live for :) My partner always likes the beef and broccoli or lo mein too 👀"
+  },
+  {
+   "a": "Heather Suttles",
+   "s": 5,
+   "t": "I just moved nearby and me and my boyfriend were looking for a good Chinese takeout place nearby and this is the place! We ordered the beef with mixed vegetables and chicken egg foo young and it was delicious.  The sauce that comes with the egg foo young usually is the deal breaker for me if it's not good and it was delicious probably the best I've tasted work this particular dish.  Everything was very good and the guy who took our order was very nice.  This will be our go to place for Chinese take out!!"
+  },
+  {
+   "a": "Peter Haight",
+   "s": 5,
+   "t": "Genuinely some of the best Chinese food I've had outside NYC and NJ. Will be back time and time again. Friendly staff and tasty food at a great price. Cozy seating arrangements!"
+  },
+  {
+   "a": "Woopaus",
+   "s": 1,
+   "t": "Went there on a Friday night recently with a friend. Walked in was not greeted. They didn’t even look up when we entered. We sat down still nothing. No cane to ask if we needed a menus or anything.  So my friend was like let’s leave clearly they didn’t want our money. If I could give a 0-0 I would. Customer service is very important on where I choose to spend my money. I would never recommend this place."
+  },
+  {
+   "a": "J. Alexander McFarlane",
+   "s": 5,
+   "t": "This is by far the freshest Chinese dishes we have had. The vegetables were clearly very fresh and the dish itself was great. We grabbed a menu as we will definitely be going back."
+  },
+  {
+   "a": "Larry Miller",
+   "s": 4,
+   "t": "Respectable Chinese food. This was my first visit and food quality was as I expected. Not fancy. Food flies out of the kitchen. General Tso's Chicken and Orange Chicken were good dishes. Lots of food so make use of the to-go boxes!"
+  },
+  {
+   "a": "Ali Johnson",
+   "s": 5,
+   "t": "Great food, fast friendly service. I ordered the beef and broccoli combination dinner it was great and it was a first for me with fried dumplings they were also good."
+  },
+  {
+   "a": "Doug Miltimore",
+   "s": 5,
+   "t": "Man this place don’t look like much but don’t judge a book by its cover.  Super nice people.  Best general Tsos chicken I’ve ever had.  It was freezing when we came in and the lady running the register came out and turned the heat on."
+  }
+ ],
+ "score": 66
+}

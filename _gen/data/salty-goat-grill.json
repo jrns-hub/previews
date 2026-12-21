@@ -1,0 +1,70 @@
+{
+ "id": "LC001",
+ "name": "Salty Goat Grill",
+ "kind": "business",
+ "group": "food",
+ "cat": "Diner",
+ "addr": "2772 New Leicester Hwy, Leicester, NC 28748",
+ "street": "2772 New Leicester Hwy",
+ "town": "Leicester",
+ "phone": "(828) 683-9745",
+ "hours": "Mon 7 AM–2 PM; Tue 7 AM–2 PM; Wed 7 AM–2 PM; Thu 7 AM–8 PM; Fri 7 AM–8 PM; Sat 7 AM–8 PM; Sun Closed",
+ "rating": "4.7 (324)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/p/Salty-Goat-Grill-100083314452469/",
+  "https://www.facebook.com/profile.php?id=100083314452469"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgurJPuZbmmhOne4df4ny2Q8MJ5b1BoYf4ZutAragiKrOpsPcIIHGJ4JJ5rOTlibd7C0FDuA-euFqtATB9qUFVw5_NHXJ6SLT5F8KU1PAl4KIFoiA_cf_Ah3aZfsNr1xllUVLNEhNR3054=w5712",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOPMAqIvdvkHCYWtNKdv5mTpgRPHef8_Wt6P6IHS1J638CP9ZGTrmwBPael0uazWwRvDKGdwCG6X-r91DsGGwfDxNO9eByCgAWivDdK220UfYe-5NijuHwDUGeFAkuug_P5SAnqnVPwl2g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPKlljBLukPjwrFHYDLQFovQiy3vAJQUhV0KC7F5C9emnvs8hIrxZSsj57ltMqp4LOj4mkIyaPhUp9lcAYhJUgpMQOvsiOw5YYRwvV_PNxbpQS5lB1GqemN4WOuYfPQDm9z6Y0XVU2rX7Rj=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNlfDiPFcCv-yDE7SFwWLxaOcMiX9s0lX29RTErrf7uaZuMS4CbKexE0CJSzvumTGPV1KOtdjdYINEntJf9M1iO96dO1e0hBgGVzwzWyfWpZ8ZmqESUnxTJgeOqrAnEmDYTDGw58cxY0p-H=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOmg6S3v-cF3acjEMKbC2GKeLz2eWpfoFpaspvwuiHfZES17RshPY9kEq4d3zI2lrzrxCRD5iiaLptp8l-8kkW25YciSah5YaWTkAVuzARlYGouchIAhvqtN7xJxBoSLwy5ADScG4nDigxh=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNqofx2aSa4N-F-sTcDkPweBsAMmGHpkSn4mXK-FcxAbad1aWCGi_74dLoFg8NLAq8slPyrDrEy74Z2y53JtbGIfbfb_V0qVLmjCQ5H7ark9mlFtKi1-N5okx7nn-yk6KViRYb8fXBlmTc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN5u0esrSGLs238Vq7OM-10BwY-3ia7unG3HiQ_hVNUqy9fx43p0El9i4dexu3wGPbHCuaSbHRn7j1DPD99CCNusfTsxG051H29jFxIv_stRjagOzCqsStrrgU22evwB4wVhhwfxUZgDQx1=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Ray Shaw",
+   "s": 5,
+   "t": "Worth the drive. This is a small local diner with a great menu. The menu has breakfast, lunch, and complete entrees. Our server, Nina, took our drink order, returned with our drinks, and took our food order, she was friendly, helpful, and professional. She had a friendly smile, and  obviously enjoyed working with the public. She commented on how good their chef was, and she was correct. The steak sandwich was high quality beef, the turkey, bacon, chabata sandwich was great. The fish and chips was flaky, white, and not greasy. The ground steak with onion, and mushrooms was good, but I ordered rare, and got well done, but it was still very nice. The beans, coleslaw, were tasty. The star of the sides were homemade chips, and zucchini fries, recommend by Nina.  This is an out of the way restaurant, but does a fabulous job preparing a first class meal."
+  },
+  {
+   "a": "T.F.F.",
+   "s": 4,
+   "t": "The service was friendly and welcoming. The food was decent overall, but the fries were pretty soggy, which was disappointing. Nothing was particularly bad, but the meal didn’t really stand out either. Overall, an okay experience."
+  },
+  {
+   "a": "Eddie Hendrickson",
+   "s": 5,
+   "t": "We dropped by while out looking at some houses. We enjoyed our meal and the staff was very friendly and helpful. I had the Ruben and fries and my wife had the meatloaf. Everything was delicious and we would recommend The Salty Goat to anyone. The restaurant was clean."
+  },
+  {
+   "a": "brad c",
+   "s": 4,
+   "t": "The Salty goat has been in Leicester for 4-5 years, and is a staple of the local community, being the only restaurant in the area. The food is reliably tasty and consistent. Personal faves are the huevos rancheros for breakfast and the Rueben for lunch. While the food is basic fare, it is always good. Ample parking and a friendly staff add to the rating."
+  },
+  {
+   "a": "Savannah",
+   "s": 5,
+   "t": "Wonderful experience! Lovely people and delicious food. I love the home style food and atmosphere. Everything is made in house. I had the shrimp and grits! 10 out of 10 recommend."
+  },
+  {
+   "a": "Ben Dameron",
+   "s": 5,
+   "t": "Fast service\nGenerous portions\nExtremely friendly\nCasual atmosphere\nWould visit again without hesitation"
+  },
+  {
+   "a": "Carolyn Allen",
+   "s": 5,
+   "t": "We were a little apprehensive when we first walked in. Between the decor, the American flags near the entrance, and the overall atmosphere, we weren’t sure what to expect. Thankfully, our first impression couldn’t have been more wrong.\n\nThe service was absolutely 10/10. Every staff member we interacted with was welcoming, kind, and genuinely respectful. We were dining with someone using a power wheelchair, and even though the restaurant isn’t very large, they accommodated us without hesitation and made us feel comfortable from the moment we arrived.\n\nThe food was very good—fresh, flavorful, and exactly what we were hoping for. What stood out most, though, was how welcome and included we felt. The staff treated everyone with warmth and respect, and that left an even bigger impression than the food. We’d happily come back."
+  },
+  {
+   "a": "Sharon",
+   "s": 5,
+   "t": "We ate here with our extended family 4/9/26. We had 21 people and we couldn’t have asked for better service. We had one waitress. She didn’t get frazzled and did a great job! Our food was out so quickly. We would highly recommend this place. Everything was delicious!"
+  }
+ ],
+ "score": 76
+}

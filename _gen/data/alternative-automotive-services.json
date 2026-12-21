@@ -1,0 +1,64 @@
+{
+ "id": "AV073",
+ "name": "Alternative Automotive Services",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "920b New Leicester Hwy, Asheville, NC 28806",
+ "street": "920b New Leicester Hwy",
+ "town": "Asheville",
+ "phone": "(828) 412-5207",
+ "hours": "Mon 8 AM–5 PM; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu Closed; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "5 (52)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJ81ieeO6ynPZqRQvUhC_ZHMnrendmuAwYOH5FVpulJYz3MkJxNa6pJo7FXNoEMg9sl9Ok816Ew32ku5-bfs9QdDl6OGuWLXnvyx4vJtlI_2xUImYSaEgs4-ZY1tAghuSGiXobRg=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN8OUjIcVzzDdhn4cWeP91fWTQI1HLggOR4U49BfgDToFEmPV6KyN1DAnw92kr09epgGl16_yEVX1dFYhdaot8dDVLuBCe3KM7m2wspHM3iL2h6Bd-cXGPXACb88NrGgi5Uht6YmA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPMkQTimRaj3hLgf_BXHH9-r8HihC77wPMwFFzsyd6d0k8P-j8aFcbeauCurh4AkApLrMup0slWva6y1XaHl9YKOpAZfHB9QJAwAVmheZ5mxMFu308QYQF2umERkIlzFQDpxRM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOgkLO_L6oQdy1ChfhpXcC5OWziseWFHOmkRfv2u9KWmmfBlrIe6IwrNFg9jxoFQ6Emo5FCmhmvhGZn53pbPyYjpJohCZChI-_fEyHZn4aVPqOY7xs_Jo2rk91QxWYeFJWk8WY=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Frank Sayre",
+   "s": 5,
+   "t": "I have an old car, I to keep on the road for a few more years. Ricky has kept it running and kept his prices reasonable."
+  },
+  {
+   "a": "Jen Earls",
+   "s": 5,
+   "t": "Ricky and his team are incredible! Very responsive when you're in need of car help. Super organized - provide you an electronic list of any issues and costs so you can choose what you'd like to prioritize and what works with your budget. Very affordable, and Ricky goes the extra mile to help you keep costs down wherever he can. I highly recommend anyone go here with any of your automotive needs!"
+  },
+  {
+   "a": "Brian Shaw",
+   "s": 5,
+   "t": "Love this shop.  Ricky is honest and trustworthy.  You won’t go wrong choosing Alternative Automotive Services for your car care.  We ran into an issue with our Volvo while on vacation.  He ordered the parts, installed new brake rotors and pads, and provided a quick turnaround to get us on our way home.  Thanks Ricky."
+  },
+  {
+   "a": "Matt Allison",
+   "s": 5,
+   "t": "I was on a trip to Asheville when my cars check engine light came on. I got in contact with this place and spoke to a man named Ricky. They were quick, informative, and friendly. Being an out of towner they still treated me with respect and did not overcharge. Very thankful for them and highly recommend."
+  },
+  {
+   "a": "Vanguard Integrated Management",
+   "s": 5,
+   "t": "They provide exceptional service and are by far the most honest car repair place in the western district of North Carolina hats off!! Thanks,Todd Short"
+  },
+  {
+   "a": "Joseph Lee",
+   "s": 5,
+   "t": "This was probably the best experience I’ve had with an automotive shop after having the worst experience with another one! They figured out the problem quickly and fit me in as fast as they could. Couldnt recommend them enough."
+  },
+  {
+   "a": "Clea VanMiddlesworth",
+   "s": 5,
+   "t": "I have been using them since I they opened. Best mechanic in town. Extremely honest, he will always sit with me to show me the part they are replacing and take the time to explain what it does and why it needs replaced."
+  },
+  {
+   "a": "Susan Haynes",
+   "s": 5,
+   "t": "Rick & his staff have been working on our vehicles for a while now.  They always do an excellent job!  When Rick knows I'm going on a trip, he goes the extra mile to make sure everything is working properly.  I can't tell you how much their thoroughness is appreciated -- especially when I making long distance trips.  Rick's prices are fair & we trust his advice, recommendations & the work of this hardworking, conscientious group!  I'm so thankful someone recommended Alternative Automotive to us.  You will be too!!"
+  }
+ ],
+ "score": 66
+}

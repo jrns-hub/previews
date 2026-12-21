@@ -1,0 +1,67 @@
+{
+ "id": "MR017",
+ "name": "Reese's Delectables and Nourishments",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "82 S Main St, Marion, NC 28752",
+ "street": "82 S Main St",
+ "town": "Marion",
+ "phone": "(828) 559-0089",
+ "hours": "Mon 9 AM–4 PM; Tue 9 AM–4 PM; Wed 9 AM–4 PM; Thu Closed; Fri Closed; Sat 10 AM–4 PM; Sun 10 AM–4 PM",
+ "rating": "4.8 (180)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WidjYDJbQZEMj3dgjmdxTIYH83IrWsn6WEkLl8neto-O7cDhHguch5ejlHHOBVbttmsdkAX5fhNxIGIvCHEu0nK_E1lGIjDvMu2IFyWZS_7DMt9I_LMvcEoaMvEcFL0fPuGcFYl=w2992",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNrcxhLiNVzTeGb4L48iHg5TkKREsNZqO4EkcwNv2-zVx6igazggfUfvA0qQq11TezsHRzL2Pb8LEXBcvbK5bC0LeeH678hhZfy0KvhPadihiQ63sGwdPV3y8Pxx22v3kklDVOf=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5Z1v5o5othy_UVOrvoToUPYRuOX9NtkeYPTFx-BmyVeDcOHNtNfuzy_QI0hFHtVdR8ymvTMCF-lIcAyBKcC_RhyxM1dVdJqOcy4ZjG8N2jeSfoSNLm8DB-bkydi-GnRUTiqqHSRb2BMzbmlZiXd7t3rMvDny1Kh7corJbDM9Hz7s3hehumVsvV9oA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5beIuDK67Hhlt6B9PJqANvjzAKALYM7FhbAhXxsZtGujgrEsQmXmPYw-B4w_B36e7l10I8weL_5KK5NRkPFgnIBRBIL6IYqfMRiz6Vnoi8_zSAk2mACeCkAUwLw86JpDO5fm0YbuGJG0GfI2sIsSsA0yKXDDKRSBPltYn-h6IAEX08gK2cgbDUjSg=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5ZFMtdNG6iPLQLadL_3Qm96-AJ8TE0999HYYEmeARbu8rlpNLs4TKDIJ5F0cy7-SChD05mVB3QatyN376D9fogsKqCr6Kx-vraORJiZ6IrPkC9ByjfD2PcQl-kAakM7N_kXwI4ys_R2YAr9Heo14dmupAq8vOSzBvn6Hm-jbxtuBOjZIP8lQdg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOAYrsfOOrHOj90qDUUxusNW1dB0bXSrpP7AWUAQkIO9gf1gEbTEK5nGYGy3-0ODa9vDCffgaMSeVcuaIbPE2cBTO19Cq_lCOyhDR5Mn4g6eXFT6RyBl_1oy3hcjuVrealePS0Js2JcffX4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP8o7Y2rqCfQmGkRSfvLf9r-c7lqFi24YIpicr_oQDnPU09zQE0UAGzwgu4zrZwTzKjDW4w5XxX2t1PbkrV9sHrXoNIF-84-cw9VGZZ2wTGk5dFMC_OcUZhxqv8AQAOWdomhg5IO4PXMGGu=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "miranda jobe",
+   "s": 5,
+   "t": "From Thomasville NC. Came to Cherokee for a show and wanted smoothies on the way home. Happened upon Reese’s. 10/10 recommend. Best smoothies I’ve ever had. A must stop anytime you’re in the area."
+  },
+  {
+   "a": "Rachell Skerlec",
+   "s": 5,
+   "t": "We had the harvest bowl, smoked salmon on gluten-free bread, buttercup oat bowl and a lavender lemonade and all of the food was very fresh and delicious! There is nothing like finding healthy, nourishing options when you are traveling.  I really appreciate the fresh healthy food and gluten-free options.  The staff were very helpful as well. Sitting at an outside table in the little downtown was also perfect on this fall day. 🍁🍂🌾. I'm sorry I didn't share any photos. I was too hungry and the food was too appetizing!"
+  },
+  {
+   "a": "Jiraiya Noble",
+   "s": 5,
+   "t": "This place is amazing! Fresh and delicious food! Lots of yummy options! I keep trying new items and they are all good! I usually grab a smoothie, a salad, and a sandwich! The lady who help me is very pleasant and helpful! Really cool tables and booths to sit in as well! One of my favorite spots in Marion!"
+  },
+  {
+   "a": "Jaime Elizabeth",
+   "s": 5,
+   "t": "In town helping a friend pack up last minute stuff before her closing.\nI googled healthy breakfast and Reese's popped up.\nLoved the atmosphere and really cool furniture pieces.  The woman working behind the counter was very sweet.   Food was delicious.   Would come back if ever in town."
+  },
+  {
+   "a": "Ed",
+   "s": 4,
+   "t": "You don't have to be vegan to enjoy the fresh food here.  I had a Harvest Salad and Breakfast sandwich.  The salad was enormous and creatively complimented with a unique Vinaigrette, making the Breakfast sandwich unnecessary (but still delicious on Sourdough toast).  She had a Jammin Turkey sandwich on Ciabatta, also perfect.  A Purple Power drink was very beet heavy (medicinally so?).  PB & Jam Smoothie a liquid sandwich.  We'll definitely eat there again."
+  },
+  {
+   "a": "Christine Troskey",
+   "s": 5,
+   "t": "The beet salad with falafel was extremely good. Cesar with chicken was also very good. Made to order as in falafel fried fresh, salad dressing whisked fresh. Sat outside on a lovely day. Parked less than a block away. A little pricey."
+  },
+  {
+   "a": "Julia Hicks",
+   "s": 5,
+   "t": "So delicious! Got the roast beef sandwich and the turkey sandwich. Both had wonderful flavor combinations. The au-jus that came with the roast beef elevated the entire thing.\n\nThe protein balls were a great dessert. I found it difficult to decide on what to eat because it all sounded so good."
+  },
+  {
+   "a": "J Smith",
+   "s": 5,
+   "t": "Always incredible food and the best roast beef sandwich we’ve ever had! They also have healthy yummy smoothies, coffee, protein balls and salads.\nThe owner is the sweetest person who takes pride and care in her amazing work - this is a must try if you’re visiting Marion!"
+  }
+ ],
+ "score": 74
+}

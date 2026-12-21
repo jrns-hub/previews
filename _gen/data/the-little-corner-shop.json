@@ -1,0 +1,70 @@
+{
+ "id": "HV017",
+ "name": "The Little Corner Shop",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Home goods store",
+ "addr": "3636 Brevard Rd, Hendersonville, NC 28791",
+ "street": "3636 Brevard Rd",
+ "town": "Hendersonville",
+ "phone": "(828) 393-5724",
+ "hours": "Mon Closed; Tue Closed; Wed Closed; Thu 2–7 PM; Fri 12–6 PM; Sat 12–6 PM; Sun 12–5 PM",
+ "rating": "4.9 (22)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/The-Little-Corner-Shop-107707083961723/",
+  "https://www.facebook.com/profile.php?id=107707083961723"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjo0oBdXMFLiEDn3zey-J16ClhAqjypf4xP_hk7xCeNLxYzOoqn-cHm8nAD1YUD3kf1mKzm-KP40iDnpr6En84PumnSdB1yzX_jETWH1s-_oSowFXnZm3dwARf4ik_r4MNB4q_jG0Uq4zuM=w1206",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOghfbeWx3ARp5EQGn_tQT_crZu0P8wCXoTDb9fG_kG55VAMqJ7FuLlWUDht9VquqYhI0NmXuOCBhyB2WUQbJB_u7DFWNOhvrHulqyoc5rD8RXXBZ-sTKPXdHSwahYPun3oQwl5KnV8owLw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM7fPRWVRolpDhkaijAGwcaDIpkEllp3HdosMDprWt_5D8WIN4iAlTEK5IIyIDsPRwhaLCs5ICUYEYQ6DJN_l7tBVhlWtxfnvc9HCjtqlr-P-tXNvxLQKHpmVLFiW_48LUl5Z8i=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNdUFOc2oYFtB9mv_IgeTtCIw6AYwN_9CVQ8SXsuY6xzGfwt5hHbxqWOGfzYIWtFEfoDMHQBj1XS5ixme4Vm2k56-nPOo4YCId5LIUN777mOUnbgb9rCH5GTlvQRBmYqeF15Q4D=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPQ9Ak28SU1pvFttrPjSu4BsgPe5NmY71X5aCSaQPQ2X7w_H_AGRT9W5vsqWZq3b0aBv5diVGA_apnfYAH_lcJ_MNh53495_sC7FsLHKWI2mQVw6TBPsMDzXhaYTG8leD1rLb86=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPZT6mC9j5CTGf4PxC-ZaZEXpFHj0HPBkpbxbGBmTQxsZ_FUKFlmEF-cpfAK5O17f9h3h7cec1A29sej9IScOEkQlLBLPHzPDrzzhVvO5VML2ZR_CXfoWmxPTWrW97F7W5skbXXGQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPDLRIjsxwCgHiG-FHaxKbupb9xPJix0ieSAQ5DlNEE0zPuQDM85o56q9E_tiQpSYr-Fhg6KynT9JFDrX1mznS1dNd67K5UcWiDHiRr0LMM0U4KVOXtgD8dcDZLAX-J99mW2erQgg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Brianna Dunmyer",
+   "s": 5,
+   "t": "Such a cute antique store with the most lovely ladies working there! There’s a wide variety of items and I kept finding more things to look at. Definitely worth making a stop if you’re ever in the area."
+  },
+  {
+   "a": "Kent Gainey",
+   "s": 5,
+   "t": "Awesome shop! Extremely nice lady. She let us plunder through everything. Easy store to walk around, great atmosphere. We ended up getting a 1960s fan for decor for the house and it even works still! Thank you again for you hospitality."
+  },
+  {
+   "a": "monette harms",
+   "s": 5,
+   "t": "I have so much fun here!! Always different and unique items. Good prices . Fun staff !! So many choices. It's bunny time!! Cute Easter things,new vintage bags.Gotta love it"
+  },
+  {
+   "a": "Monica Hein",
+   "s": 5,
+   "t": "Cutest little shop with fun stuff to check out and area of other little shops. A must see if you are in town visiting."
+  },
+  {
+   "a": "foobitt1",
+   "s": 5,
+   "t": "Fantastic folks here and lots of interesting items.Also Rusty the dog is really cool too"
+  },
+  {
+   "a": "bdvious",
+   "s": 5,
+   "t": "Our favorite little shop in Hendersonville"
+  },
+  {
+   "a": "Renee",
+   "s": 5,
+   "t": "My favorite vintage and antique shop ever."
+  },
+  {
+   "a": "Sharon Scott",
+   "s": 5,
+   "t": "We frequently come to Etowah to visit family and always stop at this shop. All sorts of treasures to be had!"
+  }
+ ],
+ "score": 65
+}

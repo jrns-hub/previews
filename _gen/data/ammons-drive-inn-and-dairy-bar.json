@@ -1,0 +1,70 @@
+{
+ "id": "WY051",
+ "name": "Ammons' Drive Inn & Dairy Bar",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "1451 Dellwood Rd, Waynesville, NC 28786",
+ "street": "1451 Dellwood Rd",
+ "town": "Waynesville",
+ "phone": "(828) 926-0734",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat 11 AM–8 PM; Sun 11 AM–8 PM",
+ "rating": "4.2 (1607)",
+ "desc": "Laid-back spot whipping up everyday American grub, plus ice cream sundaes & milkshakes.",
+ "social": [
+  "https://www.facebook.com/profile.php?id=100066455328064&mibextid=LQQJ4d",
+  "https://www.facebook.com/profile.php?id=100066455328064"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8lEVa_0dETbwqjQdU_BdeLyepw2np4CQIcuOLwgKYsJ-10nz4CZdREpKH0AYkF5Z8DoqKujnaAHV_KnEXMYjOwarH9LIACf9V2yenyN5sl9U8jotw-yAEk8Feowmx_S1MQO8xx9enyEH_=w800",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPx2HnQ8YQgDHHgkml1UZ77kesYPx8B2JH-Hzyu6RGjl53qvK_dnJk4dbL4AbdCV6pQjVbFpRPpPBKD2LtKhrj2lAKeoAqsQ8CPp9ZO4aWnQaZF_lvR4cONJ7pXvk-oQdDOxZBtYovz094M=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMXyGyyy7vcceryw8AW6Zv-YgdqQ7kzhhCkdhqvM4_pFitjFhC6y_gyPtdXUteC44fWzXzpcqF14Is_ba9iieHkyLzOPIcz-bBD1H1-us5gFScO-Aj1guBaQkgBoPKYfNjmP7gsZg7ulra_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMJuzZzS3h75bGkbzNKMitxsK-XfdtTAJJcUY_N0Mz85TYF-r37FS-v-FCivF5y4TKnFvTN51-mgV2gwNyuGR5sAlsp7iWGYMuH-b31AR0pwMtRAGoJcZ21efndG_UZaFV9xsibnga6mTCv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOXOCCcJOxqwvf7FZK7yEIxvrl3SvcR47mlwIijM6TfPEHEY1SL4OZxbD2V-0we9uLEnjYWVZqBjVTDlKTvu73JgmgdoifauL20Fo9BOCXG1RepAjDlWO7uprqpxuUoCEBJvgSYvF3t3ZRC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNzAAyXlwqJCyRvtT_K6f67EKML4Ddo39bJDm61vmWwEtwKo-apV39rDKIE_3_eUvFlkulNkDRjL9YNakjBKjGwTUOSVrgETi-oVFnz-tPoePLWLpkvBkceZ_-i1D7aMa8p0_GpCZtOjF4N=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOK70OIOibCAgekhsLHN8llmIm84Ca6mK6n10TzAgP-hV_0zdmgVElkEx7ySXhguUGCr6ver56lzsNpydl21TggI9Z_sLVPtGKx1G2JTR2VHlJffGV_HK--fZKb7BHxG76Fb_dXVtbIDFw=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "vinny fonte",
+   "s": 4,
+   "t": "My wife and I grabbed a bite to eat here the other day and we didn't want to go out for a big dinner so we came to this little gem of a place. Its kinda like a little throwback mom and pop icecream and food joint! We both got burgers and fries and i also got a chili dog. The burgers were good and felt like something from my childhood. They were good and beefy tasting l, not a best burger I ever had but way better then a fast food quickie!! The fries were crinkle cut and hot and fresh.  Now the chili dog was darn good! The chili topping was spot on withonions and mustard.  The price of the hotdog was a little over $2 !!  We also ate some dessert and my wife got a slice of pecan pie and I got peach cobbler with vanilla icecream and it was delicious!! Our waitress was so nice and attentive and made us feel right at home. We will definitely return!"
+  },
+  {
+   "a": "Sarah Rave",
+   "s": 5,
+   "t": "This is the best deal in town. The food is basic, but tasty and consistent. The service is excellent and it’s always clean. We love the large menu and low prices. All of the staff are friendly and efficient. Their desserts look amazing, though I’ve never had room to try one to my dismay. I’d definitely recommend this spot for good old fashioned eats on a budget."
+  },
+  {
+   "a": "Marianne Ward",
+   "s": 5,
+   "t": "Ammons is a classic American diner/restaurant. Our server was friendly and very accommodating. SO had the double cheeseburger with chili (no beans) and onion rings. You could actually taste the onion in the onion rings! I had the three vegetable plate with decaf coffee. The sweet potatoes, baked beans and coleslaw were delicious.  The roll was also delicious! Good Comfort food!"
+  },
+  {
+   "a": "Michelle Mcswain",
+   "s": 5,
+   "t": "Just happened to stop by this place on our way back from Cherokee. Just drove by, no searching the internet. Old school 😅 It was later(7:30) and there were cars in the parking lot (always a good sign)\nThe food is Great! Chicken and dumplings, hamburger steak, the hush puppies were homemade. We will definitely be back when we make our way up the mountains."
+  },
+  {
+   "a": "Mar Pepin",
+   "s": 5,
+   "t": "I was interested in going here because it looked like a classic kind of place. We had to run to the bank to get some cash, because they do not take cards, but it was no issue. We were able to sit wherever we wanted, and the service was quick and fast, although a little inattentive. My boyfriend got the all-you-can-eat salad, and I got a plain hot dog, a pimento cheeseburger with lettuce, and a regular side of french fries. I thought that the prices were very reasonable for the food, and the salad bar was affordable and had a good variety while being clean. I really enjoyed my experience here. The food was delicious, and I would love to try more of their menu."
+  },
+  {
+   "a": "Doug Brown",
+   "s": 1,
+   "t": "We’ve been coming for years but this year we’ve tried a few times with the same results. The lunch special was cold and the salad bar was empty of several items. The fries were cooked in the same oil as someone’s fish and service was lacking. Also we noticed a lot of people in and out of the kitchen and they were not dressed for food service. Can’t do this again."
+  },
+  {
+   "a": "Matt Braswell",
+   "s": 3,
+   "t": "Been getting the hamburger steak for years. Was always  hand pattied and fresh. Was disappointed tonight that it was a frozen tough burger. Sides are still good though. And good service."
+  },
+  {
+   "a": "Robert Wisman",
+   "s": 4,
+   "t": "Food was good.\n\nClassic home style cooking.\n\nThey have ice cream available also.\n\nA little bit of everything for the family, and they serve you pretty quick.\n\nThey have plenty of seats and clean bathrooms.\n\nLots of area to park."
+  }
+ ],
+ "score": 68
+}

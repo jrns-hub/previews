@@ -1,0 +1,70 @@
+{
+ "id": "DB002",
+ "name": "Quirky Birds Treehouse & Bistro",
+ "kind": "business",
+ "group": "trades",
+ "cat": "Restaurant",
+ "addr": "148 Front St, Dillsboro, NC 28725",
+ "street": "148 Front St",
+ "town": "Dillsboro",
+ "phone": "(828) 586-1717",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–9 PM",
+ "rating": "4.5 (367)",
+ "desc": "",
+ "social": [
+  "https://m.facebook.com/103025862114499/",
+  "https://www.facebook.com/profile.php?id=103025862114499"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgu_xRX_vmt-WVC5khSM3W4Q4rdOSI0KmYTUo493_Z2ocyNyw1ny3ylLMFUzngJVTd59ZaB53qOi-8Gov6GdC1pTHY-UxvaatgkDq0_dJrhUyHujWFzOZI7j4Y_QfAf79hXaXsH=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOYya0IoxzYtalM7_2lkqM5rSV_B8sGOMMpu2-wAxgwMBR6QUK8OiXEpUKw-7m3k5W2ulYIlF53QhPwfBF3tByCnZbD2KPczNFXWYHgKseMfXmHoOkcAxslCsYCKKhSFfDlIsuf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPDTb7YBpZjS0gewV3Tj_wWqwjD6NgRzqalfyrQmFu3rjBkyCOFlmyBVGII2YJ-ZzwYBw14zoVPAudrjlJp4hFL_o9zVGtThrNSXTLxr6XWVCqR7tnhuYNXHIrtgOVlDcl7Vxs=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5ZSv12AdMVbImQR9t4GcROEcLV1xb1U4ozr6ToMo2SfwZURZIEccGlIERL-rt2SnDe9Hlf__JACT1xBBG0QzYabNEiL6u9_h4hAC-rjnuwwd1h42R5p3sRwA7CGIpZtcRlLSNckbwZ1Cw8s2T-8--J2Ijli4yxQotBj6aOT6gf7MR_QqrmafWaB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO5QSVTu5jnXiVnhNm_EZOM-u4JPivZLm0fyaCb52K0znCohNSB-Bq42r1fubYYuhaVhrmr7L9faFGAVxi4-gjOJPxhsgRs-WguMyAiUzaCI5VtwrnJ92L8QG6ZCFObUdGjYn3-X4NFjoxq=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNb7L4SQqwuC9OxqLwn1ciYGDWQ5oPgscJed2ffkY9P1494jvSr_7X3hsYZ3dzdKfMelasnBRP9EWXzc15ObWgSA7-nkB_BXn4OH-8kp6uOkiRmW6XhiKnXkVCPrHh1e5NySMKh4D8NB8H4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNotWYF-6_Fgj1jKj9GVU_7WkPlkyFCQAo_AXhVtw06LoOlXOqXY4dWno0UJwWdWE9OE1iU4tfoRtAPQGNnR4OWg0bFTXzB-CxhBu-KpWvOt7-PkI0yuYcyN9zXkPUMZtrlgpp9ZcD7rOI=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mark MacRae",
+   "s": 5,
+   "t": "Love this cafe! The food and drinks were super good, the service was great, and the atmosphere was really nice with indoor and outdoor seating. And a really nice surprise, unlike other cafes they don't close at 2 or 3 in the afternoon. We were grateful for that."
+  },
+  {
+   "a": "Jessie Wilkes",
+   "s": 5,
+   "t": "All was great! Tasty and unique.\nWe had the Moscow Margarita, hummus and veggie plate, Hawaiian pizza (customized), bean and rice burrito,  and the Dude. Everything delish, the Dude was okay... Emma was our server and she was so sweet and personable. Highly recommend!\n\nWe are from Orlando, Florida and while we won't be back in the area, we do highly recommend going!"
+  },
+  {
+   "a": "CR",
+   "s": 4,
+   "t": "The primary descriptor for this establishment is in its name - Quirky.  Friendly staff in a bistro that appears to be a local watering hole.  Service is attentive and prompt.  The Cobb Salad my wife ordered was creatively presented and tastes as good as it looked. My turkey mufaletta was a good interpretation and a good selection; however, do not expect it to be that proximate to the original - lack of the signatory olive tapenade.  Other good options are available, and this is a good eating destination in Dillsboro."
+  },
+  {
+   "a": "Susan Shah",
+   "s": 5,
+   "t": "We stopped into Quirky Birds Treehouse & Bistro passing through on our way to Asheville. It’s in a cute small business area in Dillsboro, close to Sylva. The service was wonderful, friendly and efficient. We loved the vegan chili in the taco salad and a small pizza with perfect crust. We’ll definitely come back for the homemade black bean burgers and to enjoy the large outdoor patio and nice drink  options including upscale cocktails and great daily specials. In addition to the many veg options, they had a decent-sized menu with sandwiches, burritos, wraps, and pizzas."
+  },
+  {
+   "a": "Sidney Galloway",
+   "s": 5,
+   "t": "Super awesome late lunch (after the train crowd was gone).  Wow, fantastic menu!  Had a chicken casserole wrap and a NC burger + the sides were some chips and guacamole and chips & humus.  Delicious!  Super service with excellent tea!  We highly recommend this fantastic restaurant.  We will be back!😃👍"
+  },
+  {
+   "a": "Gray Erlacher",
+   "s": 5,
+   "t": "Didn’t take pictures- we shared a Margherita pizza add pepperoni. It was really good, the crust was especially tasty - baked just right. Neither doughy nor hard like a cracker. Would definitely order again. It’s hard to find pizza this good. ⭐️⭐️⭐️⭐️⭐️"
+  },
+  {
+   "a": "Sam Fisher",
+   "s": 5,
+   "t": "Absolutely LOVE this place!! The only thing better than the food is the service!!! They have some delicious vegan choices along with standard fare."
+  },
+  {
+   "a": "Pam Beard",
+   "s": 5,
+   "t": "Wonderful small eatery with loads of character and whimsy. The food was phenomenal and the atmosphere was so friendly. I am from several states away, but do plan to return!!"
+  }
+ ],
+ "score": 72
+}

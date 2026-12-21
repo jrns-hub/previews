@@ -1,0 +1,70 @@
+{
+ "id": "AR043",
+ "name": "Angelo's Pizza",
+ "kind": "business",
+ "group": "food",
+ "cat": "Pizza restaurant",
+ "addr": "2270 Hendersonville Rd, Arden, NC 28704",
+ "street": "2270 Hendersonville Rd",
+ "town": "Arden",
+ "phone": "(828) 684-7484",
+ "hours": "Mon Closed; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–9 PM",
+ "rating": "4.6 (446)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/pages/Angelos-Pizza/153516633130",
+  "https://www.facebook.com/profile.php?id=153516633130"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPO6JIO4PTEAodP8oV7Zo9L27N-BxQlzJm3tpK3-he1k2GRgflW88aH5obq9Pyjn21CfOso6do2W7ZfjWTjThIXLelD5uSGZUe5gcqT069WPCiJAZTGZypIIi5iEo5wvxQlr24KA=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMW4My11qP-ZKxlClpyW-EqcykA2S93LVE9ug_56x-dqkyYACZqTnTAua_Pi7SIKUtuqG6cinhbl8D0U-90GW-XpOdSpcdPkIQFr2FWegyonGnCoBFHPbzCBRkAgPkWVsqAZZ8beA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOYTLNpTzOHf8LgTiNVUhCsThM6iAt0BFX1x10YREdk_psWL7sElDnYFRY1H_qXEDnXyWRkCJ_adw-i_HJSvu4Tf9JLUYTqqaMYimUCooSHP1BVeNq-KLMVVTo9u4O1a-csrjq4vHFwzMVf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgZqVSdjgEe94MmknvzGmzb-tduNxUWR5ssz8jTqDjzDnsndnHBEWmdKD4DrmpWGHGXiehEM2ke2T3Sv4Igtl0aBM2eltwCPyPeka2IDb5h96KpHoJ8rj1zoljE7JF5pkrLdRQttr0OPSs=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNJPkG-ibB1QhKz9mitUOVhqHtBAow9vuhkjwwy8SavFhbc-0-BU4TujHVA9RXCA1x2ecqrCB1fuk-RBIbLcQ3RNeXnHm6wWcbxpjLcPQHShhFlekfiKu2s5IPupBWW5yfDIoM1Bw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMuY7NPg_4VnwiyHIBo_EjQ3go0eIZHZTn9JPI3166qeGAEA5ep0wSpdZoeVZ5nzU01nz7cSzmZgPUC0X6LmPCl4Dra28HQaC81Zu6jGnfH8P6n8KYo8Ad9fmiNP3hyx4bD3Uy7FA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNY-e4fpoSXOdTdis16_xZN8dvrxxHeqy_UlLBL6cPX8JA1zULgUiUU98oh-mwm9I-ahP2_wPflsgws9uEC1kGcLWzCK7KytLStZWGP1BFZG7aFt3vNR-9ZHOqCkPlmVSBTbE-e_g=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Rhonda Stacy",
+   "s": 5,
+   "t": "Best pizza I've had since moving to WNC ❤️\n\nJust had them again, visit number 4, they are consistent, the pizza crust is spot on and most of all, they are NICE, every time. That's rare in this world these days. I will continue to come back"
+  },
+  {
+   "a": "Candace Running",
+   "s": 2,
+   "t": "Surprised considering all the rave reviews, I would not buy pizza here again. In on holiday with friends. Prices posted online not accurate. $90 for one large Pepperoni pizza, one large margarita pizza and five salads.\n\nCheese was more burned than I liked. Margarita pizza had no basil. Asked for side salads for five and they said we’d need five orders.\n\nEach salad could have fed two people. Larger and costlier than needed. Could have gotten by with three salads and i specifically asked how many I’d need to feed five women.\n\nI think the owner just upsold me, but bought himself an unhappy customer and negative review.\n\nWas told the pizza would take 25 mins and so I waited a bit to pickup In 25 mins. They had been done well within 25 minutes because the cheese had already cooled and coagulated.\n\nThe young girl working counter was very nice though. She even said she thought we’d be able to get by with three salads but deferred to owner.\n\nOwner needs to delete the old menus that show old prices posted online. And work on his attitude. Pretty rude to customers."
+  },
+  {
+   "a": "Barry Fehl",
+   "s": 5,
+   "t": "After searching all over Asheville, we finally found some excellent pizza. Everyone there was nice. It is old school where you either call or place an order there and it is carry out only. So, you know it’s legit. And the picky New Yorker in the family approves. Saying it is the closest to NY style pizza here. Which is extremely high praise. We highly recommend Angelo’s and will be ordering again in the future."
+  },
+  {
+   "a": "Kelli Bowling",
+   "s": 5,
+   "t": "Amazing pizza and best garlic knots I’ve ever had.  Have never been to a place that used so much fresh garlic on the knots.   Perfect flavor and not greasy.  Delish!"
+  },
+  {
+   "a": "Paul",
+   "s": 5,
+   "t": "Out of towner and I picked a pizza place off of the map from vibes alone and this place absolutely delivered. Fantastic pizza and friendly, easy going staff. Highly recommended!"
+  },
+  {
+   "a": "Meredith Sierra-Flingos",
+   "s": 5,
+   "t": "The BEST New York Pizza in town. Wonderful family business!  Nothing else compares, believe me we’ve tried. We’ve been getting our pizza from here for a few years now and we will never stop as long as they’re here. The staff is incredible. They really treat every customer like family. I love getting there early just to talk to the family and staff there.\nThank you Angelo’s Pizza for bringing a little bit of NY here to the WNC area."
+  },
+  {
+   "a": "Tiffany Bates",
+   "s": 5,
+   "t": "After 14 years of living in the area I finally found my favorite pizza! My family and I love the subs, calzones and pizza. Perfect amount of fresh toppings. Great little takeout spot."
+  },
+  {
+   "a": "Kyle Wilken",
+   "s": 5,
+   "t": "Excellent family owned pizza joint in Arden/Asheville. The chicken wings were great as well! We will be returning soon."
+  }
+ ],
+ "score": 80
+}

@@ -1,0 +1,67 @@
+{
+ "id": "XE005",
+ "name": "El Río Neveria y Paleteria",
+ "kind": "business",
+ "group": "food",
+ "cat": "Ice cream shop",
+ "addr": "2000 Spartanburg Hwy Ste 200, East Flat Rock, NC 28726",
+ "street": "2000 Spartanburg Hwy Ste 200",
+ "town": "East Flat Rock",
+ "phone": "(828) 575-6496",
+ "hours": "Mon 12:00 – 8:00 PM; Tue Closed; Wed 12:00 – 8:00 PM; Thu 12:00 – 8:00 PM; Fri 12:00 – 8:00 PM; Sat 12:00 – 8:00 PM; Sun 12:00 – 8:00 PM",
+ "rating": "4.5 (136)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyjESPZNW1YJohw-ZbHkKR-baXklzak3Hox5Xy89fjNzD6u3gUI2gzsUY1WzgWza9ITFgT8kMJquM9pxlyNRbyvyLygworsU1oyM0LQx5SSRRPwx9FxG0LTnIJaTxrwrPOpU5bHQ=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNQXjmw-StTjfWXRrlZlta5aBnRTAT7HWuBTVHam5b0PvPePmaEU6mNTx4TiSl9soJslNlvELNp6erysV3RbCZ9pJcwGoEjVSHlEihMU1XmkYTvNPVwknLES_9CnPG63QCl1rRF=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNFGwHwlbI-QhBzb6Km26Xhpnt8NLTbcRTk9S59L9DQuF6BUPdXPtRTzM-hwW4sTqhkcQ7rPf07FAsokKedUb-LeHFbo9LILiMboCDUL47iABewYRCU2213bFvsSIjrIwil0dyh=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMAzfnMcob0eDyhDpiGU6l8FIbOKrrcq5YJhxnGMF3drLfjDRKW3qiSJO5M0dJUcYK8m5zdJ33UPGur9VTyBR7Ugh2iBbA2jNTPOo6Tt7cm_e6YHE2F_RQZXpy4Xx2kyvemNSr4yQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMMzFJbq1KMYO5cTHFnsUCNnZovHz6xQ_ObaKTneVMAaH5PKA_goWIRNXjLxJ8oLoRfYfPw_7UtnYrZwdRAgloFYu8dl16wheygc5ee2Eg1NGjK2dhY9YYt6tcJsEPE5vnbpiKjhQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOmCtHBP8ZHB8arDfCvTaVeeIzSdRdWfLBnR5mxzH1LBGwsvPEYbPrz9tvEkJsf4NifPwy-QyljzUpdwzrN3s8fAW3vBxR-RbhQkNAbiG76G0vJwg_YpTlypw_rSGpl6aNNPZxWKg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPzo0jUOrpagZgVAKdj7Lhc5mnvXZUqjanNtZx_Lwy6xgAwkDLBzxTEiM0UNKOuHjRj55Y4N0P38MYJclEy8iDb9qW8HUnwx1YrBOQOr40eh4IJ_A2ih43oayufWO08Mf0t7iE=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Katarina Russell",
+   "s": 5,
+   "t": "This place is absolutely amazing!! The staff is super nice and helpful. They have  so many delicious ice cream flavors and treats. Plus they serve the best Horchata on Sundays! Love this place, I've made it my weekly stop. ♥️"
+  },
+  {
+   "a": "Yuririana Lopez",
+   "s": 5,
+   "t": "Absolutely BEST ice cream in town!!! I had Tres Maria’s which included 3 scoops of ice cream, I had coffee, strawberry and almond! Perfect combination, my hubby had a chamoyada which is also so very delicious!"
+  },
+  {
+   "a": "Jorge Murrieta",
+   "s": 5,
+   "t": "My favorite is the rompope ice cream, but all of their flavors feel homemade. They have a huge selection of treats and snacks (antojitos)! Great for a little sweet tooth night cap."
+  },
+  {
+   "a": "Henry M",
+   "s": 5,
+   "t": "The food truck makes excellent food, and the pastries and breads are delicious."
+  },
+  {
+   "a": "Jorge gonzalez",
+   "s": 5,
+   "t": "El Rio is the spot to go to for getting a little taste of Mexico. The authentic snacks and homemade ice cream are to die for. Definitely go check them out!"
+  },
+  {
+   "a": "Natalia HT",
+   "s": 5,
+   "t": "Yummy delicious food!!\n,VERY GOOD CUSTOMER SERVICE ,\nWAIT TIME DEPENDS ON WHAT YOU ORDER,"
+  },
+  {
+   "a": "Candace Boston",
+   "s": 5,
+   "t": "Unique flavors, flavors of your childhood, homemade"
+  },
+  {
+   "a": "S Suber Jax",
+   "s": 5,
+   "t": "This place is great and the tequila ice cream is outstanding, definitely one of my favorites. A must visit if your ever in the area."
+  }
+ ],
+ "score": 70
+}

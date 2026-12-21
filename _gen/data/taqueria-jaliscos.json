@@ -1,0 +1,70 @@
+{
+ "id": "FL054",
+ "name": "Taqueria Jaliscos",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "800 Mills Gap Rd, Fletcher, NC 28732",
+ "street": "800 Mills Gap Rd",
+ "town": "Fletcher",
+ "phone": "(828) 551-6746",
+ "hours": "Mon 11 AM–7 PM; Tue 11 AM–7 PM; Wed 11 AM–7 PM; Thu 11 AM–7 PM; Fri 11 AM–7 PM; Sat 11 AM–3 PM; Sun Closed",
+ "rating": "4.8 (44)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/100063886424355",
+  "https://www.facebook.com/profile.php?id=100063886424355"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-GmBjfD_hMlcZt4Q8gbTv3HlMKKN9a0i7u47fKgUtKWujS719w1Ijbd99Qt5G2YbTcRZfqewS1V49NvpZqKo9T1qrJso54kyYCoBpJJdv-gQCyRhyCikh1XQI5ayHPxw8FMUZ=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOCswvd-l1UGwaX82afyB6e7OA0nm_W_KUtjTAz7YeAiSKsa6eEUNOjgIz27asuyAKte6kD70uZwqB0z0yvGQMAWzu0AK-e7q1kRCabpYGYfKLbeRk3k4_DpLNqvUbAx4Opmt1T=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMLOKkoZxjumqQeGWHGzgORMmDvsWrgMjv9hye2Q-RJTBOUdfhQVy5o6mUQZlU7ydwIgIuhA2ZfqDJDhVkd79YZDnSbe9o73eyFq7hyNNWZBGKxiOGikTUy69z2QmW6o_qvx5y2eDIMfKpS=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNFCZKcj6evgnREBcYuQ1e7lqFeuiJoY4Wj4-0XwFmRPZSuYmiSf5CSh2K1GmZPu027W02CTNTiU_eUSfYmI86hXmhm6AmIFY9nbUeZqwui6RXZYxEkqmcHgnUQ4D3TzX8EQ-pLEBiXC01U=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMiIrD6GmQlSPNU9LK5ZXTsz-a_thqcjp7QuI-SLEWP3TaaHM52vNCPIiYFeRydLPZJbaYf3L7Q6CNg_xzv0f8RIZoaJuL5sTtcenJUCxp5wBP9Udg5yyXPt0vXEpszT5aW8jpX=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPRpavnqTc-CPT-i5hCaMamtxrpkY79l2QRRnIY0WDmUlRFVWh5Cz73VU3ylbyuVQWZ9LKtoaHe2tQZ1xa1OL5AZqEUKoIoM8yZwbRpPLwDjz1aFp0ypAYrL-TcSgjfKiBS8Xw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOQaSwSKiDEiQdHlfnghhPnUsUzbk_C5LjUEDo3bjzeuvnuyKKm7Z8riP4UQ3-ovV72gZHuQhkzGJCnGsA-BlOryjLp92YbY5yAzCbuMwJsht9fzUL9L5uF5MeYrfh5a2DgeNFt26wOF5w=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jonathan Strickland",
+   "s": 5,
+   "t": "I needed cash my first visit, but this time I was prepared. I thought 14 was a little high for just a burrito, but, that was not JUST a burrito. This was THE burrito. All the meat, guac, beans, and flavor, and the sauces were different than normal but welcomed and you get 2! This is the new work lunch commute spot for me."
+  },
+  {
+   "a": "Justin Randall",
+   "s": 5,
+   "t": "I eat here about once a week. My go to is the Quesabirria and it’s the best taco I’ve ever had. Food is always ready quick and they’re so nice! Great place all around, lucky to have them here."
+  },
+  {
+   "a": "David Neese",
+   "s": 5,
+   "t": "The tacos here are fantastic.  Its one of the better ones around the area."
+  },
+  {
+   "a": "Casey Forte",
+   "s": 5,
+   "t": "This little food truck is amazing! Literally the best tacos I’ve ever had!!!"
+  },
+  {
+   "a": "Adam Nelson",
+   "s": 5,
+   "t": "Best vegetarian burrito I’ve ever had bar none"
+  },
+  {
+   "a": "blueridgeboy",
+   "s": 5,
+   "t": "Absolutely the best street tacos I've ever had, and the jalapeno dipping sauce was also the best I've ever had. I will definitely stop in here every chance I get. Would love to have their recipe for the dipping sauce."
+  },
+  {
+   "a": "Mr Gops",
+   "s": 5,
+   "t": "We are traveling across NC and wanted some lunch. Randomly found this on Google and gave it a try... Holy moly!!!! Outstanding!!! Great, fresh, legit street tacos! The chorizo was just perfect. As was the pollo, asada and al pastor. The red side sauce was brilliant. If you are hungry stop here and get your taco fix. It will not disappoint and now I know why it has such high reviews. THANK YOU FOR THE GREAT FOOD! I live in Southern California, about 2 hours from Mexico... I'm pretty familiar with amazing Mexican food!\n\nAnd @Joe K who gave one star, complained about no bathroom, limited parking, no seating? ITS A TACO TRUCK... And one of the best I've ever eaten at. Unreal... LOL And the meat was not even close to double grilled... Go back to Taco Bell where they have all the seating you want, tons of parking, lots of toilets... and tacos made with 49% meat that taste like cardboard. Sounds like the place for you!"
+  },
+  {
+   "a": "James G",
+   "s": 5,
+   "t": "Best… BEST quesadillas I’ve ever had in my life. Best tacos, this place is 100/10. Highly recommend. Good customer service, good prices, and full of flavor. Worth every penny."
+  }
+ ],
+ "score": 68
+}

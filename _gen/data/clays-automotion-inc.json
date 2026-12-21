@@ -1,0 +1,67 @@
+{
+ "id": "AV071",
+ "name": "Clay's Automotion Inc",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "2368 New Leicester Hwy, Asheville, NC 28806",
+ "street": "2368 New Leicester Hwy",
+ "town": "Asheville",
+ "phone": "(828) 683-3330",
+ "hours": "Mon 8:30 AM–6:30 PM; Tue 8:30 AM–6:30 PM; Wed 8:30 AM–6:30 PM; Thu 8:30 AM–6:30 PM; Fri 8:30 AM–6:30 PM; Sat Closed; Sun Closed",
+ "rating": "4.9 (104)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiFdXKW1OageWqSDbZk8un4HtywtNIjM9RdkCP3qI5V6rCfxauXkVjqiTgcsVv2TuIXwBvyvGsQttbTp4PWSI1y_NxY5djCEQtH4uwxJ6z-Q0IV9pn18ng4kiOwJAX5qDo2iiPiTw=w4096",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgP5psspALbjE-3_agAtOkdur7KKR_5wbItEkgFkASWGYc39cV9l7DuoLTKgLtjsqTWhLDl8i46TZRdf1dmhx_jlDT6PbhXEDb1Cy_4Hm6CqoAyNwp2GFY-2W0fDBdq1iuHN5e9A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP7sKchPI1ByCAgRpYgW6RZbvowWnjhTt3Z93NZHT2lic7rETUDa8uSC4ywiq24-Ei52k5iltQRmgBbnCOr8wXmMjhl7yvkc9Ye-Buc_CedKBWTLu0kzBG40A7MC7jQzASk2y_mJg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNTGIP17vnLH-6-agu3vwhgGPEyBm9yjrVvswdcVAyMv83eU97CyAj2GGgft2AoUCfI7AqWjj6dWYI9pD07yWobmW-EJoyiulJ88_8GmQNZ5TSMnK5LHRDoGgwlwipkRFV7G60=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOIqf_FT0LPXVymbA5ViVN0fhcEfqvhQsAA_xSio3F_KfCBp8z1JIgs1M1VT0R53AJ2k06smQnNKctceFnqWP6hKq7JX8nr5l3fd62-jr3H-UjHgIiNbV2zqbEOS5Pjbbs_Zi86=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPG4ni4WEIsEmxyHtLGyyW0BqAMgOEiqH2C6DFEi5CcHZV6xkZCGsARGcWKZxLNHRWMC5cpVE4Y8I-BB4AilHnx2mPvOGKXXCd5fjUsQloBQnOhu_n5h5YMicbiYzXK92alEp66uQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP3PrknqB7cU2DfRiWhy_bsD_SC1C03654ykwEm6oY1R5wqgg_lu3TR0bMtaIXhZudfGOAdtKlk6mjDn9X0J-G7AtkZWx9N9uWC4U1UbRz5EAPROH4UgF-0oEREcOgSgCG3xCsXug=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Tom Koenig",
+   "s": 5,
+   "t": "I would have never found this little gem of a mechanic shop, but they were a referral from my friends from whom I bought thousands of dollars in C3 Corvette restoration parts. I visited Clay's, then had them replace my entire power steering system, fuel tank, they swapped my engine, and did other minor maintenance. I'm thrilled with all their work, friendliness, enthusiasm, professionalism, and most importantly, their amazing classic hot rod knowledge. I've seen them fix all finds of cars and trucks too. Amazing! I'm so glad I was sent to this great shop."
+  },
+  {
+   "a": "nicole van tassel",
+   "s": 5,
+   "t": "After a $2700 quote at a different repair shop, they quoted us $800. We were ecstatic! After they got in and saw the problem, the total came out to be less than $400. Very kind and honest folks. I would recommend them to anybody! They have our business for life!"
+  },
+  {
+   "a": "Adam Moseley",
+   "s": 4,
+   "t": "Knowledgeable mechanics, service all my vehicles"
+  },
+  {
+   "a": "Pamela Strong (Bruthers 0f D3struction)",
+   "s": 5,
+   "t": "The first time I had to visit Clay's, I was in desperation, not knowing the outcome. I was completely impressed with their professionalism and customer service, not only are they friendly but also highly skilled. I appreciate their extended working hours, empathizing their commitment to the customer's. They are reliable, honest and operate with integrity. I recommend them to to anyone who is looking for a great mechanic."
+  },
+  {
+   "a": "robert asheville",
+   "s": 5,
+   "t": "There is no other repair shop that I trust more than Clay's. Honest, trustworthy, and they do outstanding work. This family-owned business is the best, and I am thankful for all they have done for my vehicles through the last 17 yrs I have lived here."
+  },
+  {
+   "a": "April Brewton",
+   "s": 5,
+   "t": "I recently had an outstanding experience with Clay's Automotive. I was in a difficult situation, desperately needing a trustworthy and professional mechanic to diagnose and fix my car. Clay's Automotive exceeded my expectations in every way. They were thorough in their diagnosis, transparent about the necessary repairs, and completed the work efficiently. I highly recommend Clay's Automotive for anyone seeking reliable and honest auto repair services."
+  },
+  {
+   "a": "Bada Boom",
+   "s": 5,
+   "t": "Good and honest Mechanics are few and far between and hard to find. I Highly recommend The Father and Son Duo @  Clays Automotive. I Will definitely use their services in the future!"
+  },
+  {
+   "a": "Clark Boyne",
+   "s": 5,
+   "t": "They were very helpful, friendly, and honest.  When they told me they were backed up and couldn’t get to me for a while, I was surprised to get a call that it was finished the very next day.  Very up front about cost and not being able to fix it immediately."
+  }
+ ],
+ "score": 70
+}

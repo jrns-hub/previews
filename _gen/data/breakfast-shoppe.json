@@ -1,0 +1,70 @@
+{
+ "id": "SW008",
+ "name": "Breakfast Shoppe",
+ "kind": "business",
+ "group": "food",
+ "cat": "Breakfast restaurant",
+ "addr": "2077-d US-70, Swannanoa, NC 28778",
+ "street": "2077-d US-70",
+ "town": "Swannanoa",
+ "phone": "(828) 552-3094",
+ "hours": "Mon 7 AM–2 PM; Tue 7 AM–2 PM; Wed 7 AM–2 PM; Thu 7 AM–3 PM; Fri 7 AM–2 PM; Sat 7 AM–3 PM; Sun 7 AM–3 PM",
+ "rating": "4.5 (538)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/BreakfastShoppe2021/",
+  "https://www.facebook.com/BreakfastShoppe2021"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgunyHUh__Wz_t9oQrrxCWAlPZ2PFGxqxaF1Kj1oyJ4mwwEXpKNZ2x-P9_u3BLDI4nzrRooBL1p7YpQbzbbCQPCMwPPjqumc2_rYGCeWv6NaMpl7-azMfPKeqWoEH6bMCgkBF18uPQqZHYa=w8160",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN0XQFeTbZbAHbbGVXKuTlQvt65er-wLrG-UerpUgUyujb0Y_Udk-gnPoX6CUJ5Ft6v54NVDS00kAECQfNGwuGs-TGFw_OeqevV7xe1sNOLsAlTD-pGK50_5FvYIm4ZVXxLMFflQVfGBt2w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPVp_h986g_pakCIgcSMPxi6XgTJV-wGFIVfECSYFMmBl5aQCTcG4HGi9HFP_AjTd8Xu9XhfwbWSFmFSWQ-5CV_GTd9N_E2tGrjJrcHrUowFMC4Y8bQcC8QlyMTSXr_9Qp9VDUATcG_lW5m=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMPCtRjfDk4UGqrJ-ujdxEs-8NmiFhFndK81_jbIuAHE0szmeWUHMEwaSmG9u1u5lW_qYvA_YvTddRuDRPZCD6xYRGpa5A2eiOQT39l6Hs38h-vt9N878WLKMeTlVFwaQvJ-xrVSQQ5Jd1Z=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNkrN65xPEMMoAqRy00ywHZkFYOBJV2X25WW8qRsCaz-vpzPxPOMbZ1O0YEdzd_BnOMgOnD_QUPJlMsxUC_LqBzPHCfVP_nDKT3pHBgLZ8YqZyyd0Ux_4iGf_lFpuKfSjlHlEZgAA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOOPzcReiH6E0CJraFTOFvphEDdeuJYPE824lsuX50BcVN7Q1x-fCGAXL1V9gE1MF3ch6sqmWRjzy4HMCesnL0P7wwl71YxnL_e2gOOYNDCPcxT-LEwKKcPMFLAssGM93_ls4HhZsvslSVq=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN6iP6BCW4Qh17oPB1S7smmybt3zM1r3HdhZKaS6rS1TJncHe9gtvmtM046n5Ii61cgIPTRHWok42U1YoL79222LBj5ciRsCXf4Hz9EQwISEfoAmFdC2q9LhwgN96dlbLBjjxr_3qMLYCKo=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Joe Eisenhauer",
+   "s": 5,
+   "t": "We stopped in for a hot breakfast after being on the road early. The atmosphere was cozy and had a Christmas vibe. It wasn't too busy. I swear they sat what seemed like the whole fire dept. The waitress was friendly and quick to introduce herself without being pushy. In the time it took to oder and use the restroom, the food was already there! It did not disappoint. The waitress recommended a seasoning for the homefries- delicious! Chocolate milk wasn't on the menu but she still made me one. Thank you. Zero complaints. 10/10 would recommend."
+  },
+  {
+   "a": "Davison Dawson",
+   "s": 5,
+   "t": "On the way home from Asheville and needed breakfast. Stumbled upon this place and it was perfect. Great options, food was terrific, atmosphere is cozy, and the service was great!!!! 10/10 recommend."
+  },
+  {
+   "a": "Bill Gee",
+   "s": 5,
+   "t": "Very kind and patient staff.  Great food"
+  },
+  {
+   "a": "Eric York",
+   "s": 5,
+   "t": "Definitely one of my favorite places to eat. Always get treated really well. Food is always great. If you have never been there. Stop in and give a try. Will not be disappointed."
+  },
+  {
+   "a": "Safety Guy",
+   "s": 5,
+   "t": "Great place to eat, staff was very friendly, locals were nice and the food was very good.\nIt also warmed my heart to see them take care of their local first responders.  Was traveling through and glad we stopped.\nWhether you are local or just traveling through, you should stop here and eat.\n\nEvery place needs a businesses like this in their community."
+  },
+  {
+   "a": "The Asheville Googlist",
+   "s": 4,
+   "t": "Mom and Pop local restaurant serving up good quality food at good prices. Service is friendly and perfectly attentive. Comfortable dining room decorated with small houses, maybe from a Christmas village?"
+  },
+  {
+   "a": "Adrianne Sist",
+   "s": 5,
+   "t": "The Breakfast Shoppe is our favorite breakfast place to visit whenever we stay at the Asheville East KOA because it’s right down the street and always such a great experience. The food is delicious, especially the hash browns, and the portions are huge!\n\nBut even better than the food was the service. Shayna (sorry if I spelled your name wrong!) was incredibly kind and had such a beautiful soul. As a mother, I felt so cared for because she always seemed to know exactly what we needed before I even had to ask.. a high chair, extra napkins, even a toy for our 9-month-old baby boy to play with. She even offered to hold him so we could enjoy our meal.\n\nShe truly was a breath of fresh air and deserves a raise! Shayna, if you happen to read this, I’m wishing you, your family, and especially your baby girl health and happiness. Thank you for making our mornings so special. We will definitely be back again soon!"
+  },
+  {
+   "a": "CHICKEN FOOT",
+   "s": 5,
+   "t": "1st time  visit an was wonderful...Great food an service..All the folk very cordial....I will return for another meal..."
+  }
+ ],
+ "score": 84
+}

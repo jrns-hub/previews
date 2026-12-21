@@ -1,0 +1,67 @@
+{
+ "id": "OF054",
+ "name": "Frisbee's Galaxy",
+ "kind": "business",
+ "group": "food",
+ "cat": "Grocery store",
+ "addr": "196 E Main St, Old Fort, NC 28762",
+ "street": "196 E Main St",
+ "town": "Old Fort",
+ "phone": "(828) 668-7828",
+ "hours": "Mon 7:30 AM – 9:00 PM; Tue 7:30 AM – 9:00 PM; Wed 7:30 AM – 9:00 PM; Thu 7:30 AM – 9:00 PM; Fri 7:30 AM – 9:00 PM; Sat 7:30 AM – 9:00 PM; Sun 12:00 – 6:00 PM",
+ "rating": "4.2 (253)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Whd7kDKtdsV-rRe3WLGZH1y3qHsBbXq2AzaHQcl0HQySPzh2-7u64BiwIGwPUkYzukq4dQ-myI2Sp8SzMcvbT9nMEol8xKv50NVhkH9yycEEP4EyEV3VQ5qMUGp59STTkXkgpXw=w2765",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN4SND_RqrVBMErQKSR1gEe7nDNIfRBGOSC6g0TDUoPBQIF38JXW_mbB4pAQvK12QMMSjBmaqECQ6WhQDcXI5TEc5ED7vCGh-UazCyUOuJNm7TZg6K6IC-FmVNOmBOY1rbd6Kyj=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPO-QPYrlnMfhbFHKUpsQ-ioiPqqsM0wVZ5s1XXEANzhRtMaQ4XOgL0rD3qt93Nd6OpnF2WvJMXNlPnH6wilHUcIEYnsVQqD4dIhDK78_lmFPy26Ec3kChq8DZvskdxUrgXWNd7=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOr338befdxRklZTmfGttta9DqA1CKwDyzhfo8AnI_uN5CcuO4SgNk0KdQoANqfKHC1aiepPd73_nf6OfoqNOYOLLUTglYotBlBdgtLjh1Z8z5W5EZIRd58ufWdHiHPcLVweYXc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOpyRjoJ3xTIS4R6bAZa-ozwsnj0cJjEjK3ZU6HA-8cdPgwVBi2ZFYmWDl1V8a9uMtaDRYujT9VKTkL66CPNvdq173L8_hLTGqUi2dwCmGMknbtvtGhnsVDF9TFt8SSj_BLxG4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMX_MUVSCpP8yfk5EphwZHb3JRb368TuR9h9ZmefeDl0pv4kc2Rmr4CJ-SoA57YoauwuyH_6ibJclWahU743eY_nP2dnNxMezV1IG6KJJD6t68RaR2vZ97VbLwir_Yf87V7IroI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN7yPbJlQ5DwXQAaiU6Inth152IhEl8Fw6Qdhh02nphO1ElcckNULMpWj-gp3bSD2efPrKzvu0dyIyQ57Vpg1zGFez2NznjRWTUwAUunzE7kmRZKfdtj7aEyrO09WtBI3SUAMToag=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "John Tazioli",
+   "s": 3,
+   "t": "Decent selections for a small store.  A few, not many, specialty items.  Enough products to make some healthy meals.  The pricing is competitive and not too high for \"the only gig in town\".  The cashier lacked any concept of manners and customer interaction.   No greeting,  no \"Thank you\", no \"You're welcome \".  Basically an attitude of \"I'm doing my job, nothing more\"."
+  },
+  {
+   "a": "Allen",
+   "s": 1,
+   "t": "Only real grocery store in town so they are very expensive. If you have transportation to Marion or Black MTN, I would shop in those towns.😞... Sorry to owner/management"
+  },
+  {
+   "a": "Brittney Bartell",
+   "s": 5,
+   "t": "Convenient and small store easy to navigate and grab things last ninute, it's now owned by Dove's which is locally owned so I feel good shopping local. The offerings have remained mostly the same though the changes from frisbees, to Piggly Wiggly, now to Dove's. They have a great selection of Kombucha and locally roasted coffee!"
+  },
+  {
+   "a": "Allen",
+   "s": 4,
+   "t": "Decent place to shop. Need to pay attention to prices due to some items being overpriced."
+  },
+  {
+   "a": "Gary Davis",
+   "s": 2,
+   "t": "Not trying to be harsh but be careful what you pick up without checking the price. Some things are priced to high"
+  },
+  {
+   "a": "steven pressley",
+   "s": 4,
+   "t": "Great little  hometown grocery store. Very small but really does keep a pretty fair selection. We love it because it is close to home and beats having to go through Walmart. Prices are pretty competitive some thing's are a little higher but it's worth it and customer service is great they have the best cashiers."
+  },
+  {
+   "a": "Will Allison",
+   "s": 4,
+   "t": "I liked it alot,  reminds me of how grocery stores looked while I was growing up.  Small but had all the brand names and their meat looked great. Good deals on the steaks! I will definitely be back.  Could easily be 5 stars with a couple more trips"
+  },
+  {
+   "a": "Myles Daniel",
+   "s": 5,
+   "t": "Granted, you can't find everything you'd want here, but you will find everything you'd need.  Clean store, well stocked and friendly folks... staff and customers alike. Saved us a trip to Ingles. Prices were cheaper on some items but generally a tad higher... still better than having to drive to Marion or over Black Mountain."
+  }
+ ],
+ "score": 74
+}

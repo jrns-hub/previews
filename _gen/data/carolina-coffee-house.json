@@ -1,0 +1,70 @@
+{
+ "id": "WY083",
+ "name": "Carolina Coffee House",
+ "kind": "business",
+ "group": "food",
+ "cat": "Cafe",
+ "addr": "116 Waynesville Plaza Ste 1, Waynesville, NC 28786",
+ "street": "116 Waynesville Plaza Ste 1",
+ "town": "Waynesville",
+ "phone": "(828) 246-9222",
+ "hours": "Mon 9 AM–6 PM; Tue 9 AM–6 PM; Wed 9 AM–6 PM; Thu 9 AM–6 PM; Fri 9 AM–6 PM; Sat 10 AM–6 PM; Sun 12–6 PM",
+ "rating": "4.5 (158)",
+ "desc": "",
+ "social": [
+  "https://m.facebook.com/Carolina-Coffee-House-100184228006266/",
+  "https://www.facebook.com/profile.php?id=100184228006266"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjdBaBRLOGvfux08n4xRs7Ks1yE-5A7cPmarOl9W3OBIOGBoFZajon81DdFa1jDm7lbOZCAwvRfWmh3NFVRKF-zz2iyTN0t8WfAMIi7UGBBUZhGd5kUK-Yq2Q_uNNKmt3Slu65r=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPSSzQQqyvnvn-Xaan3u7LPhv-HR5wHTcpGCb-ZEesiHh1zp4YHHs4eqK6jVSX8pBDfUHw-qp-iz9HRGFjaocMG7fye_JB1XvWNmB0knfmMG6RsbIiPBMFeaJZcB0mznWI3q5PG=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNEoiRG-03DqXGimF5GMRSpjHHwdtB5voIZEAlk2qU0MszthHfUISZLs7_Dkq9JEvSEC2viUCWOy3AbZaWLGpNQ0SNrAFhyAFBiNz8OYfq09mm2xW205An5OWIjk56eZ05CcMuC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOUNilY_rMGL6BUwIB7wCTw-eW6cHWy4QylfmjNcq_OKtsLQaVjXFg4izYDmLO6kncnfMzQiWazhmdITpGSvBzlLeFapqrXpXjQYutY-4Fd-pVWiuhUAsvcmvUW5NdG7rsDhqKc6Sl8_7oQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMK3096CAOLMH0q4jql1EIkpa81MH4jInIeiMCk9Ku0895wZP7V00kIhFJ6PdA-bATgT3vyPcILEJqoMl-FRIJLxOMbHRINz7xqs3GUmTG-JIr3af8xDQMuJ8hZSQuiNYI72xYXvF_WSNA-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOutoI3cMhkNmFtR0LGVs0TM6TCXIHeUTHawm_szkFCzmxUSiRTUWeW3PizBADLO0dd8yUQalbEQGxmOXQM10_pmfRZcBmAIAHvvVAeoxNGw7cTsGJoChhE7JHVqAdpuuW_b1ui=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPBHOabuTndiPj37l7ec9wW3XIyoS0B4wxzdbJHr8EorJX8-F20KGn7co0FrANwoicI1_q6yr_sM4WFcggUXJO7GTZgoUurAPpUZhKcl64EYSPlGEc7fNRXALUCGctdJvvZE9MVlQ=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Cathey Moore",
+   "s": 5,
+   "t": "This place is amazing the owner Angie is the sweetest and most patient woman! My daughter took 10-15 mins just deciding what she wanted cuz there were so many choices and she was beyond upset with Starbucks after being told in November they would have boba in spring now it’s stores choice and the store prob won’t be getting any she was devastated! Luckily I looked up places to get popping boba and hit the jackpot!! So much to choose from such sweet ppl working there and the environment was amazing welcoming and heart felt! We can’t wait to go back this will be our forever spot for boba!!"
+  },
+  {
+   "a": "L Cardinal",
+   "s": 5,
+   "t": "I stopped here for a Boba Tea. They offer a large variety of flavors. I chose Brown Sugar Black Tea with Whole Milk. It was so good!  The friendly proprietor gave me the Wi-Fi passcode and I sat for a minute in the comfortable chairs to use it. The phone service in that area wasn’t working for me so Wi-Fi was very helpful."
+  },
+  {
+   "a": "Emily Rodgers",
+   "s": 1,
+   "t": "The service was ok and the place was clean and nice. However I ordered a mocha frappe got to my car took a sip and it tasted like water. No coffee flavor no chocolate flavor just watery. I feel like I wasted $8. One sip and to the trash it went."
+  },
+  {
+   "a": "A NON",
+   "s": 5,
+   "t": "Stopped here based on the great ratings and it did not disappoint.\n\nThe coffee was good. It was just the way i liked it- plenty of milk for creamy goodness. The owner was accommodating to any requests and very nice."
+  },
+  {
+   "a": "Braeden Kershner",
+   "s": 5,
+   "t": "Dana and Shey were very accommodating on a recent out-of-town trip to Waynesville. Highly recommend and bubble tea selection is large and delicious."
+  },
+  {
+   "a": "Destiny Alex Vaughn",
+   "s": 5,
+   "t": "Decided to stop in and can honeslty say, this is the best little shop. The employee was super friendly and didn't mind waiting on me to make a decision (they have evey flavor!). I ended up getting a White Chocolate and raspberry boba as recommended by the employee. It was absolutely amazing! Highly recommend it if you stop by!"
+  },
+  {
+   "a": "Lacie",
+   "s": 5,
+   "t": "We love it here. They have most variety of flavors of syrup and boba pearls, compared to anyway else I've been. Absolute best place in town to get something to drink with a relaxing atmosphere."
+  },
+  {
+   "a": "Troy D. Reece (Reececup)",
+   "s": 5,
+   "t": "Peaceful and Clam. Great place to get a buddle tea of a coffee and relax and play board games or just chat. Every time I go it's like I'm family and always feel like a value person. The Coffees are top flavors and made to order style.  Pastie and pies and cakes are the best. Moist and fresh tasting"
+  }
+ ],
+ "score": 72
+}

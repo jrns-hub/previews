@@ -1,0 +1,67 @@
+{
+ "id": "AR017",
+ "name": "Taco’n Madre",
+ "kind": "business",
+ "group": "food",
+ "cat": "Taco restaurant",
+ "addr": "2334 Hendersonville Rd, Arden, NC 28704",
+ "street": "2334 Hendersonville Rd",
+ "town": "Arden",
+ "phone": "(828) 551-7631",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–10 PM; Sat 11 AM–9 PM; Sun Closed",
+ "rating": "4.8 (100)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjw5MCkyjBNY212ROPQU4jWD8anBLKqlTWVGVp44jOAso4VxdgnioX6NlJEznr9vAohqJ4O4ne_LrU01SNt0GGxxLfkc9vMWCXelA0BtDiN5KeQ1lYCFsCaZJpFLO3cJYlBE403HQiSunHs=w3000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMrDDrvMIquJfVbdSolfYB2dp0Nd26n38bFRapAP-LdLfFFZ76z9JAT2RjVyHTdEY-o2-pRy9hOE16DtfuH4cZcVBPhJu_pdPoiR18Zb62M3ff3LOgmQ-ALShQl0hUsQXthGY5CDfKwk8LA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMFa_EAczEgxm0dbYHMBN9ZpASw8TVWkUXMFw1-LtjqeoQ5IhJEIrZt2l_sg1tcTKTHXOqKyZtbxsG6QwLBbc-dqtLOtC6dgCgoJktX2_Kp9mC13wsyRS2qFgG89HLrmrUx3KqP=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPQFMpHz4G5942sHcyI_t52wIijc7sOQ8AWH-eBXOROrm2Efv6UDAaGDSA7I0goeck6i0LwVuQ56y4-y8nwxFpqsVCVR_e_FkofmlwDonlAuHqFmzmRlFt5RrUoAJinzUdDnzjWCAgOfdGW=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOCpAlYCLhie6rMJg30MxyJx5gaiXZOozPKLQeUUACfW_Nstti86qdH2_leQuQHlTAegx05aAuQEFIZ-WATHcQQJDw7uRFPjgofRG56FGQqb6juIP9qOrdAaadETGZudS74TZV7j2ejSa-X=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNK8-nI7w4rBASafV8Lxv3avKt554gp0IftU7z0BOgxDoG5RQ6tOpYwtOomlbUX8PIN0pG0YU7RXYNEG3vCK1aQaGd3EGFA526MYdxQId9LnJnYhlswC8eDUNQGkTO-oZlmuuU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOktyGb8MMNsd7z-qQXFs94XYhbFaVAKkXA5hayNrn1FUyi2GVF7v_prel5vTPcw2ZDlz-99XpWnwLg5eYRVX4SctIDIaZuN54Ibjt9VF_IhgHHUvvBNKbl5IyjVpYnM6GSorpI3g=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "John - Michael",
+   "s": 5,
+   "t": "Def worth stopping at! I ordered the asada burrito, and it was massive! It definitely filled me up. Everything was seasoned really well, and you could taste how fresh the ingredients were in every bite. The tortilla was def freshly made. The flavors came together nicely and made for a really tasty meal.\n\nIf I had one suggestion, it would be a little less lettuce and a bit more meat, but that’s a small critique considering how good everything tasted.\n\nThe staff was friendly, and the food came out surprisingly fast, which was a huge plus. Overall, it was a great experience, and I’d definitely be back to try more of the menu."
+  },
+  {
+   "a": "Tom Myers",
+   "s": 5,
+   "t": "I see why this is 5 stars! Only 7 reviews is criminal though. Hand made tortillas and meat with amazing flavor. I got cabeza (beef cheek) and pastor. Very very good! Both salsas are good. A perfect wedge of lime for each taco. You NEED to try this place. Best tacos ive has in Asheville area. Quick service and very friendly. I'll make this a very regular stop for much lunch breaks."
+  },
+  {
+   "a": "Jose Salazar",
+   "s": 5,
+   "t": "Soooooo good pastor and campechano. I also got a sope and burrito but I'm so full. Great portions and great salsa. Must try"
+  },
+  {
+   "a": "Kaylin Scacchetti",
+   "s": 5,
+   "t": "I got a carne asada burrito and my husband got an al pastor burrito and both were absolutely massive, and were hot and fresh. The red sauce is delicious also. Definitely recommend giving this place a try!"
+  },
+  {
+   "a": "Jack",
+   "s": 5,
+   "t": "Cabeza tacos for the W! Tortillas fresh to order, amazing flavors.\nVery authentic and delicious. Cabeza all the way!"
+  },
+  {
+   "a": "AJ Nidek",
+   "s": 4,
+   "t": "Great vibe and super friendly people!   Their sauces were fantastic."
+  },
+  {
+   "a": "Vault Tech",
+   "s": 5,
+   "t": "Classic food with competitive price. Will return, I love hispanic food trucks done right."
+  },
+  {
+   "a": "Samuel Martin",
+   "s": 4,
+   "t": "We ordered three carne asada tacos with everything. And one Pollo burrito. The food was authentic Mexicana street food.\nVery tasty. Very kind service. And the wait time was only 10 minutes at 6:00 p.m. on a Friday night.\n\nThe truck was parked off of Hendersonville highway just quarter mile north of airport road.\n\nWe'll go back again!"
+  }
+ ],
+ "score": 74
+}

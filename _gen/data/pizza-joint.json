@@ -1,0 +1,67 @@
+{
+ "id": "MR027",
+ "name": "Pizza Joint",
+ "kind": "business",
+ "group": "food",
+ "cat": "Pizza restaurant",
+ "addr": "2031 Sugar Hill Rd, Marion, NC 28752",
+ "street": "2031 Sugar Hill Rd",
+ "town": "Marion",
+ "phone": "(828) 659-0033",
+ "hours": "Mon 11 AM–10 PM; Tue 11 AM–10 PM; Wed 11 AM–10 PM; Thu 11 AM–11 PM; Fri 11 AM–11 PM; Sat 11 AM–11 PM; Sun 11 AM–10 PM",
+ "rating": "3.9 (222)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhqEdE-mxbeFKvxf_pTSctFS-XcLRjLXcgiCtdgbyjjUPEkvgomoY9LOmoyuW4VL1qyMEYPfpstdg5FrMWwOqiHGPfRmbikjBjm7jWJdbYFpkZzCbSdEWA0WEvAzMH-06PEJ_Y=w4640",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN_ZFmBU01U5IChTINChBRd5NPadAl_6I1aXh3FaFIUkHw4itFy8cWvuUC7LHGQ0Fg0B5PQmjNtqDFMykZHX66QFIgR3mkh0EAIsUZxqHp2E_W6GxaTS8KqLWKbCM5skwYQLD4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMgvCJ5bHkLhNs0nLZXk6sGtk4jJ90PoOP2LLapR7bWKpYYTNMiahJatDf_hjgKO7NdI4w7dcWs9x6qfQAkNz9dzgeiOwmE0pAVSmSyfsRDnTj1LdJoVtShtPaPQ-nDCpNUrAxDqg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOaPEYEOV59aWdlT4zHiK1cLYdbZMZLZVPY-lpzVB4_9be9hO2Lg_-kd7wDm6FPOno4PbWelOYLq13aXW0cfXVE9tm3y8kFuqgI4Vdgr42qiWqt22PqMczAzThnJo9TxWoXwRdUNA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMe2HeEPEqnZppLy7pWbGpIWmJLfuV6_PKkh3L42aDTKllV8boWtR4UIpIscPlLxpR1Z188rjjWQ60555R2jIk_IS8QJFA1MyPoNjFK_4YiSjquI1ehr107bIxDBgIHul9xjfinug=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5acExA6un2995B9dzeUN6J9H-6WBnkajfaTrYKv7AjO03QR7G26XCh3oVjgohGFzOfxzxAZwTPWam-LUre0wCnZxvKNIfDaJR9p3KcN8fR7vvCMiKmVfc3UBO-dQYvKBOxNIJqP_H7pzqJzrbwGdjCuKPObHlqjaN5aJ5IFYTYbwBTgrxcvJjwP=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMRVqoJ4AuwxHC_2-L2GgKpPfKRR9hUV5npiaQSG3psIRIPslEjxwE3T-kkUDPiZFcqSdX2LYOCIgObYEB5EMBZCROwP4LGW23f_zi0Phfg2Ia2WI_bZbMrWQgCiUvYx485D8M=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Knowles Atchison Jr",
+   "s": 5,
+   "t": "Fantastic pizza and great service! Very pleased I found this gem on the way to Tom Creek Falls."
+  },
+  {
+   "a": "Kimberly Poteat",
+   "s": 1,
+   "t": "Drink was watered down, dont know how to make mixed drinks, a sex on a beach was a total disaster. Pizza had to be a frozen pepperoni boxed pizza with toppings added on top of. Wouldnt recommend at all!!!"
+  },
+  {
+   "a": "Jamie Hollifield",
+   "s": 1,
+   "t": "Order a Medium Pizza and blonde old bartender didnt have time for my order until i ordered a single drink adter standing there for 30 min… got many ugly looks for just standing there.. Guy that made pizza continuously wiped nose with bare hand and hit what looked like a weed pen of some sort. I looked around for a sanitation score and didnt see one, asked someone and they said the owner has it worked out to where they dont have health inspections. gross"
+  },
+  {
+   "a": "Kristina Kazantsev",
+   "s": 5,
+   "t": "Food was delicious especially the calzones. This a must stop by"
+  },
+  {
+   "a": "Marissa Dulaney",
+   "s": 5,
+   "t": "First official customer right here! I have been back many times all ready. The prices are better than all the other pizza places in Marion except maybe hot and ready cardboard from lil Ceasars. It's well worth it for the taste! And my kids love love love the cheesy bread. The staff is super nice and quick. Overall it's our new favorite pizza joint ! Now all they need is delivery."
+  },
+  {
+   "a": "David Wesley Benner",
+   "s": 1,
+   "t": "A Cheers kind of place. Cozy and friendly! I originally gave this four stars but changed my mind after I caught the bar maid ripping people off."
+  },
+  {
+   "a": "Donald Millwood",
+   "s": 5,
+   "t": "Brian makes an excellent pizza.\n\nThe wings were perfect and the variety of sauces was generous. And the flavor really bursts in your mouth.\n\nI highly recommend The Pizza Joint for anyone that wants an excellent meal at a very fair price."
+  },
+  {
+   "a": "Patricia",
+   "s": 5,
+   "t": "If you're looking for a local dive bar that nails everything right and some seriously delicious pizza, The Pizza Joint hits the mark. This laid-back bar and lounge has the classic pizzeria vibe and is perfect for a casual hangout, offering cold beers, solid cocktails, and—most importantly—fantastic pizza!"
+  }
+ ],
+ "score": 70
+}

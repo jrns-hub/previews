@@ -1,0 +1,67 @@
+{
+ "id": "MH010",
+ "name": "High Ridge Bakery",
+ "kind": "business",
+ "group": "food",
+ "cat": "Bakery",
+ "addr": "24 S Main St, Mars Hill, NC 28754",
+ "street": "24 S Main St",
+ "town": "Mars Hill",
+ "phone": "(302) 668-8254",
+ "hours": "Mon Closed; Tue Closed; Wed Closed; Thu 8:00 AM – 3:00 PM; Fri 8:00 AM – 3:00 PM; Sat 8:00 AM – 3:00 PM; Sun Closed",
+ "rating": "5 (77)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUREv8aQ9-yZw612jeAIST2qwBTL5FAx_rFWkl-bFVyZ8gU7acPwiRWA-EwyrprQASu5HLmH_778LADAhXTpRJ9I2fKLCGkEjzQG2CeKtlTIaClxRcLF1Y2c9QTPtovpixasYLwA=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN7aqgIl162d_d9jfsvBRwa_pbfCc1Q0qYIC0cbzE7n1gKFG8mOYFqu9O2bAX7ZYAndbMZ6_owxrN6XZCQUPusJLZQlWbnJkD29CfXyiV4OEA7PrHtrXaPE9Biqo49NaeUkWnJYcw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNhoISQsJSfp4yWiWyFEWpfxTEM46zfEa_qk1w3miC5csjTtTDETqhkgl0x_mo8VZF9Rr1SduSrZ410mPf2V_kMA4n9x-j7PnQ-5W1Uhbr3hbYal7A64Q_-QZxYpdXHNnJpJ9Tvew=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMbWddmp7q_KqFtPA32CPAZo8Hvhp_eCndfgoLRpiVQvYUhCJ96XJ1iRE8oWS8f4vmDsaNC8fT9UGMI6Ef3wcFJKj4jitmQJwoNshyUla6tAh-Gn8ztFPoUApPM4aldsNAP3ij7fA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOpon7XqQUWQ7RrK3WP4epPdm2bunEn4Ci8A7IbWqCDE0vq2lyF1zSxB8l9oQMzCgQRDYLyC9wKeNxp2ilMkUZjqEMglxBCz8ZxwjRk27q0HKil9gUSTkVC_omnj0YwaGQYm29h=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMn-4s-5BMu-Dtcw7cIQ2gsppgXOHn_hxSf75g1UY2LvuRMdgjM-1C3lit-MpJyLyfK_WkgSubPyKJ_1vG_zRAs8rDuGwf1HjxRyUxa2JNwJZxl8iwj50Jvj3zC8auuD3IENQqPgA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOlmnVnT-a-kgqtbl4awSWTbQVKHl6jKud49a3hXKfeKAbJD9eyTkhNed4zYF3wrCFo6_hkEUZzVfhz_-LLtKMCtZ4tIEpCgsJYo1wVqADkvzajWMGdbmQqfHDSU5vKDXpJww99=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Rei A",
+   "s": 5,
+   "t": "Beautiful bakery with gorgeous pastries. I was greeted right away it was a small counter but it was packed with baked goods and fresh loaves of sourdough on the back shelves. I didn't even realize there was an entire other shelf of pastries by the wall next to the register. So instead of getting a blueberry lemon muffin -which I'm sure would have been amazing- I got a blueberry tart and a cinnamon roll and a loaf of sourdough. I think the tart was around 6.50 the loaf was 8 and the cinnamon bun I wanted to say maybe 5.50? The loaf if so good. It's more of a brown bread sourdough that has such a deep almost bran flavor its so delicious crunchy on the outside soft and fluffy inside. The tart was INCREDIBLE.  Bursting with fresh blueberries and perfectly baked and sprinkled with turbinado sugar. I think there was a little cream in there too. I devoured it. The cinnamon bun is a soft baked version which personally is my favorite kind. The center was gooey as it should be imo! Again- don't forget to look at the other shelves of yummies! They make giant pop tarts! I'll definitely be coming back and getting them next time! And what i really appreciated was after I told her it was my first time visiting she reccomnded different shops and things to do.  Its how I found out about the blackberry festival. Very awesome and welcoming. Highly reccomend!!"
+  },
+  {
+   "a": "Tami Stewart",
+   "s": 5,
+   "t": "Lovely quaint bakery right at the beginning of Mars Hills Main St. We had delicious pastries for breakfast which included a blueberry nectarine tart and a cinnamon roll. They also serve drip coffee. Other customers were coming in for their loaves of sourdough bread (at a great price). Friendly owners. Some seating, we sat in the window seats and enjoyed the traffic on Main. Give them a try."
+  },
+  {
+   "a": "Emily Driskill",
+   "s": 5,
+   "t": "I'm a big fan of their sourdough bread, pesto gruyere rolls, and cinnamon rolls.  They have a good cup of drip coffee as well, and the service is always kind and friendly.  Mars Hill is lucky to have High Ridge Bakery!"
+  },
+  {
+   "a": "Naomi Gill",
+   "s": 5,
+   "t": "Exceptional place! The bread Is so delicious, especially loved the sourdough! Also very tasty focaccia, and the cheddar scallion biscuits are ridiculously good. Very welcoming and nice place, you can sit with a coffee and enjoy the cosy space."
+  },
+  {
+   "a": "Brian Brookman",
+   "s": 5,
+   "t": "This is truly a gem in Mars Hill. We are so lucky to have this extremely high quality bakery in the area. Their breads, muffins, and pastries are incredible!\n\nThe owners are wonderful as well. Its always a pleasure to go in and see them both. They are genuinely nice folks that are putting out superb products.\n\nTry their Sourdough loaf, Espresso-Pumpkin Bread, any fruit tarts, absolutely everything is delicious!"
+  },
+  {
+   "a": "Desiree Rose",
+   "s": 5,
+   "t": "A wonderful addition to Mars Hill! I picked up an array of treats from tartes to bread and everything was fresh and delicious! The rosemary focaccia is to die for! The staff were very friendly and helpful and the shop was peaceful, although there is not much room for seating. If you’re in the area definitely stop in and pick up some treats."
+  },
+  {
+   "a": "Flannel Cockerspaniel",
+   "s": 5,
+   "t": "Cool spot, great folks.\nAbsolutely fantastic Rustic Apple Tart & Gruyere Pesto Bread.\nWill return on my next ride through town."
+  },
+  {
+   "a": "Greg Dillingham",
+   "s": 5,
+   "t": "Freshly baked bread is always available to start each day. Customers are greeted immediately upon entering and given the opportunity to consider their options before ordering. Advance orders are also available, ensuring the availability of their incredible breads!\n\nI’ve been consistently impressed with this place. Customers are greeted right away and given plenty of time to look over the choices before ordering.  This is a \"must visit\" destination whenever we visit the Mars Hill area."
+  }
+ ],
+ "score": 66
+}

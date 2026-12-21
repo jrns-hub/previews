@@ -1,0 +1,67 @@
+{
+ "id": "BM011",
+ "name": "Detail Shop",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car wash",
+ "addr": "3034 US-70, Black Mountain, NC 28711",
+ "street": "3034 US-70",
+ "town": "Black Mountain",
+ "phone": "(828) 669-0199",
+ "hours": "Mon 8 AM–5 PM; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu 8 AM–5 PM; Fri 8 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.8 (134)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiuMes84caG_9v13f47UXD-1CsSvrc-aWP1eApWkjTRNBVz_1fjGuakdRTk9E6daWoMFxawveFwrQvivZjK6SoT1yvMc6yYdnlISUy3b3aAzfrg5yX7qw7nlKsQTJwSw4TJbtgD4Q=w2048",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPShhzCV3wLtH2EVcJlrUAHsXY_PrIpuQvalw3k-F7RxnvsVYGPmxNUqQcyeOyiYfJqbOjP9iLG_lJqC5dbp2ICzFFvcYFHaeanAudE3zDOtwVrvXHe2g6EaT-M0Ga2HBKPK1wKxA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOwhNXY8sX5onar6n6I_Ip4H0gkN7yFSTOrjcemB-Xak4pX5AUNfDf_JRKZbMADz8Jq1xWo0QzFv_e40iTOrKoNENYdow19aoTKuTUvXBtOrPL5BvfcgGVdRcxe5ZWoxRnVDGQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPByth2oaiGeIQ_yN7LoJQd_4ROATGVp9pA9Z984vI3RroNFLFVtRFmEjbTYadr72weqqhIjSFH6oVRrlTlkBrbXdKlcfJkjM7a-_xeVFzsdbFRh0CeXV2SnKLPZGTHN2PUyf0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgGByQLqzWxWMo9g8uXqnGUFDbX2vGqd3cUSIgOO5K_r9sS4w0Bzj3vMiTOPEPRYv9KuDPph1hGhX-wfnLk2sWpEAP8FQwAHO3Ph3AvRENUH6LXfI_nVZ8RIfGmNknJU5CT5wHyg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNxcSUcn21faoYo6MEwjDdp969fJrYseA5zbG9IicHUp2kFI7WLbcbwT9pWCWEO1Dqy1UDwM2yhvdbwh-BMexZ6gsTHQVKBV8W7RbFmfLdyy0TavXE_uqqhhpdKNsS2BuCfTfw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOHSfOlnsljI4EBe9_b-isAU0GMMNyFgjwwUh7Y1ME6SpdfFahtUWE2zwg-_dXte0hnxbCPoSx9zvNBWlW1QgFsfNP4eALwKSv5DcIAoVwQBnfWe5ARkWcdpnhBwpYfAcbQZBnLog=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Paul Krause",
+   "s": 5,
+   "t": "George and his team are absolutely incredible! Their work and customer service is wonderful, always getting us in as quickly as possible, communicative, and quality work from detailing, oil changes and inspections. While they don't do body work, they warned me last time about some rust on my frame and to get it checked out just because they care. Would definitely recommend!"
+  },
+  {
+   "a": "Brian Russman",
+   "s": 5,
+   "t": "George and his guys do an awesome job. He does all my vehicles. Highly recommend."
+  },
+  {
+   "a": "Bonnie Oliver",
+   "s": 5,
+   "t": "I take my daughter's truck here every year + our other vehicles for over 15 years because they do the best work in our area"
+  },
+  {
+   "a": "Isaac Abel",
+   "s": 5,
+   "t": "Awesome business. Awesome Crew. Awesome Owner. Respectful of your car and you with great service. Never been disappointed and it has always been a wonderful experience. Will always come back."
+  },
+  {
+   "a": "Noël Nabors",
+   "s": 5,
+   "t": "I've visited twice & had great experiences each time. They did an excellent job recently with a car full of dog hair and other mess. It looked amazing when they finished! They're friendly and fast, and I highly recommend them!"
+  },
+  {
+   "a": "Martin Riggs",
+   "s": 5,
+   "t": "Does George need another GREAT review?  Probably not but here goes anyway.  I've been using George for about 2 years now.  They always do a great job, very easy to work with, and reasonable prices.  I would definitely recommend!"
+  },
+  {
+   "a": "Elora Anya",
+   "s": 5,
+   "t": "My son-in-law recommended The Detail Shop to go for my car inspection as the place I had been using the past few years had made some serious mistakes when I had my car serviced.  I was greeted by George Thompson the owner and he was so gracious and helped me immediately upon arrival.  I was happy to hear they also do oil changes and tire rotations so this will be my new place to go to as the service was excellent."
+  },
+  {
+   "a": "Stephen Timpanaro",
+   "s": 5,
+   "t": "Great work great people...definitely recommend"
+  }
+ ],
+ "score": 74
+}

@@ -1,0 +1,70 @@
+{
+ "id": "XE001",
+ "name": "K's NY Pizza & SoFlo Food",
+ "kind": "business",
+ "group": "food",
+ "cat": "Pizza restaurant",
+ "addr": "301 Upward Rd, East Flat Rock, NC 28726",
+ "street": "301 Upward Rd",
+ "town": "East Flat Rock",
+ "phone": "(828) 513-1104",
+ "hours": "Mon Closed; Tue Closed; Wed 11 AM–7 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat 11 AM–8 PM; Sun 12–7 PM",
+ "rating": "4.8 (644)",
+ "desc": "",
+ "social": [
+  "https://www.instagram.com/ksnypizza/",
+  "https://www.instagram.com/ksnypizza"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgn9d1C3M-7JPT5UxTMYwWuC1YMKs1pkUvn9oYxzPOnLECm0BusD17-alTgIX7u2-nQkmjdFr2flpQ_dakvx7WDffjx2zRP3aMvzLIgOBBdEYvywcMcAZbWEbalo0Z-fIVXBTlO=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO7bKOalquHcyrLZM-bDApMf9DWNh7xIj5idcmgBQc5WeXY19XyxCXXkXBdkr1tzD_5rs83gEDIs-uWqoMLRl-nXfIc5aiz5BnGW6vhQ1PbqqIz26SZuLAWlzijpLNWTHfvEHj1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNK0HQfW5k68LVk1T5AZwTmPzZPb-OxeSIK2kc6-n5wG-WtM24zJpKFIvOIKc9CdlwdCCeMAPtx_IQanWXib9Beqw95IXTllNfbWrb6WeDmaOl_m0ffv-1p9N5r8oS7oSQnoCI6=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOUqYgVMBbQDZjJEFJTIE1RB8D6Z4PiJSAIPBvRMjRkAah28FriccrR1zwFPMcRM8aVHGD6Y9_I_MGzW5aXpqh2KM0-QSJlsGQFx-ujpoFHyicspleEi5qRwYRYhHtgrR3Ug8o6b7nKVJU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMpBxRZHRQXVn7UDgApigW-4m9Kntb88DH6Cjez3TAaUL55jLJEcLTA4RcSbQdSmBITS5cqQjKZ2yM4xSFc4p4v5UhOB8gBMGAYuFrF4MaknUj-OIqSBwFrhERI3zOTFn2LpGYU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNIPs289F43ygKdveZ0jcAOZE5Tx8aJsxO-BgPa8yShVyhleC1NvWCErWdZuk2xQB_S59qrt3crq2Bst97XevFJ_xlTmz_luR9EcsazZ1xvo75dEge8Kbq3NETEGl7wDAKALbdgc57HffOw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOVxpjkXbIh_76ZIP9U94ZW2Mi7j20Hw0i1Aa9-8xcjeMSOINcQVbQfctGUekyv_cLmK3Xq_bsiGis3SqnQ8tbxslSq-vv4CqqAUqIq_co59OR_1CRl_Dna2WYt7cMfmPQxiHtrwWgtFcw=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Peter Haight",
+   "s": 5,
+   "t": "Stopped in here on a whim during a day trip to WNC and I'm so glad we did! 🍕\n\nThe pizza had amazing flavor, great crust, excellent sauce to cheese ratio and no flop.\n\nI am from NJ and grew up outside NYC and truly enjoyed this pizza. They have a great lunch special worth trying. You get two slices and a can of soda for $8. They also make incredible Cuban sandwiches and their handmade French fries are phenomenal.\n\nJust a heads up for potential visitors, it's outdoor seating only with no public restrooms onsite, but there is a Spinx just up the road. Parking is a small dirt lot so this may not be a great spot for large groups or families with multiple small children.\n\nAmazing pizza, great people making it, and a great deal! See my photos for yourself."
+  },
+  {
+   "a": "Dwight&Meredith",
+   "s": 5,
+   "t": "Wow! Found this place on FB and they are doing it right! Super friendly and delicious pizza and garlic knots! Will definitely be back to see our South Florida folks!\nI ordered the margherita and my husband ordered pepp, ground beef and mushroom. Super fresh, hot and delicious! Thank u!!"
+  },
+  {
+   "a": "steven jones",
+   "s": 5,
+   "t": "Looked all over for good New York style pizza and I hit the jackpot with K's NY Pizza. Not only was the pizza great the wings were perfect. If you looking for great pizza and great customer service this is your place.  When going there be on the look out cause you may drive by it and for all the people that have drove by and did not stop in....your missing out."
+  },
+  {
+   "a": "Ken Evans",
+   "s": 5,
+   "t": "This place is the real deal! I spend a good bit of my younger days working for authentic family owned pizza places and this one has it dialed in! I have eaten hundreds of so called New York style pizza, and K’s is spot on. As soon as I walked in, the familiar aroma of authentic dough and tomato sauce hit me. The owner and staff were welcoming and even though they were busy took time to update me on my order. Often when I am trying out a new place I will go for a plain cheese but felt like I would go for mushroom and ground beef this time. Wow so good! The flavors, the generous toppings, the right cheese and sauce all were right on. I will definitely go back next time I am in town. Bravo K’s!"
+  },
+  {
+   "a": "Jordan Maldonado (Lithium Flower)",
+   "s": 5,
+   "t": "I saw someone ask about them on Facebook and decided to try them same day cause I'd never heard of them...safe to say this is THE BEST pizza I've had in a long time, and my boyfriend got the Chicken Parm sub and it was equally AMAZING! We will definitely be back!!!"
+  },
+  {
+   "a": "Brandon Anderson",
+   "s": 5,
+   "t": "I got the  \"Porky Pig\" 6\";sub with steak cut fries and a drike for $11 as a daily special, a slice of pepperoni, and a slice of both of today's cheesecakes (traditional & Oreo made from scratch by one of the owners Mom's each, and different from week to week). The slice of pie, fresh out of the oven, was absolutely epically perfect!! Just on that alone I will be here at minimum every Thursday! The sub, OMG, the pork that was marinaded on the owners own made from scratch mojo, was so juicy and flavorful, it was lick I roundhouse kick to the taste buds! The cheese cakes, well first off I got 2 slices so I could share with a friend,and we'll needless to say, they didn't make it to their destination, and barely made it to the car! They are the best cheese cakes slices I've ever had! You can truly taste the motherly love that they were made with! If you don't come here and bless your taste buds with this epic food, then you're doing yourself the biggest culinary disservice!!"
+  },
+  {
+   "a": "Michelle Doherty",
+   "s": 5,
+   "t": "Great pizza place and friendly! We ordered a Caesar salad and The head hancho. I had a single cheese slice while I waited and it was so good, the crust is nice and Thin. They have a few patio tables  outside while you wait.\nWe will definitely drive the 10 min and come back."
+  },
+  {
+   "a": "Duck Sinex",
+   "s": 5,
+   "t": "We’ve been coming here for a while, and it never disappoints! We love supporting a family-owned local business, and you can tell they truly care about their customers and the quality of their food. Everything we’ve tried has been phenomenal—fresh, flavorful, and consistently delicious. The friendly atmosphere and great service make every visit even better. We highly recommend this place to anyone and everyone looking for amazing pizza and other dishes along with a  hometown restaurant that treats you like family. Keep up the great work!"
+  }
+ ],
+ "score": 76
+}

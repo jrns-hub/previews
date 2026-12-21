@@ -1,0 +1,67 @@
+{
+ "id": "ET006",
+ "name": "Blue Ridge Pizza Company",
+ "kind": "business",
+ "group": "food",
+ "cat": "Pizza restaurant",
+ "addr": "6336 Brevard Rd, Etowah, NC 28729",
+ "street": "6336 Brevard Rd",
+ "town": "Etowah",
+ "phone": "(828) 891-5648",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu Closed; Fri Closed; Sat 12–8 PM; Sun 12–8 PM",
+ "rating": "4.3 (1015)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2g3ULWdpDhfXSCrmQK8MgKXlIlzNJInH6aMyq3PqcwqE5MEZgy5nmb0lPi1vj3j9PoU3Xf3XvQ-Eyh8XdmUlJl03nOkcvBCzzSFFwVSNRVWMY0BiddfZ4xSaqVpTHKEu0EnkN2A=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO4ZCibWKKIvR-xO5OFiBe0BhrxTtj-Oiel37w6y2CLL-tf0FvqKcqB61S3LRwbN25R_L-fq7KLRFtZ_vZF05UaJ3vzp20gQ2Ci-MjUbAUm5MuJW1UCy7tghgE_skAQ3q-lAAEDJQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOZeOft4HXQzc6UpBTE_wPV0KXU3QobmYl4Vwl2qjaY11EctOXFGTK0U_aINI5JvkmdUHPw6DXZPRp7tQghf3gB7JgDs3RG4iPLScUbJIygqgYPbpqWoVPEdsbeAJ6sVPPnfS7E=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMKGNBl0SNpt2w1L5OVu1LnuVawz-FhnvikQkR1Htsz_PTog4vtmX1LdqqRx0qH88sKyWks4o2s_JMIO8jlr3JJsdhmkCQ2SjteR5wn-Tph3ODBgSM_o1XI9nWpwkABR1mbUbtakKz5DWyU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPCM3qMt1_0N8vRX9gSBMz9CMAtwghmMMAd_ZsDeam_YV0b1CuxT56kaxxiK8k-kAGuxWAe7oM6o96PS2C2EdiHNKvR3B5iMz5JKNyQqXrQ8tVlLR71I4AO00KZ6yHRE86J3UcF5Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMa9Y8l93Q83tO_0N3wULXL59_b3yds4Uix4REzqi9VQxn4eDBEPHH8cXH1vQfyOP6dZxzODTfTs7_Uq6Lj6iNIrCQQY-0Z-uZwEe7bD8NwYwBKTfC2-ebS1vivXETEVPNII2_YYA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPlteRc5JBCo3O_6I_uzl7BSn4sLOLkOviWxs3h1bGTqN5scwTbgS7ExyZCTVNelvOksI8FRUZx4_wEUjPABXbLXqcgVD80Jb5ttkFc7X_QnoH1znY-_PAXRifiB0qiCVBxWuUs=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Elizabeth Capalbo",
+   "s": 4,
+   "t": "Just love this place. The pizza is good for appetizers Rock. My favorite thing is the Greek salad and the Greek pasta. Their wings are really good too. wait staff is always attentive and everyone is friendly. The prices are fair and it’s just a neat little place to come and have a bite to eat or grab something to go."
+  },
+  {
+   "a": "MacKenzie Moore",
+   "s": 1,
+   "t": "Ordered a regular 6 piece wing, and not sure whats happened in the cooking process, but for everyone to note; there was a complete attached patch of feathers still on my chicken drumstick. Not a little one; but quite large, and hard to miss for anyone who's properly trained in food services! I will find a way to attach an image! The service and atmosphere was great, everyone was nice and efficient! But man, what a shame that someone in the kitchen is lousy enough to miss an entire patch of feathers on a drumstick the size of two fingers. Not sure who's back there, but id reccomend getting them reevaluated in their food services/quality production. What I recieved tonight was nothing short of gross, and to some degree, probably unsafe."
+  },
+  {
+   "a": "Vicki Ross",
+   "s": 1,
+   "t": "Really abysmal food. Service was even worse. Ordered take out. Took over an hour for a medium pizza, some pasta and a \"French onion\" sandwich, without the French onion. And their apology for the annoyance was \"I'm sorry you're not happy\". Uh. No. That's not the problem at all.....\n\nNevermind it was 600000 degrees in the restaurant and the wait was excessively prolonged because they were unorganized, unprofessional and inefficient."
+  },
+  {
+   "a": "Scott Tulk",
+   "s": 4,
+   "t": "Great service and friendly staff!\nThe cheese fries were so good!\nThe pizza was just ok. Mostly because I like thin crust and they only offer one type of  crust. It wasn't thick and definitely not thin. But to chewy for me. The toppings were good. Just wouldn't get the pizza again.\nThey do have subs and a few other things I may try if I'm in the area again."
+  },
+  {
+   "a": "Jeanie Knox",
+   "s": 4,
+   "t": "We've gotten pizza from here twice now. Both the cheese and the Greek were delicious and were ready fast. The only reason for 4 stars and not 5 is that the bottom of the crust was a little underdone both times. Other than that everyone has been friendly, the place is clean and the prices are very affordable."
+  },
+  {
+   "a": "Jessica Allen",
+   "s": 5,
+   "t": "First time here and very impressed. The small pizza sizes were perfect for us to try our preferred toppings. I love that the pizza doesn't fall apart when you bite into it. The crust was awesome.\nI really enjoyed the corn nuggets, but the homemade ranch was even better! The service was quick and all staff were very friendly, prices were pretty great also. Great first impression, highly recommend."
+  },
+  {
+   "a": "Nikolas Keefer",
+   "s": 1,
+   "t": "Absolutely bewildered and disappointed by the highly unusual situation. Albeit I assume not much to come from this.\n\nBut after a long complicated day I ended up managing to make a last minute order at 7:35 and was told all was good on timing, they would have it done in 15 mins.\n\nA simple medium half pep/ half cheese and mozzarella sticks which again… I was told it wasn’t too late to order either of the items requested.\n\nHere I am after standing outside their door from 7:52, 8 minutes before closing… and door locked, someone counting the till and people clearing cleaning up.\nI stood there till 7:57 after being ignored.\n\nBEFORE CLOSING??? I can obviously find something else to eat and some one that won’t IGNORE someone that had knocked on the door and window trying to get someone’s attention.\n\nSimply put don’t close before it’s closing time."
+  },
+  {
+   "a": "Mark Metcalf",
+   "s": 5,
+   "t": "Our waitress was beyond accommodating and she brought us out xtra chips for our spinach queso dip without us even getting a chance to ask her and our drinks never reached rhe bottom before refills were on the table. And the desert to go was “forgotten” to be added to the check"
+  }
+ ],
+ "score": 66
+}

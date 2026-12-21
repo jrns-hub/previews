@@ -1,0 +1,69 @@
+{
+ "id": "CA081",
+ "name": "3C Automotive Repair",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "88 Shirleys Ln, Canton, NC 28716",
+ "street": "88 Shirleys Ln",
+ "town": "Canton",
+ "phone": "(828) 492-0200",
+ "hours": "Mon 9 AM–5:30 PM; Tue 9 AM–5:30 PM; Wed 9 AM–5:30 PM; Thu 9 AM–5:30 PM; Fri 9 AM–5:30 PM; Sat Closed; Sun Closed",
+ "rating": "4.9 (33)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/profile.php?id=61574458815226"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgr_NhTdz48RVWZXitayOyVy2uehrTVSt2ragvr-SZTv1H1W7F6elu_HVAvpYJOeFah-65cq3u_LefSXeWbSKVOdx7dquE0aPc3ZH_44SLevvjGHPI4ENurRzzCtSLScCnnEtb9x9QTmHrt=w562",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMad_yrIifR2cUL2fcSH75bJ-WCWD7kxAfC3t-BydHR_uCyQEVKGh5PFWLKMK2KgJxXdOT5-XD2Vapbjk5oRe9wz25dEFncIJhs8eMFL3aAgldOWKDiFawePnIh2JjBbESDf_yAYg-dCXA0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP4g9XrmC0b-HgigveHCcDpbZXAyPEIG9pGIP1IfGZpFXXgwmbri_ZQOP6KefAGFbpXiXZi4FpO6jUDx6w4k8UeLEGN35oJkkTNWBqzIs4YrZCClH8NCQ5Hg9TaXk2YdVBEZkKMHwfrCtFI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPVQigzvGf4azh0783Oa6QFQVxGDDQjdWh6-ruoaW124lGxpxAr_lYGiGsV133vIuRQQvztggXORcS31DsurhRCV1f4vGn9sDpTcUSm4J_6WuzJNSq2jEBDZx1noZWbC4hTYG2YPcFr5v-K=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPLAhNAUdZEAiso4B4hgD9MEWQ57_f2sIK55cleIBjJ855o6dMu3109NZV_a_WXRyR_PupqJt9-BR5jbPkg1Tii_N0bc1WQxbf4WMsZoP7KO-GgESv6v1-n_8kUuVJWy3FW9L3E0gJR8mxJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP4SL7OGysKsrwhf5KL3_KJEofs57A3kjiWdex25ivt4FlwlIjH2WsLbPMn7xv2jaTyZdAxo-4BGkRSzMBrNeM4kuJA-ydREPWvKzV7wlfBtrhERcSvZ2PvaFDFtuVfH-ZX4rzSTQBfq_I=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMoKQUAuHLLjJWiVdT8VUR1RzIRbi2jqKE0iCw6pJ6GBChXy_ulwOqx1tubrhdPRs5eET2BI8ZMM087I9tUUp0gsxHrWKFdiSIoeFAAt9qUjCKBPZZlCaSVhUhW9L3Q2rbblpq9iC87x2Td=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Catgga",
+   "s": 5,
+   "t": "Took my 06 trailblazer to Richard here at 3c automotive, we ended up not going through with the work I was quoted for. But I did leave my vehicle sitting there for almost 2 weeks and he put a good bit of his time in to see what he could do for my situation, charged me nothing! But gave me a free diagnosis. If you need something finicky done or any maintenance in general this is my go to guy especially for Haywood county!"
+  },
+  {
+   "a": "Scottie Lipe",
+   "s": 5,
+   "t": "We have used Richard from anything between timing belts to brakes and even oil changes. Always taken good care of my cars and trucks . I don’t go anywhere else besides 3C automotive for all my needs . Very professional and knowledgeable about all makes and models. Also does audio installs for radios , amps and speakers. If you’re looking for a trustworthy mechanic, Richard is your guy ."
+  },
+  {
+   "a": "maryjo Tucker (MJ Tucker)",
+   "s": 5,
+   "t": "Absolutely wonderful! No other mechanic has been as transparent and flexible. Going above and beyond for customers sets the bar pretty high. Will be back!"
+  },
+  {
+   "a": "Eric Carbone",
+   "s": 5,
+   "t": "Brought my car in thinking I was going to be paying thousands of dollars for the fix. Richard actually cared and did a deep dive. He found it was just a sensor throwing bad codes and the fix was pennies. Highly recommend 3C and will go nowhere else for car service now."
+  },
+  {
+   "a": "Maria Gates",
+   "s": 5,
+   "t": "Love this shop! Prices are great and the work is outstanding always happy when I leave with my vehicle 😁"
+  },
+  {
+   "a": "Joseph Nesbitt",
+   "s": 5,
+   "t": "Richard has been knowledgeable, fair and efficient with all the problems I've taken him. He clearly defines the issues, offers more than one solution and has always delivered when expected. Best mechanic I have ever used to fix my vehicles."
+  },
+  {
+   "a": "Joleen Hancock",
+   "s": 5,
+   "t": "This gentleman has went above & beyond for us & our vehicles! He will be our go to from now on. He's very knowledgeable and treats everyone with respect and kindness."
+  },
+  {
+   "a": "Jake Marszalek",
+   "s": 5,
+   "t": "Diagnosed the popping noise coming from my suspension and had the problem fixed just under an hour. Richard definitely has skills, fair prices and is super kind to boot. Will be my new garage from now on 🙏"
+  }
+ ],
+ "score": 68
+}

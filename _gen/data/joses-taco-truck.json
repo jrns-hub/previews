@@ -1,0 +1,70 @@
+{
+ "id": "WY059",
+ "name": "Jose's Taco Truck",
+ "kind": "business",
+ "group": "food",
+ "cat": "Taco restaurant",
+ "addr": "749 Dellwood City Rd, Waynesville, NC 28786",
+ "street": "749 Dellwood City Rd",
+ "town": "Waynesville",
+ "phone": "(828) 400-2931",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–4 PM",
+ "rating": "4.7 (275)",
+ "desc": "",
+ "social": [
+  "https://m.facebook.com/Joses-Taco-Truck-2468444286529816/",
+  "https://www.facebook.com/profile.php?id=2468444286529816"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmnrxhW4MWbQqIBoa_eNlEchuRmYAuScIxNakegHCG8kdBjW-26P2b5NYmaUDQih1tYcsRyP4aRaDttyYZE6JSe4lH9c_fRFZHIOcswVnMhNa1qfBnP8P-Mv9SK3jJF6v_Y-M_cQ=w8160",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMrxAuuQwG2eouJIkWogUj962t0JvL-uUfUAPNO5MVFEmqaU-y6T7SzkgYyq3Ckog6tRGuBEEk54X2X0p05_myGhZp8osRbu50tDtlHqSkVYIzP5l8RkhnjN-ptPOe-01B-M5qvYw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOZF_rme9WbsTcFjPd207bFEore3D5zPpMwJzns65-IUmY1GOcG_EJmxmrNGYU2esgGh3pFCJGwLI6mm7tnjYPnyEWZ5WgTeKhPCHByhvPxhHePWexK17PL-z7fxmRzf-5CwHEJ7XWIOK2F=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMskaugIhF8XBgNF72Ztz3H0s84i0-a-N9pmhvETLEswZBU7D18VCTR2Al_PyG1OCyaW_2qu4OJqz-2-Ow1Thief_gwY0iPKp5N-TG5eG-sbCMLGyMn2000e8cyvJ_VvNPG8roiO8PTgpw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN_k42iwm4qadkEDjWzZEsxS4P980h8SG1xDvjg_Nyi8BGlpLbVa65ghHfLJX2bpw34_rdi_JZdUmUZeKCNQqRwC8h6AC4yjAdWK2pMtiDo4DpJwknZf6haKjZokxtO0yPgNtoTgEkiF4w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNwyrgtlW693PNxI37FE4YEOiOj8o-7JEeKM8Q9W29m6O460bq-WpcU8naM53gk2reoqcOVOqdEYkz804ysbqg-x5ARKExtFjO1QyS1JFdHBzDfCB_Sr2FF4cks2QOZDrF5f8UvRg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNX4DBK5n8YgWwubq4Yn8tp7XwqvholnqZELDbwHMeXl49q5Dsegp4dFSKVFlP0DAFM4CcQA8AM0di--Lvn6ZdAzB4pQYmcm1o5OoDrEo-JXYPe2vhZEgIf3i2IdcUIKt7UeGZqyA=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "pinkandgeek",
+   "s": 5,
+   "t": "The cachete sandwich is my favorite sandwich of all time. It could very well be the greatest sandwich of all time. I’ve had every item that is on the menu and all are fantastic. This spot needs a Michelin star. If you’re anywhere near, you must grab a bite."
+  },
+  {
+   "a": "Burton Bell",
+   "s": 5,
+   "t": "My top taco truck stop. Very friendly and prompt service. Food is beyond delicious. My favorite is the cheap meat burrito. The New truck/ trailer position accents the dining ares nicely. Highly recommended!"
+  },
+  {
+   "a": "Kate Cummings",
+   "s": 2,
+   "t": "Overall, the food tasted pretty good, although it was a little dry, especially the chicken.\n\nUnfortunately, the biggest issue was with our order. We spent around $50, and before we left, they repeated our entire order back to us and everything sounded correct. We were not given a receipt, though.\n\nWhen we got home, we realized that several items were missing, including one large burrito and a sauce. We specifically ordered two burritos, and both were repeated back to us when they confirmed the order.\n\nWhen we called the restaurant, instead of trying to resolve the issue, they told us that we had only ordered one burrito. That was especially frustrating because we clearly remember the full order being repeated back to us correctly.\n\nThe food itself wasn’t bad, but the missing items and the way the situation was handled left a very negative impression."
+  },
+  {
+   "a": "Adrienne Chevalier",
+   "s": 5,
+   "t": "The BEST chicken burritos I’ve had. Ingredients were super fresh and flavorful. I don’t think I can eat Americanized tacos ever again. Also try the guava Fresca if they have it!"
+  },
+  {
+   "a": "Meg Cassidy",
+   "s": 5,
+   "t": "I cannot begin to tell you how delicious this food was. We couldn't help ourselves but to start to eat before taking the attached photo. You HAVE to try this place!!!"
+  },
+  {
+   "a": "Samantha Hawkins",
+   "s": 5,
+   "t": "Great tacos! I love the steak tacos here. Probably the best I have had. Their green sauce is perfect too. Most places around here the green sauce is so hot you can't even eat it. But Jose's green sauce is not too hot. The line sometimes is horrendous but that's because their food is great. Order ahead if you are able to, to keep from standing around waiting for your order."
+  },
+  {
+   "a": "Melissa Bush",
+   "s": 5,
+   "t": "First time here and I'll definitely be back! The pulled pork tacos and corn were amazing! I would share a pic, but it didn't last that long 😂."
+  },
+  {
+   "a": "Paul Culbertson",
+   "s": 5,
+   "t": "Jose's Taco Truck was just the kind of spot I was looking for! Amazing food cooked extremely well!! I got the BIG Burrito and the FRESH Verde sauce was just awesome! Go get some food to go, you won't be disappointed!! Thanks guys!!"
+  }
+ ],
+ "score": 72
+}

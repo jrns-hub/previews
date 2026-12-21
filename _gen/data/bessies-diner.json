@@ -1,0 +1,67 @@
+{
+ "id": "MR001",
+ "name": "Bessie's Diner",
+ "kind": "business",
+ "group": "food",
+ "cat": "Diner",
+ "addr": "1210 E Court St, Marion, NC 28752",
+ "street": "1210 E Court St",
+ "town": "Marion",
+ "phone": "(828) 559-0141",
+ "hours": "Mon 7 AM–3 PM; Tue 7 AM–3 PM; Wed 7 AM–3 PM; Thu 7 AM–3 PM; Fri Closed; Sat 7 AM–3 PM; Sun 7 AM–3 PM",
+ "rating": "4.6 (561)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOOJeiNXA04hWhvEqn8o7UgtCo7f2-9ikKKb0BnAFSBilNt7NjjliwLtTkZy7-trj9ITXgweSiEKSGptgSROLSK3hiJf5iMhqgpXBSOBLN06z3stMDRvUMfEXSrjNvmP9BmBfxtnb31mfZ=w8160",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMByMYZLh88v7kYeKiNXFIp4DT_vk2rgFVfiyTCBGxQoZ6pQL2SHfLN6wFdWHvQeC_1wqwVP-9kQsYcB1zhk4BVeHcaYOEyLuakeC0eI1P93Ps-fiVMiUxuKKqjbUKoYpoabYZ2K0121fZH=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMaDhXh72zcV4dCCgazGwrMwiAUyMVoN1qySLTl_JHiuFWOTzPwU2PNtiwi9n3FbNGYMoqFEejAjzV7e5aCFFZyZtB21Tc4TVU9gqJdi0k2locsVzmK5n3XBXMW3kZ5PxRrGtLeyA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM1bm4QR4C4o92Ni4ZwW-BhuS7K7nMwb2xRCS14wZveXEexRe4X21PA3LXvszuRekKiV4j6YKXWiXa2txEFa1JPS6es7c2WY8wa8Lgjl8aUt9-1V9GkHJrPXCbTsXBMDfGBjfeq_JGQY8g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPVUnoEe5fGfMx9gqcSEUHCDIDlAW4EzyOEkqcB5cyq2wRCD6t53DFnB2qvaufGsLCi9Nf_sZPXBLFuZMCrh0c3rf4xH515xCIM3Te98XGypWv_l0cEXKV2G2XImH68HDuTdsHdrfNBpBo=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNF_efVjkT-yAoJgR4Rd-IOmw70XPwfgMP9prUVPNwKWs9LNbOKFSyQ9Lu1OMzNfEUaFUlZejXq_w-XwiZCDQ9lIbO4M4ub6MZcFnYeyWt621Te9IvWLUb_aaUVVuO7wjdas21CugXAqg2z=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN_Ci3iNBL8c_atYxg-Ezsq0aa8nED0fwTLZHb841c4XAsHU4cCC4n0WY-mqEkNSuKMHF5-hMfl750i-IWJ-w2UjeXE5PRhTePRnSat0ZwSjsgp3qFZgNVThqLRyGlEKpolz8t9=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Hallie Billings",
+   "s": 5,
+   "t": "My favorite little greasy spoon diner! The food is always delicious, and the staff treat us like family. Portions are very generous and the prices are more than reasonable. We visit every time we go to Marion! Love me some Bessie's!"
+  },
+  {
+   "a": "Dj Randol",
+   "s": 5,
+   "t": "Bessie’s Diner – A True Local Gem!\nIf you're traveling through and see Bessie’s Diner, do yourself a favor and pull over. Hands down, this place blows any Waffle House out of the water.\nEven with the parking lot full and the dining room absolutely packed, the operation runs like a well-oiled machine. The service was top-notch, incredibly friendly, and astonishingly fast. You’d expect a wait with that kind of crowd, but our food came out piping hot and quicker than most fast-food drive-thrus. The food itself was delicious—classic, hearty diner comfort at its finest.\nWe were just passing through town, but stopping here was the best decision of the trip. Highly recommended!"
+  },
+  {
+   "a": "Ashley Sanders",
+   "s": 5,
+   "t": "She takes pride in her business. The owner cooks herself. Her wait staff is fast and friendly even when the place is full they get their jobs done. Food quality and quantity is more than many places around. Would definitely recommend."
+  },
+  {
+   "a": "Oave",
+   "s": 5,
+   "t": "We are so happy we stoped into Bessie’s Diner\nWe found great tasting food at a low price\nIt was a bit busy but worth the wait"
+  },
+  {
+   "a": "Duncan Addison",
+   "s": 5,
+   "t": "We went here for a late breakfast. It doesn't look like much from the outside but the food was terrific. Great value for what we received this is definitely on the repeat list. I had a well prepared omelette and my wife had the biscuits and gravy. Service was spot on and speedy."
+  },
+  {
+   "a": "John David Fleming Sr",
+   "s": 5,
+   "t": "Great down home cooking, a nice relaxing atmosphere, excellent prices. Seems that I've been going there quite often, and always happy with my meal.\n9/9/25- Meatloaf Special, Home made mashed potatoes. Meatloaf has crispy edges and seasoned thru. Not greasy!  \"THE WORLD'S BEST MEATLOAF\"! I said that!\nToday Greek Salad with Chicken made by Tarah! Yummy!"
+  },
+  {
+   "a": "Tom Fletcher",
+   "s": 5,
+   "t": "Had a late lunch and also breakfast since it is served anytime. My wife had a hamburger and fries, which were very good. I had scrambled eggs with cheese, bacon and hash browns. I asked for crunchy hash browns and they were perfect. Probably the best I've ever had!\nOur waitress was prompt and pleasant, with a smile on her face the whole time.\nIf you are in Marion you should try Bessie's Diner. You won't be disappointed!"
+  },
+  {
+   "a": "Heather Vrutneski",
+   "s": 5,
+   "t": "Really cute mom and pop diner. Food was excellent and very affordable. Our waitress was great!"
+  }
+ ],
+ "score": 70
+}

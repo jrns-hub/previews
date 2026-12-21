@@ -1,0 +1,47 @@
+{
+ "id": "SW016",
+ "name": "The Owl's Nest",
+ "kind": "business",
+ "group": "food",
+ "cat": "Cafe",
+ "addr": "109 Upper College Rd, Swannanoa, NC 28778",
+ "street": "109 Upper College Rd",
+ "town": "Swannanoa",
+ "phone": "(828) 771-4026",
+ "hours": "Mon 8 AM–5 PM; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu 8 AM–5 PM; Fri 8 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.8 (12)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUahpd5E4WiauAv2xL7uHAo5-8nLbnQu_JJ3eqlHIlHA1nnA1fqFZaCPKnCGVXcViXxijOg6D1HtVJq3kO24E5MH288KYBqAveWkn2YGdGqTRIC1kTUcVo4CTHfQ51N6WQT60K=w5312",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNi4W0hhef-E9P1rzarU0FBBOYXZyZfEQSdn_Nd0RCJ3sq4c9BEYWz7ZHolKiGTfZ9BcXCumY36kO1M6Nr7rE31qLzQYlpYrwJBa14s7R0-jlfReAdsC6DYlEx7qLOeCEFve6II=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO7JgjBrsaqWBBGjW097Rjn9relyOCIVZl_e-CoJmpg1_Fvja1WLWFndqePH-ODR3TJkFnFaw6gLUhNPyNUofj_axFX7D7PFsG8q5Wiowcx-tT6dL5V0ivSkGfyjfvg-pJNQl0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP941jzXBe8LkGOdLnsJTqr9bL5juJ66qzox1ULbD9gzFybF4PY4erJ5N90yXhBpNmwgo3mxfBjk3F1SBPneHQNRkwoxbdvBY1w5OUXz8VXowYz2JFAWd3SFk--QJVwAvok6QHd=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM3odH7WVklb94t4WDkF0EMX1trwqJ-oN2TTXFNcQXXANxZUo59y2YUJaG4slcnYMfNBsmtP3HRhgtAqSIa1ggFhhIIFdQQzzg73ueAN3GIG-aJmxjmEzA0KRFLPhP9TAeDqOV5LA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPqXFyutAez9l7OJg6Qiccq3-t8ddudMEOhUE-5bMueuFKOgoyaCGpqgXkC84W_Gwxeb0CsN6SaXD4PURoRKqbMn8RCEWKm_Z7HKRC6LJUIGOKNsrTEBMb1c-btZe82PIydqf1i=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPZxpx6NoYXWatpHITO225mct5xDx7rOvCIYoQ698y9E-P8SXdDg4p34V4zr1pUinxT3Mr0wKfQ_TRVwtw24464GMVF-SIST5A8qvOfGqxPesQcp8Jfnj-ecNZLyJB-hjmc_4HDBg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Ziah McKinney-Taylor",
+   "s": 5,
+   "t": "Such a great resource for the students, my daughter is excited that all the syrups for flavoring the coffee are sugar cane so she can have fancy coffees. I even had a sugar Dr Pepper, haven't had one of those in years. Deb, who runs the shop, is great and holds her products she serves to a very high standard."
+  },
+  {
+   "a": "Kay Cole",
+   "s": 5,
+   "t": "Found this place by accident - I was dropping my son off for a music lesson at Warren Wilson College and asked his teacher for a good local coffee place. A student walking by said \"The Owls Nest, it's in the basement of Sunderland (freshman dorm) but there's no sign.\" Never one to turn down an adventure, I headed the way he pointed. Easier to find than I thought (alas, no secret code words or knocks for entry).\nA lovely patio outside, nice baked goodies and moderate seating room inside. Wide variety of coffee choices (locally roasted from Dynamite Coffee Roasters), including some imaginative mixes with amusing names. Sandwich selections for lunch, though I had a very delightful scone with my cafe au lait.\nThey gave a zero trash policy, all cups etc are compostable, as much food as possible is locally sourced, no GMO or HFC. Keep your cup and it's 50 cent refills on brewed coffee the rest of the day."
+  },
+  {
+   "a": "AJ Lindberg",
+   "s": 5,
+   "t": "Great staff, lots of drink options. Fantastic coffee drinks"
+  },
+  {
+   "a": "Regina Hinkle",
+   "s": 5,
+   "t": "Great smoothies"
+  }
+ ],
+ "score": 63
+}

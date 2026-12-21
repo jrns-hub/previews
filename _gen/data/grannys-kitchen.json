@@ -1,0 +1,70 @@
+{
+ "id": "AV113",
+ "name": "Granny's Kitchen",
+ "kind": "business",
+ "group": "food",
+ "cat": "Family restaurant",
+ "addr": "470 Weaverville Rd, Asheville, NC 28804",
+ "street": "470 Weaverville Rd",
+ "town": "Asheville",
+ "phone": "(828) 658-3279",
+ "hours": "Mon 6 AM–3 PM; Tue 6 AM–3 PM; Wed 6 AM–3 PM; Thu 6 AM–3 PM; Fri 6 AM–3 PM; Sat Closed; Sun Closed",
+ "rating": "4.7 (444)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/pages/Grannys-Kitchen/100876133290532",
+  "https://www.facebook.com/profile.php?id=100876133290532"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhEsDY15t8uoM5BmovPS6lgQVpXUVZxpjbYSZTwJZhkAgC6jlB6GE_HnkPRozyy5Bjx5x78Hj-70zYwilgiHXDlhnKFi-RkpfhnRebolWS1Br31AU46630_Njv55KHofeS-QHqTbQ=w3771",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMg-3mnhnA42iorjMu0yVRYZvlUHGl7KMrpUycDw_0fFYk5-CpYnvPMe0kdp9qqNreoIG9e1eEKk4SQzja1zG7MgmeUrtk0npg3YTJmk9RXDDukIhGd-FcopBZrrnrDixHCtZa7dQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMmrs_uOtMNXE6gtlT_C3vDQEY9W28PI_DXEPdhS3m7cTC7v2EK3qYrVV66Ee10xK4kLNs0lKD5iFsw1GNXKJMghae9QjMyr66HBaNg4Gnpl0Dv1j35V7eJZAMHXF5irOxuRpP8SiRhDuch=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNBEIAhcZJPJ40007PhFGZGqQnV6LO6ZGUb-aPhgpr0isamPZoeesBCDcqDI3y19URwPERSQ-K_a28mWvXuVtfwSUYx7vr5L-p420pEegaRhKCk603HU9-KZJiE8f2cbLQtr1LJ2lTarMU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvORWa6xmzMr6qeAYfzxetXsUYxnsC0y3Naul3zv1jMxQVWgKcqUoWJqtvAW-yvFkDUKnaHsfb3IL8QAUxBFFbFrPqQ5K5IqT0YRvzIlscxlRLOjWGWTu-3mZ4aKlBWAkS8Ggx6K7tvZJy8N=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPp04qDgQRv9Tiy1CLU0wNjex2S8mqCv907bAV_LXLKgfZvXKE8-JNWI9tgEjJitAwkwSnB0zM21lAdc11-eJnRdDjxe1IZKqbcsEgm2p-4Fgh2BjO6ZG7VQ09vQmmHHyRTjzGl69NDR2RY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP3moHjxzGHHVrzZoJas7KUvpsSVV0T_6jhBBJlJf-fLTf3QvG0LT_rAVYKxdx-6UKJkUPYEteoGkESu0iXUIW597zz7dR1ezsiD-_VSaHq6-XFyPebDx6djqExi94kwLfFan04LQ=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Wonder Woman",
+   "s": 5,
+   "t": "Cecilia is such a wonderful waitress and sweet personality. We loved her instantly.  Tiny country place with hospitality and food from breakfast or lunch.  est 86."
+  },
+  {
+   "a": "Rob",
+   "s": 3,
+   "t": "I was excited to try this little joint! I was disappointed with the biscuits and gravy. So I will have to try something else. The gravy was very bland. But friendly staff."
+  },
+  {
+   "a": "Brandon Yontz",
+   "s": 3,
+   "t": "To each their own but this place has literal school cafeteria quality food. I used to work as a cook at a very low income nursing home and we had very similar food quality. I guess it's fine though because its mostly elderly folks who eat here anyways. For the quality of food that you receive the cost is about as much as you would expect."
+  },
+  {
+   "a": "Kodiak Winesett",
+   "s": 2,
+   "t": "As a small business owner I like to support local businesses and don't take reviews lightly but this place was terrible. My sandwich was TINY! Staff were very friendly but the food was not good at all nor was it even remotely home cooked. I mean they didn't even carry lemons for your tea. Will not be going back."
+  },
+  {
+   "a": "charles murray",
+   "s": 5,
+   "t": "Our first time there and wow! Best homemade breakfast I think I've ever had! Friendly people, clean tables, and the food, so so good. Will be back. Great coffee, scrambled eggs, bacon, pancakes ❤️❤️."
+  },
+  {
+   "a": "Carolyn Quinn",
+   "s": 5,
+   "t": "Very best burger!! The people  are so friendly! Tater-tots are delicious too. Cash only."
+  },
+  {
+   "a": "Connie Basham",
+   "s": 5,
+   "t": "Yes, it looks like a hole-in-the-wall type place but that is exactly why I found it appealing. I would've eaten outside but the tables were full when I got my breakfast. Busy place this exquisite Saturday morning with drive-thrus, carry-outs and eat-ins. My service was efficient and very friendly!"
+  },
+  {
+   "a": "A. C.",
+   "s": 5,
+   "t": "A teeny tiny place but the AC was kicking and the food was great. We had the flounder and a cheeseburger and some beans and some onion rings. Very very good stuff. Waitress was very attentive, kept everything filled up and asked a couple times how we were. We also loved that there was no music playing, so we can actually have a conversation."
+  }
+ ],
+ "score": 80
+}

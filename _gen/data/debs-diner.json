@@ -1,0 +1,70 @@
+{
+ "id": "OF002",
+ "name": "Deb's Diner",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "189 Catawba River Rd, Old Fort, NC 28762",
+ "street": "189 Catawba River Rd",
+ "town": "Old Fort",
+ "phone": "(828) 203-3100",
+ "hours": "Mon 8 AM–4 PM; Tue 8 AM–4 PM; Wed 8 AM–4 PM; Thu 8 AM–4 PM; Fri 8 AM–4 PM; Sat 8 AM–2 PM; Sun Closed",
+ "rating": "4.6 (158)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/profile.php?id=100069480547582&mibextid=LQQJ4d",
+  "https://www.facebook.com/profile.php?id=100069480547582"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgS_WfRJkjGxwRVFF-ebGnjP9c-3V09vMYbHL1CDMGmtUsszqds3pKEMaHdnOJ3DBQpiEszNEoz3XrVNnDVg56pIeXHOm1ESpA6qT62HTPA7yjq7l1XvSXZ6GSh6mNqtCElDT3-7TqCFCQ=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMiV1fljfacavv5DGBUw35bsTFqKabztSIQmqi6ke0IGVETga-cQJwkpQFUH0WpWhd9_6lS394Ym1ZtXNRPIewrtWhari0TEi4WYv5rnes6nApayakIw3AAm0kxttkQdAxqfQnHALe6oWQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgY_0NzZZXR1lUy-a4xktW1EyDmupWr7ZVuM_EbtnVZwfxhVLkTtcRTthDr0vXkziLlSb45qQL7WUcGfNf-eC8wZ9mCBPovq12U5jR01yLvqU3Q8liyIYoLFdTtjXv5Yc0kNEda-AbHMkI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMf9DGcTYlQ12qwcD3Z2WiSW0Q_uFRMfsVr5EwWtvg_9mRMGDKD11pHkP93srGyWiUAsSaglWTGQUvB9uE7iqoaVMrdtou8NuxvreAFouUHeMAY7MnzZ-KRdI1tbePsnlo-Lnw1WA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNoPJ-u7eJpGjEvm_Oq-9W8Il6PduUEXEzDpWNq6U4wA6NBHfFKhy8eYJCA4pUkzxG5NqVwG_W-ievZzF9QcgsGq93PqII2Vq7l3HIXFWP6mV2oCrGz4j0yaxG9S8IajkOq5ZoiuIOzGEHi=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNCMzAKXBGYFT_dEgXldk6OQANBLaYZPtBdowBSAEuf2RyJh0KEwvGKV3ssl2cXV8p2r41YdboUiwRQQf6GBHQSpsFgj4AYYxeChiEHwjDbWyFlQ2MHRyt41x-_SepTZ4AKM4yzNzNXKnLc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOeho9a5-ZlPQNn-D4xAFx_VglH5p0DvouYJ5UTCeqUWK49MMIkeUI6YO-fPeptCbZgp7K5exJPVO0ovnk07XTQ-YlAcDIs3DtjHr3mh9DFJysLQHrlV_-sdJ2jiBkhVwXgzCJcYq4pbJs=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "T.J.",
+   "s": 5,
+   "t": "Classic American faire inspired by traditional diners that are increasingly difficult fo find.\n\nThat’s why when I found Deb’s on a trip coming home from Asheville I had to stop in. The food was so fresh I was certain my hash browns were shredded to order. Everything was cooked perfectly. And the prices? Phenomenal.\n\nI met Deb, too. She was super friendly and attentive, and I really look forward to my next visit"
+  },
+  {
+   "a": "Lisa Scott",
+   "s": 5,
+   "t": "A true American Diner with homemade specials and down home service, great value too. A perfect spot to stop when hiking in the area."
+  },
+  {
+   "a": "Karen York",
+   "s": 5,
+   "t": "Great little place for breakfast.  Big plates and made to order.  Nice staff.  Loved the decor of Vintage records.  And red white and blue."
+  },
+  {
+   "a": "Mike Graff",
+   "s": 5,
+   "t": "Deb is great and the food was amazing! Super close to the interstate, so it was real convenient to pop in and out while on the road. Small place; have patience if it's busy. It's worth it."
+  },
+  {
+   "a": "Alex Z",
+   "s": 5,
+   "t": "Delicious, fresh food that tastes home cooked. I definitely recommend coming here for an affordable bite. They offer burgers, omelettes, sandwiches, and salads, with ice cream and cheesecake for dessert. Plenty of parking and friendly service."
+  },
+  {
+   "a": "Hiking With Hannah",
+   "s": 5,
+   "t": "We stopped here for a bite to eat after visiting Catawba Falls. I got the western burger which had BBQ sauce and an onion ring on it. Burger was sooooo good. Tasted like a good backyard grilled burger."
+  },
+  {
+   "a": "Dottie Staxx TV",
+   "s": 5,
+   "t": "I’m from Chicago, and I found the perfect southern comfort place for breakfast & lunch. They have homemade biscuits that were warm and melted in my mouth, the peach and apple cobbler was soooo goood. Thank you for having this restaurant the people who served us was fantastic"
+  },
+  {
+   "a": "Abby Eubanks",
+   "s": 5,
+   "t": "A great place for southern food and hospitality! This is such a gem and was perfect for our after hike lunch. The food was a great quality and flavorful. Staff was so kind as well!"
+  }
+ ],
+ "score": 84
+}

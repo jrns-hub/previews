@@ -1,0 +1,67 @@
+{
+ "id": "HV016",
+ "name": "Kim's K-9 Connection",
+ "kind": "business",
+ "group": "pets",
+ "cat": "Pet care",
+ "addr": "137 Misty Meadow Ln, Hendersonville, NC 28739",
+ "street": "137 Misty Meadow Ln",
+ "town": "Hendersonville",
+ "phone": "(828) 891-2547",
+ "hours": "Mon 8 AM–4 PM; Tue 8 AM–4 PM; Wed 8 AM–4 PM; Thu 8 AM–4 PM; Fri 8 AM–4 PM; Sat Closed; Sun Closed",
+ "rating": "4.7 (86)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1zeqo8CkB2-XkNI5t6ycCeztAuZcSZe1NSYNbu5Ii5jN6SVByr1Dyjji4zlfTWPMmunQnWH0JtREKTztZRNOQcUXOUkLCKiXfHfDHbzsW9hYGYrHTUwLPk5nes7QzxjOFh-M=w1440",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMwrYOERAzmYDa5oePTlz0G-dpFkOlFET7KccgvGu4G6FvsH_sjbyGxp0InmjMlkGtzO5ppb6NZCsbpxZ0j_f0-j3dqJQZx3pRdZXZnd0qs84jmYi1heqsIagJ0jwH7atCIjOY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN6ykSPCa1yrNtZfrPd_vJCmHOju3gvNOAd7subst7Tg4yAZNBwEtF6jL0j6fB6dWan4SreQpldseWEQFY1Bw3NMjNUUYyabVj7kW29CzJWnXgLU3CkHG2JMtgoevjOYrB8KTV_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN89J4Ufct9Cd91YwJBoTLQ97LnaUj9RCPo8QiwnQEmKyZiom4F_8D_rn0vFQA_lQyTUXhx9-lnO0C-kbl2Imsd1T6cRpWdy86vSIobDNx6K77xJm_MO7252RWjN4Yl_KYwsSEW4w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMq6LfD14FFE9zWM8v4BLCpiU1fEdRWDW2yU61oRjSoDEQ7kzzeQ1ZTzmL7vF0hwfvF7R16U3VQstllPc1s98Mlyy6krZXgT2JrE6ZP4FwJCI5Dhg9O0E2Lc4PjJPsLWYhxFFQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOVAuPwEkP4EmJOsYCR2rYDt5hO8S67xMwxNlQg2vUby0Jdf0b28LnfGpcdckqRlvVzS6YOxmQpxDejZ3-6lIJwgdpFSyyioaxatCZ-sMcmBG9BRkONUTtpBSSKTv-EekOgRdpc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMwnd12yWEYtbOHQRrHVu1VT-VajcDQioQAYyj7wIFadbi3r8_jTz7dSNYoP512JWwzjSgATIF6LK-wlKQP_mfNUYkLFVps8Mk5FSKj2vCt6Unve5_lxHWGb5x00qnKoTRrVTPL=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "S R",
+   "s": 5,
+   "t": "We were looking for a new groomer for our golden doodle and found K9 Connection and we will definitely be going back! Our 75 pound dood hadn’t been groomed in quite some time due to not being able to find anywhere that was taking new clients and open on Saturdays so I’m sure he was a job but they did great!! I highly recommend them. Thank you K9 connection! (Before and after below)"
+  },
+  {
+   "a": "Morgan Kylia",
+   "s": 5,
+   "t": "We loooooooove Elsa’s!!! They treat Clover like an absolute queen. My sweet pup is 16 so she gets very nervous at the groomers, but they also say she is so well behaved and ready to chill. They also gave Clover this adorable bandana at a recent appointment, which just melted my heart.\nThey have the warmest, most welcoming environment and the friendliest staff. I recommend everyone to them! 10/10"
+  },
+  {
+   "a": "Juli Lefler",
+   "s": 5,
+   "t": "I took my great Pyrenees to be groomed today. I got to speak with the groomer when I came to pick up Hank. She told me all of the work that she did and gave me lots of good feedback on his behavior. Hank’s fur is so soft and he looks amazing. I will definitely be using them again and will recommend them to anyone who needs to have a large or small breed groomed."
+  },
+  {
+   "a": "Jessica Agnew",
+   "s": 5,
+   "t": "I highly recommend! They were so nice and patient with my older dogs . I don’t know if my Aussie was abused at a former groomer, but he wouldn’t let anyone touch him not even the vet, but these guys pulled it off and he’s beautiful! I’m so happy!"
+  },
+  {
+   "a": "Janet Hazel",
+   "s": 5,
+   "t": "Thank you so much for the best cut my labradoodle has ever gotten! Sadie is only a year old and her coat is very thin in places. I definitely needed a professional groomer and I found one here at Elsa Blue k-9 Connection. Sadie looks great and I couldn’t be happier! I suggest anyone in need of a groomer for their fur baby to give them a call! See you soon Katherine 😊"
+  },
+  {
+   "a": "Vincent Martin",
+   "s": 5,
+   "t": "I love the care and attention that my dog gets there, they also very good groomers one particular that Grooms my dog, her name is Kimber she has been grooming my dog ever since he was a little puppy he is now 4 years old and he gets the best of care. He comes out looking like a king LOL"
+  },
+  {
+   "a": "Mary",
+   "s": 5,
+   "t": "Elsa’s K-9 Connection is the place to go especially if your pet requires special attention.  They pay attention to details so my Yorkie is groomed as I’ve requested each time. Gracie always looks amazing when I pick her up. I’ve been going there for years and can’t even imagine going anywhere else!"
+  },
+  {
+   "a": "Susan Harper",
+   "s": 5,
+   "t": "I take my mini dachshund here when we are in town and she gets the BEST haircuts from Alexa! Hubby and I travel the country but this is one of our favorite groomers. They have availability, competitive prices and groom her how we ask. We also like that our 10 pound dog is waiting safely in the kennel area when done. Highly recommend - especially for small dog owners!"
+  }
+ ],
+ "score": 66
+}

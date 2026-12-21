@@ -1,0 +1,67 @@
+{
+ "id": "CA011",
+ "name": "Three Compas Mexican Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "124 Main St, Canton, NC 28716",
+ "street": "124 Main St",
+ "town": "Canton",
+ "phone": "(828) 235-9193",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9:30 PM; Sat 12–9 PM; Sun Closed",
+ "rating": "4.3 (789)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgtXvM5vt-otASJ5fHiC8jYUqDx6QS0PpN63galw2h6LWUwKwkwUyD4esnVpRCBHVnn5uLenqWLf13MzaidwYYAmnZl7t8l_f-_Lb_WnN6ThwV622tzo0qjCdpcFgrS5Ss6ZkF-=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMQRYA9kmdkUGPA9loQzYmPB1JwwJZ1bS8PgoFr44IKhaaq5RIBtbxLiZaeeVDbdQLBjBn5qs3Chbp6erdTKuTlp3Y3LCShhSGPhgHgMw3wHd_D_bO-k8opyCXtHk6SXMMuYNkJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPxuETWrUAW1j7s8fet0wLenifp0KVW3vUdgiW_3Ujt-O6D0EtJWZ2YtM3nyJwUtDkG0e4bRgZUrjEgD-g67F1xb1uNz20jHPyjARCODWG5wV32ppXM7bICyUOSRbdXZv6h3KNO=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOl_rMFXm3SnHcqceEChgsvHpxb60eM3QeKqI3imQRoXh37V1Zy8sC1vlvFkBxkUipF_450fNQ4B_RPnhNFdZ7Xy_ZBArO_Timax6-7Nt4YN2nut1HQREvc_RyERW-AvOYHIfWCC7Nc72o=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN65Z26YkVKKJleG2Zvo_Qo5BGRuOFbnST7q1bmnXe6SM7os1NlxeT4wRbNYDy_yQ4Fdu04up7j5szPUFLkiZll1wBnsN-T3nKogVvdhmMg-rBaPTXdGBSidQA66mSbYKllVSRMHQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMWFy-0yDJ-Gg8vHlBzMOU1UFq-9-rAdHNZCjQdoY0Te4oM80oVzE5ZnMaWTiSqtH4M9HOmIi6dpWpFNM82055PuPKiY0qTN4XLpJRrk2qjc-NMeqb86ZD4Rp3wcAavFkFz6alU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOk9Ti84ZRc0FRTLeAHO0uoIuVdbRt4lw9z6ss9P4GYxePSMVJEHJkv-yBqzhfjpAflwBNPqnWbpmpmvfDCYYGFI5FGr5z8ZONvR0CB4oAs2u58T6gqCEkv06hmhWp2_JJ45iI6apfmpuVp=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Lettie C",
+   "s": 5,
+   "t": "The food was outstanding, and so was the service. You get a large proportion of food. Here is the latest menu. The menu has a wide variety of food to choose from. Their selection of mixed drinks and beer are good as well. So stop by and try their phenomenal food. It's worth the trip."
+  },
+  {
+   "a": "Wendy Nowell",
+   "s": 4,
+   "t": "The food and service at this small restaurant are excellent. I had beef fajitas and my husband had the special dinner. The dishes were prepared and served quickly. We had leftovers because the portions are very generous.The atmosphere could use some upgraded seating, decor, and better lighting."
+  },
+  {
+   "a": "Kurt Mustian",
+   "s": 5,
+   "t": "Met a friend there for lunch and had good conversation over the delicious meal. My Chimichanga was just right with generous sides of rice, lettuce, and guacamole. I plan on stopping again next time I'm in the neighborhood."
+  },
+  {
+   "a": "Samantha Moody",
+   "s": 1,
+   "t": "Dirty. Grossest Spanish style food I've ever been served, and I thought I'd frequented some holes. Couldn't finish my plate, before I even made it home I knew what I had consumed was not going to fair well on my stomach. I have contacted the health department and will be going to the hospital to get checked out. I am incredibly concerned about the quality of food and cleanliness of this place."
+  },
+  {
+   "a": "Katrina Barria",
+   "s": 5,
+   "t": "Food was amazinggg !!! We went to three compas with the whole fam after a long road trip day and this was the best choice ! Service was great! Food was nice and warm, everything fresh ! And the service 10/10! Everyone was so kind and friendly , thank you!"
+  },
+  {
+   "a": "Tracy Parham",
+   "s": 5,
+   "t": "We absolutely love to eat here whenever we can. The service and the food is always A+.  Canton has so many great places to eat and this is one of their many gems! ❤️"
+  },
+  {
+   "a": "TeNae Carter",
+   "s": 5,
+   "t": "I’ve never been to Canton downtown. I’m so glad I explored and found this place hidden in the corner. I was anticipating standard Mexican American fare, but then got served the best torta I’ve ever had! I got the milanesa with fresh and pickled jalapeños added. Tender perfectly fried steak, fresh avocado, warm soft bun, crisp fresh veg…🤌🏻 Es muy deliciosa!!"
+  },
+  {
+   "a": "Melissa Pompeo",
+   "s": 1,
+   "t": "Terrible food and terrible service. I asked for a cheese quesadilla with a side of sour cream and guac and he was extremely rude - laughed and said no. When I said I don’t understand why, asked  again and told him I would pay he charged 6 dollars for he guac and 4 for the sour cream."
+  }
+ ],
+ "score": 66
+}

@@ -1,0 +1,67 @@
+{
+ "id": "WY041",
+ "name": "Los Amigos",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "62 Overbrook St, Waynesville, NC 28786",
+ "street": "62 Overbrook St",
+ "town": "Waynesville",
+ "phone": "(828) 456-7870",
+ "hours": "Mon 11 AM–2:30 PM, 5–9 PM; Tue 11 AM–2:30 PM, 5–9 PM; Wed 11 AM–2:30 PM, 5–9 PM; Thu Closed; Fri Closed; Sat 11 AM–9 PM; Sun 11 AM–3 PM",
+ "rating": "4.5 (855)",
+ "desc": "A menu featuring an array of Mexican dishes & drinks in a casual space with sports TV & booths.",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLuIq2PTJj9TLrVTqiYLY-J5zScgkLQEKifE3QKUlFt9U0v5kq-PV72oxMd5BbHcQU8OWra_0Zx_-tSIvSbY34SxaJX2dd_hhKVXPydKQq8YUhViyZixYxH_EVTc2wxKeX1K8U=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPxBWt4yllyJV3X4AgLS0_4dSLF0vR6_PlM86YGQBZegyaICcgwe8AOW2YtO9w0P2-kRVIQPR0vCSeACZKpcp34s96mRuyqC9zysd-6I3yO-BVVHHIvEbIq4Z2F53X63H0MBK28=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNPJJr4Fke8BV5bNvyGdRyVwJ0_2xldc9JuProp5JeflLMNs9D7VH4zQLvaH8pEs6whqTM06YmtXg25rI0Edfy3cdhfGPrbxKcBK2pGlnxCFm5y00q-ocpUFsJ5UyuvdZX4flpw=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5Y1wWZl06i7VgkGBR0QH5Z-CJWop7bdIOkiSAwSdj49XibuuA0uuKQc1wA7JPKcl_-c9hQ-WqSIhC__3ecByfBQ3L2Sor27waH0xr8TVcvnWNQCzCeFybhmp39ID8UXkE9l0Ly1pJQQc-R-tBVcDPEYgGSw_tn6TGY6BkK8uMQ2sdfNN4dKcA4dnw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPqw-bOdYpSkjObGlvYwuZ4nBauhWaLXgxjD6Fjj0LVIhGn1otPJSoUVjb4z4vKa1QwurIVZqhxcuqmwmjJmgZKKKcdvKhSeLD-aDvwgPnElxpxgPY5YmC7XZxmBpLV_7cBxUY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNpv_l1LulOxk2A2smlTwzui6U9rKKKQPOsc3IMB8mdBPnaj0bJtv19UmfrU4oqZdAAw16eDgIhTMY8musQhXbBuuZX4fU5su33DKwp17txQKeT0Luqgp_oy12Qqoh05uQfnuGYbg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP6ED9o-e5QWknqcd4qMkuOJJUhiy-B5GopO6pRPSw_qfio0ysmjXov_O-TICHlFnY4-oWgr7FjJc-lvabLhub2CIWTmh4tVQ8bm1omwGfd2iqIcHVK8Ov9873xqSKD8bGD7DQr=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Amy Steele",
+   "s": 5,
+   "t": "I love this restaurant. We have been going to it for about a decade, if not longer. They have been in their new spot for a minute now. It is spacious and airy. There is an outside patio with seating as well. The restaurant is really clean; bathrooms as well. It can get super packed quickly. In all my years of going there, I don't think we ever had to wait for a table, though. They are very efficient. Their chips with salsa are the best. All the food is fresh and served quickly. They have cocktails and beer. Everything on the menu is delicious. The employees are very nice. I love that they play Mexicana (music). It's always a great experience when I go. Muy bueno!"
+  },
+  {
+   "a": "Gina T.",
+   "s": 4,
+   "t": "Found this restaurant by accident but regardless it delivered. Their sweet tea and bet was cold and refreshing. The menu has plenty of options no matter what your flavor. Our only wish is that our meal was better seasoned.\nTheir chips and salsa are fabulous and flavorful.\nService was prompt and with a smile!"
+  },
+  {
+   "a": "Edward Lopez",
+   "s": 3,
+   "t": "Good for what it does - Gringo Mex.  Table salsa is well seasoned but not at all spicy. Refried beans have a Ranch Style  color to them, but not that taste. Rice is fluffy and buttery, hint of oregano. All the ingredients were fresh and the plates are nicely presented. The guac was quite good. Just, everything is bland flat on flavor. Very spacious, clean, and accessible bathrooms."
+  },
+  {
+   "a": "Gray Sobczyk",
+   "s": 5,
+   "t": "I should have written this review a year ago, but after what happened this week, I knew I had to finally share it!\n\nI first visited last year and immediately loved the salsa, spinach & mushroom quesadilla, and Chili rellenos. I talked about the food so much that I finally brought my then-fiancé for his birthday this week. We got married two months ago, and everything was just as delicious as I remembered. The staff was also incredibly friendly and welcoming. It really feels like the kind of place where you’re treated like part of the community.\n\nThen, in the middle of dinner, I realized I couldn’t find my wedding ring. Because apparently, I enjoy adding a little drama to birthday dinners.\n\nThe next morning, I suddenly remembered dropping salsa on my ring and wiping it off with a napkin. Yep. My wedding ring had apparently gone on a journey through the trash.\n\nI came back prepared with gloves, waterproof shoes, a mask, and extra trash bags—basically ready for Dirty Jobs: Newlywed Edition.\n\nBut George, the owner, and his daughter Hilda insisted George would look for it instead. So we went to the dumpster, where George climbed in and dug through THREE massive bags of trash.\n\nAnd then we found it: MY WEDDING RING!\n\nAnd while I’m so glad we found my ring, the real treasure was seeing the kindness of the people who run this restaurant. George and Hilda went completely out of their way to help me, with no guarantee we’d ever find it. They absolutely didn’t have to, but they did it anyway. They reminded me what a welcoming, caring community can look like.\n\nThat is the kind of place this is.\n\nThe food is delicious. The service is wonderful. The atmosphere is warm and welcoming. And apparently, if you accidentally throw your wedding ring away with your napkin, they will literally help you retrieve it from the depths of the dumpster.\n\nI will absolutely continue coming here, and I will continue telling everyone I know to come here, too.\n\nI just may be a little more careful with my wedding ring next time."
+  },
+  {
+   "a": "Mary Hess",
+   "s": 5,
+   "t": "Great little spot in Waynesville! Authentic, clean and the food tastes amazing! The salsa is packed full of flavor but not spicy. We ordered the enchiladas and flautas. So good!! We will be back!"
+  },
+  {
+   "a": "Ronnie Brown",
+   "s": 4,
+   "t": "Los Amigos has been our go-to Mexican in Waynesville during our 2+ years of living up here.  Having eaten there recently and enjoyed the food and service as usual, we're a bit disappointed in the recent price increases.  Two entrees and two 27 oz margaritas came to $80 with tip, and that was the cash price (it would have been $3'ish higher if we charged it).  That's exceeding our pain threshold for Mexican food, especially in small-town Waynesville, so we're going to go on hiatus for a bit."
+  },
+  {
+   "a": "Fey Len",
+   "s": 1,
+   "t": "I hate to say it but this place has the blandest Mexican food I’ve ever tasted in my whole life. There is no sense of authentic Mexican ANYWHERE in the food. The salsa, food, cheese sauce, everything is so overly Americanized it’s just not enjoyable. Nothing was spicy at ALL, Taco Bell has more flavor than this and that’s not even an exaggeration. The sprite was carbonated and good at least. The food, just absolutely not worth the money. Please add spices and seasoning to your food."
+  },
+  {
+   "a": "Allison Moore",
+   "s": 4,
+   "t": "Fresh and locally owned...it's the Mexican place the locals talk about.\nChicken enchiladas did not disappoint. My husband ordered the fajitas and loved them. Low key, priced right. We will be back"
+  }
+ ],
+ "score": 66
+}

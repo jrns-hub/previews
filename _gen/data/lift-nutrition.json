@@ -1,0 +1,67 @@
+{
+ "id": "WV027",
+ "name": "Lift Nutrition",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "285 N Main St #4a, Weaverville, NC 28787",
+ "street": "285 N Main St #4a",
+ "town": "Weaverville",
+ "phone": "(828) 458-2682",
+ "hours": "Mon 6 AM–6 PM; Tue 6 AM–6 PM; Wed 6 AM–5:30 PM; Thu 6 AM–6 PM; Fri Closed; Sat 10 AM–2 PM; Sun Closed",
+ "rating": "4.5 (35)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbaJ_Hzxy1c1_wPkExWYL7ZXRlL3dwnk4x0c9jI5j0qhAuayfLvBzKyBB0B8NlN_MqQCiLz8_tTgYyX5m5WR8UHDCvKb1ra7fLid4RPeBFyzLRFWWZ0-FCcVOFNJpmoy3oO4XMvw=w2722",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPWpu7QVo1RrQEqDIEFDOAYz1fm1AmefdMIw_hHWXb8ow4gKyt26p7XUVOELor1lsYgwREHcdiiyNYIiz0wyOMw9ZppHLplnJH3T9vfBEZONcY7ph8geEuA8nNee-6kp6xR6rvOWA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOyMAPGNNy_Ij4NZqj1XUwhAxFjhbS0UdNJKgH8aDVRNHj5Oq_AHNZTgR9CIgAmqWBYsc9gW1AFdczibQ7mo1Ns1hDI4Bi1ujedoatX0K_wIl1qrxpaGxnZ7BxMXCGwbsrAlAeQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPhmLRt56zqsrfu99K5nhI1GcvFZX9bT4MnrDtQc2kGGaWftZSuJNbnPNYfI7gZ-Ve4rxH4ftklRCUE3Yo_MJ7ef5ZVXQcEGBZgMAWO1nIPzq_zECDtCi0DKmvangdaVeBXrOlC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNPm_Pg-ypr_mSZZT77hiwCz0qFOc5Rf1h7_b7vsp_14gMkLzJvHEC53r_D9b9EcS4HWu-IgZYUJN5A1OmKwskicI4baEUSh6sVoR6Em4M35vSv2c2ttj6izqibCx781TBFQVDTcw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPrs-U2tXZZB8agcBmtd_wurMoN-XN6S0kI2xm5oQkRT03SjbLJchIfh6ieC7tVHUG_1N_P7o5c49FerAcPxuvConPGe-ahOHsC4M9Uy0rrbztka8XY7ScwuKmke1dmkszpbqWC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPXDx-XBPURsOmWOFNEpJ9adNago2i-Ez-ea7ZWEnhRhMdgzqpYTonKi2Vm575Bbb8qID6z1wzy0WxBN9uUQcyQ10aegteq6xyIaPTjtBYcY8EiNWFDDM-QlGEPQEXFfn0JTf8=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Kurt Beyer",
+   "s": 5,
+   "t": "Picture this: Me, just finished a workout and in desperate need of protein, to recover from the epic workout I just had. In comes Lift Nutrition, the premium choice for fine protein and energy beverages in Weaverville. Love it.\n\nJackie and Eric are lovely and the shakes are delicious! Yay!"
+  },
+  {
+   "a": "Sara Wolfe",
+   "s": 5,
+   "t": "The employee was friendly and helpful! It was such a good shake for it being healthy. I got the almond joy. Cant wait to try the other flavors!"
+  },
+  {
+   "a": "Lindsey Moore",
+   "s": 5,
+   "t": "I love all the smoothies! There are so many options to choose from and the service is great! Highly recommend!"
+  },
+  {
+   "a": "Karen Johnson",
+   "s": 5,
+   "t": "Love these shakes and teas! Not only are they amazing, they are good for you. Even the waffles are great! Jacki is a wonderful person and treats every customer with kindness and patience. You have to try it!"
+  },
+  {
+   "a": "Sam",
+   "s": 5,
+   "t": "I’ve spent years looking for a health plan to get in the best shape of my life. I thought the doctor’s office was the best place, but yearly wellness exams seem useless. Lift Nutrition can test your body fat percentage with a gold standard of accuracy. They can tell you the age of your health. They can help you develop a plan tailored to your goals. They can help guide you in any fitness goal you may have."
+  },
+  {
+   "a": "Katie Herman",
+   "s": 5,
+   "t": "Jacki is truly the best! She has such fun shake and tea ideas, and they are all delicious!  I always leave Lyft feeling better than when I entered. A ray of sunshine in my day, every time I visit."
+  },
+  {
+   "a": "Brandon Frick",
+   "s": 5,
+   "t": "I can not go on enough about this business! It is great in every way! Not only are the shakes and teas delicious (I patron here everyday, sometimes twice for them) but the positive vibes from the workers and inspiration to do better from Jacki is great for me personally. I would recommend Lift Nutrition to everyone and I do!"
+  },
+  {
+   "a": "Mike Kirkpatrick",
+   "s": 5,
+   "t": "I absolutely love going to Lift. The two young ladies there are so nice and you can see that they have hearts of gold.\nThe shakes taste great and I love their specialty teas.\nIt’s nice to have a healthy option to go to in our town.\nHighly recommend giving them a try. You won’t be disappointed."
+  }
+ ],
+ "score": 66
+}

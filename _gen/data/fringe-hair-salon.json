@@ -1,0 +1,67 @@
+{
+ "id": "CA023",
+ "name": "Fringe Hair Salon",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Hair salon",
+ "addr": "62 Crossroad Hill Rd, Canton, NC 28716",
+ "street": "62 Crossroad Hill Rd",
+ "town": "Canton",
+ "phone": "(828) 492-1011",
+ "hours": "Mon Closed; Tue 10 AM–6 PM; Wed 10 AM–6 PM; Thu 10 AM–6 PM; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "5 (168)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7tdBmfmJW7Aom9tVj3xBVq1udDC3SzsMquu3vSfSJJb1Kmc5Her4UVeHsu2QB7f-wN_Eizq0pM7FiqsUxBnLer58jnysFAlIZQ6JKlKpRadvEsaJeDJ86W6e5218vE1IgfnQc=w1128",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNK5kTn4Hgf15mrjCpcrdEgLhRTcyxUDK_bYzeC8UuKb3rTKodE3sHfHR5vSCmTIl7XdYo2hOJdr3NUiciEpif_B1wEkxtc8_-z42lTPCFDANVaqTKwLmPTzZ8_8jQ85dKQdAYP=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP0hBm1MQ3q22F43OP1xg6_gj2ixWKyBOB0CPBTNI8wnK1Z_a5LmSGtEvnlN3YlvtnqjpZH3otKHlIc5DGWn0EPRHnTzQuqHEbocRNOgoI2M-VdlOlImnvhKNyhrpvGfCnEA92j=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP89e8GTRRwbP0IGHazPc1C4LRfSIKabFcKwD94ZQ24rp9qiWT0pYK3H6cGCFqqlhvzq3UhqOAnq0H7yrR8hpIf6xVW_Ash3f3OURdOUXK1lFWC4ArW55l5-ckw0FreM-TELPX-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOUypedzEJpg43QGRU3e2m7pmgBPu30gJLHqNm96yJNz1AfKZY9-w9cGWmhKlalVt_agpeblPZncsKuTBjfieNW3h_6cjqaI7Q7qF0xGYgxaTGES1iW8HE5Sf4N9d3XWbS5mRR7Vg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOn2-IaNeNfgDoTwhNBuPrpLm2N0nP2h6mmh6-NKGXFshqf7_ja5-U2m_EdRodE9wQ5kvJuqnUElyNm1O1317KcTdhD274XCnG6XkSTei8AyHwuM6Finltpu4ALJCy-8SJvZRcmfg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPskhrCcddhKDmaWdSojt-rFW4J-y1TY6V1bEPt8CowWrVEVUJP4HZ6J_QDc07cNp6h6GLyIJFfnVp9Oe6DTdmJ5bCQ53JHNHD8XSkS2ZXLBx7jyE-_PUjut8vdi9z62il_zKVz=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Ashley Roberts",
+   "s": 5,
+   "t": "My expectations were exceeded above and beyond!! These results are what hair dreams are made of!!! Monica did such an amazing job! Monica was top notch professional, communicated and listened impeccably through the entire process! Relaxing and joyful atmosphere! Those ladies work very well together! Definitely found my new hair home! Can't wait to go back to try out the other services they offer!😍😍"
+  },
+  {
+   "a": "Brooke Thompson",
+   "s": 5,
+   "t": "Katie is a rockstar!!! I went to Katie after yet ANOTHER disappointing visit to a local nail salon. Katie got me in ASAP and corrected the hack job the previous salon gave me. She is dedicated to making sure her clients are obsessed with their nails before walking out the door. Katie gave me exactly what I was looking for and I will never get my nails done anywhere else from now on!!"
+  },
+  {
+   "a": "Tim Zajkowski",
+   "s": 5,
+   "t": "My wife and I have been going to Fringe for almost 2 years, and about 18 months with Becca as our stylist.  I find her to be very pleasant to work with.  At our first appointment, she took extra time to understand how I wanted my hair styled, and made sure it was what I wanted at each step. I really appreciated her thoroughness, and she continues to do a great job.  She is also very good at being available for appointments, I rarely wait for more than a few minutes after I arrive.  And, Becca is very accommodating to changes in my schedule.  I highly recommend her!"
+  },
+  {
+   "a": "Rachel Suggs",
+   "s": 5,
+   "t": "Brooke is the BEST! I’ve known her for years and she’s always been amazing, but her talent as a stylist is on another level. She consistently does an incredible job, pays attention to every detail, and genuinely cares about her clients. I always leave feeling confident and happy with my hair. Couldn’t recommend her more!"
+  },
+  {
+   "a": "Drew",
+   "s": 5,
+   "t": "We have been going to The Fringe for almost 3 years and have had nothing but great experiences.  All of their stylists are highly skilled and extremely personable.  We always have Sisny do our hair and she always does an amazing job!  We highly recommend The Fringe!"
+  },
+  {
+   "a": "Kelly Brophy",
+   "s": 5,
+   "t": "I’ve been using Brooke for 8 years now. She does an amazing job every time! I literally drive 2 hours from greeenville, SC because she’s THAT good! My entire family uses her as well! She always works with my work schedule. I bleach my hair and I alway get compliments on how it looks so good and I tell them it’s 100% my hair dresser! She did my hair for my wedding and I wish I could have her do my hair every day!"
+  },
+  {
+   "a": "Allie Brumble",
+   "s": 5,
+   "t": "Hannah is simply the best! She is so sweet, patient, knowledgeable and nurturing. With her great ideas and talent, I can always rely on her to make my hair-dreams come true (even when I’m not exactly sure what they are yet.) It’s a creative process and she nails it every single time! I always leave the salon with a huge confidence boost AND the warm-and-fuzzies. <3"
+  },
+  {
+   "a": "Shanna Pr",
+   "s": 5,
+   "t": "Katie, the nail tech at Fringe, is the best! Show her a picture of what you want and she can make it happen! She has done several sets for me and has been spot on every time! On top of that, she is so sweet and kind, very personable and easy to talk to. Looking for a top notch nail tech, Katie's your girl!."
+  }
+ ],
+ "score": 70
+}

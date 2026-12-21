@@ -1,0 +1,64 @@
+{
+ "id": "OF004",
+ "name": "Taqueria La Chula",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "206 Catawba Ave, Old Fort, NC 28762",
+ "street": "206 Catawba Ave",
+ "town": "Old Fort",
+ "phone": "(828) 582-4209",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat 11 AM–8 PM; Sun 11 AM–8 PM",
+ "rating": "4.5 (8)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/profile.php?id=61581925402339"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgY5IpSxb5aeK9XF5uN7qe1w3Tl_6S1YgsaoDhEB40yoTJxeQibe0ErPAyXO7QGNbz-_MtQ5K1GDZBL1G-3avvMgmD6VsK5A5B2r10zRr7jaEjp1s1I35m4Ivpxg6R_lHNSN4YEZOkFSKU=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPTCp57Yzw61rAofFiK8xkk3yUfG78XBbjsTfRb4GBQ28kXM2XYSSItN56SWAPhawUbjnar11wiAwP3TTvI1KgQezLylovhYtFDkLEup8ksIvZHQxjNtSaf_NSaxserIbYNxKy11C-kk5Y=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMGMwltcEMiCBhSUGjib39hrp8tqJFJiAURVttQCDlzYVGZJslo9Fa71jXYNOOxC2j88Z1xXlZYahA9xUc-aOZCkmKSe2SQNPLHkmnZo1Bbf1GA1SZC-i0xZaf24dwtPCUj1yT4ADKWhg6P=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOf0SaECZQ9xwKSoymDNFbXgFg1GPitFTcxwXEYFpIe50rOOsTkdxMsXcTNdQdIFIxOe650N4tfI_0jPx_48F8GleuQG7hhTF0lqcE23dQ0XngqNLk53ePwX0XV2XxKUOusZoU8fkaFgPrr=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPthYe33vfzq4FJKVrOifGaa05Zlxdr0Ra14h-Ns6FPz_AXZkIlTIIkNGZ07fbKWcwrTkH25oCiSZOkW6vHmEWng5nwfuGDHD1eTz9oq1qQcauG54NUlNHtgj8OHqkYQBq41zQv48wLvis=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOjW4-LiUSzmlvT3fWCipoljuFFJkql7weSuYjbRCK1WJ7DOIkxo2gossgTGZlLXKxOuhxVoIbyHHHzn70DFylkKC9b8QJhMWvyX4YHSxyBoyDHwIpq_jtxVSctwS30MENwCPkw4M71TtPD=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM97yr4tax_04TybpphiZavT9_uR_RFw-1Wbk1XwPydy7RzE2A9uRgL3jP_rMqe6QPDCVVoqFSSNPoWMEEaKAYye8Keg3w46eHf0HPr-OyRug_lWTrhj1TkUrh10xI6AQydzaO3wiT8jnYB=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Hannah Rowell",
+   "s": 5,
+   "t": "The food is fresh and authentic! The guacamole is more chunky with the veggies than creamy with the avocado, but still very good. Pictured are 2 asada tacos, 1 birria taco, one chicken quesadilla, and an order of guacamole (usually comes with chips but they were out). Yum!"
+  },
+  {
+   "a": "Lizette Knowles",
+   "s": 5,
+   "t": "The best Mexican food my husband and I have had since leaving San Diego. We’ve gone to a few Mexican restaurants in Charlotte and this place tastes like home. It’s authentic and just made to perfection. We are going to have to go back before we leave. We got two quesabirria and two carne asada tacos and spent about $30 which was a super reasonable price."
+  },
+  {
+   "a": "Eric Lynnport",
+   "s": 2,
+   "t": "Disappointed. Modern Alchemy in Old Fort does it better. Got the Carne Asada tacos at both places. La Chula’s is just average, nothing special. Kinda expected a bit more authentic but a little bland. Got the guac with chips. Good, not great, average. Fresh guac but again no real flavor. Chips were a bit burnt but edible. No prices, so I always feel a little bamboozled when they flash me more than what was expecting. 2 tacos, quac with chips, and a Mexican Coke. $21.85… had a $20 bill expecting that was more than enough, so I used my credit card instead. She said $3.75/ taco, so, not sure how all that added up. Didn’t speak English which really isn’t an issue, just hard to ask questions about the menu. Next to the Farm Brewery, so atmosphere if eaten in the parking lot like I did, was terrible, lol. Wanted to really like it, but probably won’t go back. Unfortunately.\n\nSuggestions:\n\n1. Add prices for everything on the menu\n2. Ask the spice level desired- maybe if I had known you could get it spicy I would have gotten more heat\n3. Have paper menus with explanations of what each offering is. I want you to do well and be successful.id like to come back, but right now there is no incentive."
+  },
+  {
+   "a": "Lauren",
+   "s": 5,
+   "t": "I drove from Greenville, SC to hike some of the trails nearby. After hiking I was really hungry and saw that this food truck was nearby on google. I'm so glad I went. I got a beef quesadilla and it was delicious. Highly recommend!"
+  },
+  {
+   "a": "J Ee",
+   "s": 5,
+   "t": "What a blessing to have Taqueria La Chula here in old fort.\n\nThey serve up authentic, delicious Mexican faire at great prices and they are great people, too.\n\nWe don't have many options to eat out here in old fort right now, so it's great to have such a fantastic option right here in town!\n\nThey recently added burritos, tortas, chips with homemade guacamole and more to an already stellar menu.\n\nChorizo, steak, asada, beef tongue, chicken, shrimp, you name it - you can get any protein in a street style taco, quesadilla or a burrito.\n\nTaqueria La Chula is legit. Excellent food, great prices, awesome people."
+  },
+  {
+   "a": "Donna Tipton",
+   "s": 4,
+   "t": "Tried for the first time that food is good."
+  },
+  {
+   "a": "R. Stanley",
+   "s": 5,
+   "t": "What a gem that I found on my way to Asheville! Their tacos were 11/10! Will be back!"
+  }
+ ],
+ "score": 69
+}

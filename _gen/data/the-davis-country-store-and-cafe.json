@@ -1,0 +1,70 @@
+{
+ "id": "OF005",
+ "name": "The Davis Country Store & Cafe",
+ "kind": "business",
+ "group": "food",
+ "cat": "Cafe",
+ "addr": "75 E Main St, Old Fort, NC 28762",
+ "street": "75 E Main St",
+ "town": "Old Fort",
+ "phone": "(828) 419-4534",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu Closed; Fri Closed; Sat Closed; Sun 11 AM–8 PM",
+ "rating": "4.6 (193)",
+ "desc": "",
+ "social": [
+  "https://facebook.com/thedaviscountrystore/",
+  "https://www.facebook.com/thedaviscountrystore"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqbwnbwIfx4RUOWkkL-HwH1zjJR7wckQoWPexnCxgYVV2oMHoXuP5PWWXiWQPR64ed-vK4U0qnlEbjiWsAvdxFgAWVce6wLIRDtRVRh81juGuowx_UGsI42VdX01wxbDip_tUK=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMxasryYhBYJ0oZKrJRJ2RWhvxtbN6s3ppqd-ceZ5XVauJcx-gVjTBHVTx-7UuyA6KajbLgpcpU_P9t0S2jGRa0j2w2thxGqpqrb_19kzpSIyb7LBK_PlJoUeV1F7hEwobGzT77Rg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPMZAtzwRr98KlOgTLx_4PKQ3aCeXUofUM2rqY0iVqLn9Fj7ncZsbrpGbpWa-TbpMvUYeKYxOtl6qA3jBWN2R2pN_hQxd8L3Tkdg-zPl54Hyqh-nymZRGLrfT8PT4YXSVNgtT_A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMy6qF6ou9DmPpsYMz1Ie8R9ZGfhfmo569ab2Gu-1UEiS5Hw6JSfqs74RJXvaY5P6VXAR6Pdlnp8QURsNUVDKe_qp54nj1GZYlDQkdHUfxkgNmg4hUPNCXFFvr8Z-hhNPDIDx5ATHk2q5W1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPpFaPhYaWojyYC8yuSu1XzMIzEd_k0UKG9UBXcJcrGVnJ6Emn75obt7ElOHm-5ejRsip-CpcZKkRebeCJt-o6mLJQPx-9q5MVbuT3EkDzc6AWrcHykGedQ_CukZ7j0iiP-6905kGAay5pD=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNBPoEJTNdPL04px069IaoHzlAGwkCWd_imEpt2G9YAcSbhGi3oWWUZvEC6g6QNFGsIoGnSqkOGXsZq4v2_uNdA4rpEHe46qJHcgNV7EFoRTvRqGL5ShU55v2weP82Qg47gNeD6pdgecFw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOMIvvHaD9aUyPvR_BweMNQW1zVwJE1o4Ha5G3bq0oAix1Jfj-YfnazuRhVBwzjnal4PrOcOxoJt2OLoGYzWmojvR4w73lNX_ABwKyunWYhp92E0eoFK__2vD1kek-0io6-02qv=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Casey Robinson",
+   "s": 5,
+   "t": "Didn’t get to try the food, but everything looked good!  Loved the shop!!! They had the eclectic items and all of the categories! There are some really well priced items from a local man who does wood work.  Great vintage clothing! Knick knacks and what’s-its galore!  I loved all the handmade local artist options!  The lady working here is super friendly & she has a beautiful dog!  The bathroom was clean.  Just an all-around great, decorated atmosphere full of wonders!  This is an excellent place to buy gifts for people!"
+  },
+  {
+   "a": "Tami Stewart",
+   "s": 4,
+   "t": "Inside is like a convenience store with a few tables inside. You walk to the back to order. Wonderful young man took our order than brought it outside to where we were sitting on their front porch. The Ruben Sandwich was delicious but way to FATTY (please pull off the excessive fat, a little is fine). Pizza 🍕 is served after 4pm, would like to try that sometime 😋."
+  },
+  {
+   "a": "Dana Festa",
+   "s": 5,
+   "t": "Excellent food and service. Endearing country store atmosphere.  Friendly staff. Huge sandwiches. High recommend. Rueben was a bit too fatty but the turkey sandwich was awesome!"
+  },
+  {
+   "a": "April Wheeler",
+   "s": 4,
+   "t": "Ordered a pizza from there for the first time. Was yummy! I wish they’d been more than one pepperoni on each slice, but over all very good. Sweet and kind staff as always."
+  },
+  {
+   "a": "J Smith",
+   "s": 5,
+   "t": "New menu is wonderful! You can walk around the consignment shops and grocery area while your food is being cooked."
+  },
+  {
+   "a": "Naiomi Herrin",
+   "s": 5,
+   "t": "My husband and I stopped into for some breakfast sandwiches and they were SO good! We'd ordered livermush, egg, and cheese croissants, which were made fresh and were amazing! The staff was super friendly and we were able to purchase some of the items that were used on our croissants.  Definitely coming back here for breakfast in the future!"
+  },
+  {
+   "a": "Allen & Tonia Shelton",
+   "s": 5,
+   "t": "My husband and I tried out the cafe. The food was fresh great quality great portions(my sandwich actually made for two meals) staff was helpful friendly and great customer service. If you have not been here go visit soon."
+  },
+  {
+   "a": "Matthew Ballew",
+   "s": 4,
+   "t": "The food is great, but you'll pay for it..\nDon't get me wrong, I had contemplated trying the burger they kept sharing on Facebook (Which I later learned is an AI generated image, My image below is of the actual burger) and it was pretty good! But I was put off by the price. $17 for a Burger, a bag of chips, and a can drink.. Pricey.\nToo many other good options in old fort to spend that much.\nGreat people, hope they can get their pricing down to more realistic numbers."
+  }
+ ],
+ "score": 84
+}

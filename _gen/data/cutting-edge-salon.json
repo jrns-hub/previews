@@ -1,0 +1,70 @@
+{
+ "id": "FL080",
+ "name": "Cutting Edge Salon",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Beauty salon",
+ "addr": "5593 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "5593 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 651-9905",
+ "hours": "",
+ "rating": "4.6 (51)",
+ "desc": "",
+ "social": [
+  "http://www.facebook.com/we.r.cutting.edge",
+  "https://www.facebook.com/we.r.cutting.edge"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3qHQPZr-Cra-z4Db_wRjfAof_jhL-CIU-Nri9O1DycT5Qfa7IfINbSnNcYkWM1oBbP7pUiaLCTDVpnJ59XSrIO0j_LPDDpbJ_5lEvR-NLa4xY6VATGhVnPBG2s7fYDYWIKtk=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP9k2cGIOHcgBYDlrMrLvoObSgQDhZbX_wdtPgcvTLYSEmWHTRN9fjHt6jnfkImDyqvXjIgc29e4cXYM5RVi0RQZeFQ3SJq_e1w5i-Cwi3dtmvD_CVNAHucR37FfytWdZ6uOVA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPu8TSCvMg7apQD82yDbPdg2FDZRZhAP_LGpXybo4vXd9ncEqxR4i2PP1aamAZIjY_DAfVKKdk-PjPG0jGH62Av61N5jn4p5BSW0TKTeWAdM8b3pMankCD_Am8lY6cuYqPfMfCL=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOwxYsPvKtm1Hg9q9oH8F44Ds3et9urvybgHZdj1PfTxSDM83OeVdla6aih2h5Q2jG9CGGTqW9tck5LBax1jbwrHqVwU04KLnvfmqpIC9u_LnFhid9I9jX6vRFwDKxU8oWIDiZOOS3EGqcf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMtVpbFBAi0RD151X0zATO6bsINxDeMpkoRQAU0IKWRaRyxPQ3Ry-dTaxLMNmyJlwTM6T8gm8v5xj_eMLuOgiHymzEeWXFkoWY_vJhKFE8zxw6WhlDwdQ90uafs4hYcyGel8Dc-Xqqq-hqB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM-2tJhQftSDrZdr-r4or2O53R7ezJEBTp8faCPYShPw6BzEggCzIWWrVeO4UduXoZK9iMrPrxcurfKeZLlT4zYs5cAZFwGqLh-a9jf3LpTOMQ5EV0jqVu022xOU687urqu3KruUR8yqq0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMEtTh2sJuH0EWJNiTmw5umwBIkugr6kFgdzbf1YCMeNSVNFJZITTjEVGtgtxI1ILUvKOWZwmzCaRH-ibdqGKhMQXrnWr1gStQvLud3PcTuqhY9KgdXVltRUVEFsRGezAR5J-YaKaRRVuZj=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Keily Mejia",
+   "s": 5,
+   "t": "10/10! I got my hair done a month ago with another hairstylist & they ruined my hair!!! I called this place & they were educating me on why I kept getting knots on my hair & that it lacked protein. I left with healthy hair & a cut haircut! Already recommend to my neighborhood! Both ladies were the best! Will be back!!!"
+  },
+  {
+   "a": "Leeann Martin",
+   "s": 5,
+   "t": "Theresa at the Cutting Edge is wonderful. I talked, she listened, she talked, I listened, and then I got a great haircut. I went to the Cutting Edge because my boss goes there and she recommended Theresa. I think I finally found a regular stylist in the area! So far I only got a cut. Prices are very reasonable, so I will probably go back soon and get some highlights. Thank you, Theresa! See you again soon!"
+  },
+  {
+   "a": "Valerie Honeycutt",
+   "s": 5,
+   "t": "Sherri did an absolutely wonderful job of cutting my weird curl pattern, nice and short. Exactly what I needed! Relaxed atmosphere was a bonus. I'll definitely be going back."
+  },
+  {
+   "a": "Kayla Sutton",
+   "s": 5,
+   "t": "She fit me in as a walk-in and did a great job. She was super friendly and easy to talk to, plus she really listened to what I wanted and got it just right. Will be coming back!"
+  },
+  {
+   "a": "Love Living Moment 2 Moment (LLM2M)",
+   "s": 5,
+   "t": "Very kind!  Great stylists (Sherri & Theresa). Cool set up and artsy."
+  },
+  {
+   "a": "Gracie Benton",
+   "s": 1,
+   "t": "I just wanted to say how thankful I am that I find cutting edge and the the lady named ms. Teresa answered the phone where’s the most sweetest kindest loving lady I have ever met funny has a great personality and is the most sweetest I love how she did my hair just wanted to say thank you so very much miss Teresa did an amazing job thank sincerely Gracie Benton girls that have curly hair and is looking for color definitely go to Miss Teresa at cutting edge there is no greater place in this place"
+  },
+  {
+   "a": "Jordan Sisson",
+   "s": 5,
+   "t": "After going 10 months since my last hair appointment and being in dire need to re do my highlights and get a trim I found myself at Cutting Edge. I'm so glad I did! My hair looks great, and I spent the whole appointment laughing and talking with the owner while she did my hair. I will definitely be back for all of my hair needs!"
+  },
+  {
+   "a": "Jamie Henry",
+   "s": 5,
+   "t": "I have been going to Sherrie for a few years now and I wouldn’t go anywhere else. She is phenomenal with color and cuts. She is very flexible with scheduling and always tries her best to fit me in, she is also just a good person in general."
+  }
+ ],
+ "score": 72
+}

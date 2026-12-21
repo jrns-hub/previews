@@ -1,0 +1,67 @@
+{
+ "id": "CL003",
+ "name": "4 Queens Mexican Grill #2 Clyde",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "239 Paragon Pkwy #239, Clyde, NC 28721",
+ "street": "239 Paragon Pkwy #239",
+ "town": "Clyde",
+ "phone": "(828) 591-0641",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–10 PM; Sat 11 AM–10 PM; Sun 11 AM–9 PM",
+ "rating": "4.6 (119)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-_mFrCayYoAVrQ7erB10NF-5swm64rfg4ah5i0Hl1qtl8ZHzaRsiS1mQJFZ23sKsidm7kTgCjJI7wFrM5Oq_yDpxw8HIiDIvFLmK772d7Y0s5S65YpwPr0c2YB7vDVCsHliGgZ6_MEPxS=w4080",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNu4ry9v-GVvRNK9y6OzdzYGXZvKEU4EXTvMlrp2xrTbFM328Ous1BYVByGYdyfpELXvl2qBR6icj_pxxAJN1989dCYfOGVfkbThA0dhF05AB-QRXi-XjVNNOxiGdHqqyHNbA0bLstPvib8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOhKR7zkWI38yG4ltAh7OFbXUNQgm3u4HoH3Iav6ruk5yWq-AFwSn11BI9YN6C8PWvMX7Kpj9_lhgDNxZM41XjR5t-ppUittzzIe_b-HaonILYNlA5rl8hib3DoekwMBtA1q2KU4Z6xcTlB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMTU0mesLHaXxfHmDQTJhgjSxoM4_vTeWg5YX4mwvF8SBY6IdwVMhfCKAfku4K763NfdxCoOvV20tZZn1GOzQ-c6DMXbQiJeEBYtUo7K_ZHsZ5W5Wi0Yr76uFI49ydkPt3umt9UzqYmy_cH=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP7deP3wlYUJikK1aRQFAZfPnc9qFnrITeEnuu_CBFaYM_6u6kHUQuGI-6tAAhHFh0C9LiDoEpPjlxgsbrbLCuTI02Xel5GUvPXU0aZ8ZuEr89HC00l2F0QJd3q9Nw0oxKX47SCMOvae0I=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNoAEEfPeMK4lu6ST01yrMFlpqQS3LPiw872U3bcEY-SN6BYrIBPjV31OnLB2oe_6fgzW0zQlvp70epTixdW-ZykHrl8taotvPRgAK7rQ1t34dd_a3y5cCyfsJ_eGU_3YmuqsavEbJ3M_6j=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPDsa_F281zm7O8JyRpIKRJnjZqFs9lrwjh1MVdNHfZyBWzxCtBZCoCNHbmvd2AI_zjqLkyYcfkyvxNOmkwLlaFwIhZMi001gW9RzEiJs5eLuBk1kbMsYA9uvDJzuncnL1r3T55ZPsaZQFI=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Eddie Hendrickson",
+   "s": 5,
+   "t": "We stopped in for an early dinner around 4 an we were seated almost as soon as we arrived   Everyone was very friendly and polite.  Hips a salsa was brought to our table and we were able to place our order. The food was delicious and everything was perfect. The restaurant was clean and we enjoyed our time there. It will be one of our favorites going forward."
+  },
+  {
+   "a": "Alan Watford",
+   "s": 5,
+   "t": "Nice little place to eat. It was very clean, the staff was very friendly and the service was quick. Excellent food! Fresh and tasty, well prepared. Nice quiet atmosphere and comfortable booths. I look forward to going back."
+  },
+  {
+   "a": "Noelle Forastiere",
+   "s": 5,
+   "t": "Mexican/American menu...\nService was good nothing over the top\nFood was great the al pastor tacos were amazing! Beans yummy and rice was good. Very appealing to the eye and a great enviornment. If you haven't tried it I do recommend you do!"
+  },
+  {
+   "a": "Janice Grudecki",
+   "s": 5,
+   "t": "I have been to this restaurant a few times and have been very impressed. The food is fresh and flavorful with a diverse menu selection. The complimentary salsa has some kick to it and is not bland like many Mexican restaurants. The restaurant is also very clean, nice ambiance, and tastefully decorated, including the bathrooms. Service has been good everytime and the staff is very friendly. In my opinion, this is the best Mexican restaurant in Waynesville/Clyde. Nice job by the owners and management!"
+  },
+  {
+   "a": "I'm JC",
+   "s": 5,
+   "t": "We had a great experience at 4 Queens Mexican Grill. Our food was very good overall, but there was an issue with the meat in one of our dishes it had a strange metallic taste. We politely mentioned it to our server, and another staff member, possibly a manager, came over right away.\n\nWhat impressed us most was how they handled it. She was incredibly kind, listened to us, apologized, and immediately offered to replace the dish with whatever we wanted. No attitude, no excuses just genuine hospitality and a desire to make things right.\n\nRestaurants aren’t perfect, and things can happen. To me, what really shows the quality of a business is how they respond when something goes wrong. They made us feel completely comfortable speaking up and then took excellent care of us.\n\nWe left happy, appreciated, and very impressed with their customer service. Definitely a little hidden gem in Clyde, NC.\n\nFive stars for the food, the hospitality, and especially for knowing how to turn a small problem into a great experience. ⭐⭐⭐⭐⭐ We would absolutely come back!"
+  },
+  {
+   "a": "Cabin Fever",
+   "s": 5,
+   "t": "Very lovely decor,  comfortable tables and chairs.\nFood is absolutely FANTASTIC,  portions are filling.\nFast and Hot.\nBathroom was spotless."
+  },
+  {
+   "a": "James Schermerhorn",
+   "s": 5,
+   "t": "Sat down for a late lunch and got some chicken and steak quesadillas. Food came out in 5 minutes and was extremely flavorful with very big portions. Service was also great and the food is a great price for what you get. I would recommend this place to anyone."
+  },
+  {
+   "a": "Lolli",
+   "s": 5,
+   "t": "The food and everyone serving was great! Restrooms were clean.\nThanks for a great experience!"
+  }
+ ],
+ "score": 66
+}

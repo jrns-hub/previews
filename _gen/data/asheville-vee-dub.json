@@ -1,0 +1,67 @@
+{
+ "id": "FV032",
+ "name": "Asheville Vee Dub",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "15 Jeffery Ln, Fairview, NC 28730",
+ "street": "15 Jeffery Ln",
+ "town": "Fairview",
+ "phone": "(828) 628-3778",
+ "hours": "Mon 10 AM–5 PM; Tue 10 AM–5 PM; Wed 10 AM–5 PM; Thu 10 AM–5 PM; Fri 10 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.7 (16)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtJ93AEVeOu-Id7S80NZ_Ob8-e7EQuJoBNUequNF1qE8780yFtrKCSlT35ot2TEw08naJ7UymeIxThVVKQe4qzLhQuRiBot0ImgeJNXnLqT5lsibb9QibZKKl8wYS_dqpSh9-f=w1472",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP5IB5xn9LIjbuy3eWuGOTaKUyQ9wBqK_A-KtPyIPC5d6YwW9uUp2D5aKP_1aCGD3-8YncHApBGvEJuBYZHPhP4oLYyfRfnOtxcZRKIN9BZprH5IVdReZACMFY8x8i7tNBz4vH3=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNfD3dHEImZ2Gq5MMnxXyzpDJdbZrhc6GYd7crs2MwXSa92oyq_BYJjqSSKejn2u7Owp8jX6oQbBXvqa6QgdLol9nBPl8NAM3wwWucEcPNLPqhEK2kKGIll-dHeheM_He_Bc5Nc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP9VgNy_bey8n9G_3U2cv6FfvcqUks-OW9Bbifsn5jFWRRV51IKBwBauFK4W7P0z5rhzACKmrKbouFj-461CzTY4_MX8fEMdWvE0iTa4UHDEPHXKMxYFt63eYm3uXwLWM8wr19G_A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO228GUkLWjRU3KKfcFwU3Ai79802s4cLUwVLW4Ldiy3atZAz5jlGpfklO8AaH-R0ZCplPtmtY69iSuUs_sr5rrD1UfGbmEnpbPdzLJkS_M5O9m23b-07bNMO259R-ojXxLIfNQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNLhQiCpdTPzAHv0FvaQMjNYZEBP9eljneDN8eMRNlJTUvKyRBhBL73xzw_GtOXyJ_6VaWgkeijyNucBCl01eSpZqw2abz6Y9X6AXnqqZqKSTWxEityAhj4yYjsuaP_Erd7wVUyfA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOf4EN4fBz6mUjQrTBFnPqHLXZaPTGRZV9_Fpukj_YCPT46_AInC2_UXBGmk5866ztlUR7ASU6sA1hGydQbAgfkbX4dJZcShQ4mZ9ZoajL27yobolEI9wzh4eRWelUJmYyis2AY=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "The Idea Architect (The Idea Architect)",
+   "s": 5,
+   "t": "Art is created every day here! if you are looking for a dream VW or a classic restoration this is the place! Call Tom now! @theideaarchitect"
+  },
+  {
+   "a": "John Parmer",
+   "s": 5,
+   "t": "I was traveling in the area in my air-cooled VW and started having engine issues.  Chris was able to see me that day and prioritized me for the next 6 hours.  He completely fixed my issue - which was no minor task - and charged me a very reasonable amount.  Best VW service I've received in my 20 years of ownership."
+  },
+  {
+   "a": "Gary Wasserman",
+   "s": 5,
+   "t": "Service is top notch and the vintage cars are a blast to see."
+  },
+  {
+   "a": "Prestige HVAC",
+   "s": 1,
+   "t": "I waited until the anger subsided so I could give a review,I paid Tom a great deal of cash to redo the car, got trash instead, rust that he supposedly repaired instead just painted over it, complete trash in the paint. If you don't believe me,then come look at the car for yourself."
+  },
+  {
+   "a": "Thomas Cahill",
+   "s": 5,
+   "t": "Tom Marshall is one is the best VW  restoration mechanic. His work is flawless and superb......like fresh out of the factory!!!!"
+  },
+  {
+   "a": "Semia O",
+   "s": 5,
+   "t": "Love how Chris always takes care of my car!! The service is excellent, the work is excellent, the turn around time is excellent! I recommend them to everyone I know!!"
+  },
+  {
+   "a": "Paul Wescott",
+   "s": 5,
+   "t": "Love this place.  If you original beetle needs restoration,  this is the place."
+  },
+  {
+   "a": "Brett Whipple",
+   "s": 5,
+   "t": "Love this place my new favorite in Corolla"
+  }
+ ],
+ "score": 67
+}

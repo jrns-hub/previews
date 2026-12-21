@@ -1,0 +1,67 @@
+{
+ "id": "MO004",
+ "name": "El Maiz Mexican Food",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "414 Carbon City Rd, Morganton, NC 28655",
+ "street": "414 Carbon City Rd",
+ "town": "Morganton",
+ "phone": "(828) 475-6705",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–10 PM; Sat 11 AM–10 PM; Sun 11 AM–9 PM",
+ "rating": "4.7 (372)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg2PGlUvOatVWlMBdp3ckRIjbNAkIzOju0EmMAhunrjXE0UW-iLMjPv6S7G9d4kOY-hIN1UGc1BnLR82Jm5w2CdQMZT4ql0AQvMInNkZ36VboE2QFAoTGZIasaDwXUm4W3sCSrlSruOU88-=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM6Y1d7tBIEIqSIAvBgyoMSZd_3Sdr_Nd2ViPbjGf4quTM8sTmhJGsDGDQ_NCrWaiu9MTHkrgf_bSwCSRBUktAhzFU9f5cGVoao6J2ASe8us_bsMK6PYAtYIXt-wp1N0aihmAOzhjoErWyi=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPASUDfytVLHxZLANBqUA6P01muvkQxDF1-LyyzyLPwFRzCmIyyKhdK7w3gkMRECNShr6cDDZbvvURPEV4Zaa__fyu56dDNLTY9QJZQzfz0t1NsBxGXGtQItVTtiyL8QcbmcKOJVQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOMsfSdVIwdQvemnrdZWqSggp53oQn36U8-TrsUUzYCswmzacb13WQDW4Z_gw69TtxbLmBi2COi_d0d-5cP0bxUmoHrb0EPtdfYyrFL1JHHPvMymgeVCq82oYYHeoZYQXk3dbL6fw79biE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPOPDxmCdTb58BLUfIUUSMvQyJm8ckBq3tJqNldox6gkvVS1moPSmVH_FSYhNBDvFVos-3vKj6-pjZM363PaPKBmvZ3xPeoLnQVYImkeWcHUsrln6DIlpy8pRXVBlthh03jGh-63dg6LAVO=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN4Kr3Ie-QqfkZrXsOBfJARYstlGXsp8QW9WbDwPmk9dHM3hc-383tXa95zuqDZBbVgRnom3oTw3SsVmeonbdzdjxv2zmE9IO-Y8dwIdIztuaFibiVjqprnPGbG749bKLMpwHlAb-Q9iMo4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPh4nuuaYeLK9jHuHh_W8rzp8z0N6xyq-Ds8QKy60pLmi3rybbOwtGz5A2aARZOlnLMIRStGCPX-vL4Ks0u0X_YGjhdgxaSfoQfSwP05MQIeBheGkpCgZcmYD1FC_7say_5nnCQ_awY_Sqy=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Sound Mind Gaming Network",
+   "s": 5,
+   "t": "Absolute Perfection Every Single Time!\n\nI have been to El Maiz multiple times, and they never fail to impress. Every single visit starts with a warm, loving greeting from the wonderful lady at the front. The food is consistently phenomenal. My go-to is usually the beef tacos, and the Asada tacos with fresh cilantro and onions are incredible. But today, I tried the A.C.C. with grilled onions, and oh my goodness—it was a total chef's kiss! Absolutely perfect. Truly, this is the best Mexican food in the county!\n\nWhat sets this place completely apart, though, is the hospitality. On our visit today, our waitress was Maria, and she was an absolute superstar. She chatted with us like a lifelong friend, making us feel less like customers and more like part of the family.\n\nAmazing food, flawless customer service, and an unmatched vibe. El Maiz deserves every single one of these 5 stars!"
+  },
+  {
+   "a": "Nicole Kessler",
+   "s": 5,
+   "t": "Food was great, very hot and fresh. Meat was chopped very very small but this enabled an excellent char while still being juicy. Cheese dip was a little watery but still flavorful. Would definitely eat here again!"
+  },
+  {
+   "a": "Kathy H",
+   "s": 5,
+   "t": "Went here because the reviews were so good. It really is a great place. Huge portions, fast friendly service, and the prices are really good. I got the pollo loco and it was great!  Highly recommend this place!"
+  },
+  {
+   "a": "MjL",
+   "s": 5,
+   "t": "Well worth the 40-minute drive! The Cheese Steak Burrito, both beef and chicken versions, is delicious! The salsa from the salsa bar called \"special\" is the best! We prefer it over the one they bring to the table. We also enjoy their Queso (cheese dip) with chips! The refried beans and rice are tasty, too! Our waiter was attentive and friendly. This was our 2nd time eating here."
+  },
+  {
+   "a": "Joey Miller",
+   "s": 5,
+   "t": "Food was probably the best Mexican I have had.  Everything we had was amazing.  Will be back again for sure"
+  },
+  {
+   "a": "Duncan Addison",
+   "s": 5,
+   "t": "In my opinion this is the best Hispanic restaurant in Morgantown. The food is well prepared and service is always quick and efficient. I love the guacamole. Evey meal we have had there has been good. If I had any complaints it would be the use of cheese sauce over real cheese.  But all in all I find this to be an excellent restaurant"
+  },
+  {
+   "a": "Benny V",
+   "s": 5,
+   "t": "Came here before they renovated and changed their name and menu. The food was excellent before the changes and still is currently! Large portion sizes, fair and affordable prices, and super friendly staff! Love the homemade tortilla with no extra charge! Sauces are readily available in dining room too. Highly recommend, you won’t be disappointed!"
+  },
+  {
+   "a": "Chelsea Barrier",
+   "s": 5,
+   "t": "My favorite restaurant by far!  I am so glad that we found it!  We are treated like family every time we come in.  The staff is amazing! And the food will knock your socks off!\nThey always get my crazy orders correct and have no problem making things the way I like it.\nPerfect place to eat and relax after a long day!"
+  }
+ ],
+ "score": 66
+}

@@ -1,0 +1,70 @@
+{
+ "id": "CL004",
+ "name": "Sherrill's Pioneer Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "8363 Carolina Blvd, Clyde, NC 28721",
+ "street": "8363 Carolina Blvd",
+ "town": "Clyde",
+ "phone": "(828) 627-9880",
+ "hours": "Mon Closed; Tue 7 AM–3 PM; Wed 7 AM–3 PM; Thu 7 AM–3 PM; Fri 7 AM–3 PM; Sat 7 AM–3 PM; Sun Closed",
+ "rating": "4.6 (916)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/pages/category/American-Restaurant/Sherrills-Pioneer-Restaurant-121170601230175/",
+  "https://www.facebook.com/profile.php?id=121170601230175"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WimNfrdSgE2lV8DZMbSf1qowEP0bvdGf7pC_-GGaSTANyAyCabAoviTmJZV1pm9iG4qQHyRNtroHe6mgk1hc0KxKBlJuY6eQZTPIuKFdkve65kyeZR8a1BHJvwKOeIlOd9toWl5wg=w649",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP1V6j-P4Q9PHAALDCyB4I8ypYveod91lAqf-WChUje9nSlXFYKNHewDBBeSUAQDPyUc5FecMwj5lEWWa0G3q6OU3ke58wFWVUPHqR96DmRfaiVhfkNBrGKQfMQG8gi_zq9tXm-WQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNXgm52BcYsczYQYZ52zXXlNGL6TUQF_AwZVkME5YAFPJgNo8sl7OhIU9EJNzsLE9t14Wi2_4BNoiqPxg6Gr_HUZufnPivtA2sXaNTJxHYC76KF8U_zxVey6BZssr_1lbcnNskd1e7Myfg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN0LaIKrFrIT_HU6_NQraUH2pq_ihJ56taTRPCeWa1xhGusomfs3jINOc12xv8qrr6z1reSgIdbE1uhvY4yibplc7aLJqU4DP1Kq1bHmAG3oSOGVFwM0OhJ6rEpN2ThE2a_QLkjxs_-zcM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPz2OwDVb0K6Jg48PFQAHHOLfczr9NP0RgXXeZ4L3eLzCNE0fKZ3mwEnZbaKqOE7ThuvDCPQ1cnC4y2RiE_zKet3EVECIYkY08Ya93vojz_0JOm9c6Xj-LfRpIt-Jc_leD1-BrZ1lp6N-M=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOwI1dOVgGJkNenUd0QWcR5hZ9zZH-TenZMOF89shc0W-GE7T2JBUy1UjHxyPS-c4FgpjyZQaWbBW1d3mwJcNF7RT8hf0ZLAgp6ylh58WuB4moly4eVI0AHMdSNJ4-BWqpuN28BuwoH1x8k=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOTgJFeUIANE59ACSDvB8eLjgqXQrWkELC6JpbApJ0ZwNeqre8Pe5fwt21mlPmDSDbcokot5RaosyHc337Pn2j4FTVI8CU_rvARNu9ed_iyi5bni5N5UjCPgZ_Xl4yIWvwKU86v=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "wanda kelley",
+   "s": 5,
+   "t": "Such a nice stop off Hwy 40 in small town of Clyde.   Quick service and good prices.  Hometown diner filled with locals.  We loved the atmosphere.  Parking can get full.  We didn't get dessert, but they sounded great!"
+  },
+  {
+   "a": "DONNA TONEY",
+   "s": 5,
+   "t": "We swung by for a quick lunch. Awesome little place! Glad we found it!"
+  },
+  {
+   "a": "Madison Gales",
+   "s": 5,
+   "t": "Lovely little diner I've been going to since I was a kid that has great service, great food with a homey atmosphere. Great breakfast and lunch as well as a great place to take kiddos!"
+  },
+  {
+   "a": "Laura West",
+   "s": 5,
+   "t": "We enjoyed a wonderful and filling breakfast this morning. The service is incredible, the waitresses are so sweet and kind! Our food was hot, delicious, and was prepared quickly. I had more food on my plate than I expected! I highly recommend!"
+  },
+  {
+   "a": "P McGoye",
+   "s": 5,
+   "t": "Great little restaurant with great food. Service was great- the servers were super nice. Will definitely stop by again next time I am in this part of NC."
+  },
+  {
+   "a": "rose spivey",
+   "s": 2,
+   "t": "I literally could not eat what I had ordered. I asked for it to be removed from the table.  She did ask if I would like something else but at that point there was no way I could eat ANYTHING!\nThey did not offer to take anything off the check.\nMy other family members had fries they could not eat because they were soggy and tasted like old grease."
+  },
+  {
+   "a": "Laurie Cox",
+   "s": 5,
+   "t": "I had the veggie soup and it was amazing.  My mom had the turkey and dressing and it was amazing.  Worth the stop!  Not far off i40!!!"
+  },
+  {
+   "a": "Tina Mccray",
+   "s": 5,
+   "t": "A great breakfast the coffee was great. The service was awesome. Would recommend 100 percent."
+  }
+ ],
+ "score": 72
+}

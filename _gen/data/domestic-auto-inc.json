@@ -1,0 +1,70 @@
+{
+ "id": "CL034",
+ "name": "Domestic Auto Inc.",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "8149 Carolina Blvd, Clyde, NC 28721",
+ "street": "8149 Carolina Blvd",
+ "town": "Clyde",
+ "phone": "(828) 627-2707",
+ "hours": "Mon 8 AM–6 PM; Tue 8 AM–6 PM; Wed 8 AM–6 PM; Thu 8 AM–2 AM; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "4.3 (101)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/Domestic-Auto-Inc-585780861512572/",
+  "https://www.facebook.com/profile.php?id=585780861512572"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGjth3OMHB6ryavZap-FgrPDDKcXe4f5YqPt_WhoZaHLDrBeCgn2UQPYWwGWLlEH2bS70RS2vl4XRnDZymHtsiLzyvMMaBiCLaEIOFTWrp7z3G39R_xJy9KIkFlFsl0hF5K6dF=w1242",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPx33Vht8QPIaa9_Q9YT8BasTaSwZer_R8JcPizhoqjIacQB_xi7vzB3PWGEAD42j_S7yyXppjG2QZlYQvgn0XniLynmMvXISjtsPpZcm3TLoDXdN-ABssLYEHrLdR1hEDY-WNF=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOYZkZZkRI3EyAJnZTS_31v6d7zd_b4qW2vuG27dW58cgztwjD0DFBKOBkJhwJIN2ILo8DcyGD-KJdWM85wMwB4yk-4EmtKk1SKD3-ToqpeLeRW_PaIwPX5RTVTRuxkv4Gf3tH-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPjHgkPyr7Ea2YCb0xUHaexxCzZaYYlnN5C7cMPOxakTJN3kkbpaNRK3wET0ejrEEBwOtcMTgPYCQJTsg1t4RRZkbSpWj9VcSwkZxDy6XYGr9WXTHXfQ4Ulx_hLx2Q6YH0yqj5lBqL9WQot=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPcVTwLLaAQKRnM4ohSsMFEYpvJ1UXsYMCDsY7uENbdVf1J2kPqt53bVV49mtVQrCkueIuJrD4-w4u1_oBSgMqNOo5AT3ooQ7J0y5UG7ENCYKTAbhVhUQoa4fv1ekYKGYiIhrhG=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO6D3Cvd88vTHhnoTHamNdQd9O-OHQMDYZMT_HPEk-49MespKVOgzU-4w4Rd5TLm6eRzkLd2BXNO6jkjdURGRJh4PKIhHA4RcuSF0C7rQQrEGCOA5d8irykllKZsIHHvX-ute4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMkIW3WP-zaeEnnvFzz7oeggJs_P0FHiBuvo7kr4uwPSYpYgqf0fd0Hf0qOonfLi_MY0y9LVUSx-OiSkGdsKamYAulMHuIRvy5FwMdzV3tZXCXr9i9X9kP4pO49JEacyRqnAypo=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "The Gypsies",
+   "s": 5,
+   "t": "These fellas had my 2000 Jeep Wrangler for a couple of weeks. I took it in with a list of minor issues that needed to be repaired. They replaced the exterior door handles, interior locking mechanisms, repaired the heater/air conditioner, replaced fluid washer motor, reconnected the gearshift light, repaired the interior light, reconnected the spotlights/fog lights… there were so many things that needed attention since I purchased a previously owned Jeep.  The previous owner had even supplied some of the parts they used, which made me very happy.  I drove all the way down from Burnsville because I had heard this is a great garage! I truly believe their prices are reasonable. I will bring all of my vehicles down to these fellas for repairs in the future. Their service is excellent and they are very friendly.  All my questions were answered.  The garage is also located in a cute little town and the surrounding areas have shops of interest as well. Thank you, fellas! I’ll be back!!!!"
+  },
+  {
+   "a": "Whiskey",
+   "s": 5,
+   "t": "No BS or up selling to fix your car if you do not need it. Do make recommendations on fixes and what you can replace and time frame approximates. Very straight forward and to the point but polite."
+  },
+  {
+   "a": "Ken Higgins",
+   "s": 5,
+   "t": "Not often that you come across a business that actually earns your respect and repeat business!  A true 5 Star business that breaks the mold of auto repair businesses!  Your first impression is how clean, organized and prepared they are.  The job was (as described) and on time.  It’s a good feeling when you have an issue but you already know where it will be taken care of!  Pricing is reasonable and more than fair for the level of service!  A great find!  Big thanks to my local friends for the recommendation!"
+  },
+  {
+   "a": "C P",
+   "s": 5,
+   "t": "I recently moved here from Columbia, SC and had a situation with my car. I heard great things about this place, but having had terrible experiences with previous mechanics and experience in the service industry, I was a bit of a skeptic. However, I dropped my car off on Monday morning, received a quote by Monday afternoon, and a phone call to come pick up the car Tuesday. And it's actually fixed! Everyone here is super friendly and honest. Will definitely come back if/when I need to and will recommend this place to everyone I know!"
+  },
+  {
+   "a": "Nicole",
+   "s": 1,
+   "t": "If I could give them zero stars I would. The most unprofessional and uninformed auto place I’ve ever been to and I’ve been to some sketchy places. Paid over 1k earlier this year on a bunch of stuff that I didn’t need done at the time, could’ve waited. Then I go to get my oil change done somewhere else because they were horrible the first time and they apparently tightened my drain cap too tight. The place spent 15 minutes trying to get it off. Tells me to come and when I get here straight lies to my face and says “well going over mileage for the recommended oil change can cause it to tighten. The heat can cause it to tighten” and thinking I won’t google it I did and he’s a liar. Now I’m sitting waiting for them to “try” to get the cap off when I was gonna be done in 15 minutes at the other place and they don’t wanna claim responsibility for what they did. DO NOT EVER COME HERE if you want true honest good work."
+  },
+  {
+   "a": "Danielle",
+   "s": 1,
+   "t": "If I could rate the a zero I would. I dropped my 95 ranger off and just asked for a diagnostic test. I had recently changed my plugs,wires and coil pack and thought I may have gotten a couple wires wrong. When I made appointment I told them just lthe diagnostic test and then call me.  I physically saw it only take about 20 min so I went right in and said what do I owe you and the guy at the counter said it would be after 1 before he would have the paper work together. So by 3 I called back and he oh yeah your ready to go. When I got there expecting the $90 diagnostic fee he stated it was in fact the plug wires crossed and they fixed it. $219.14 , 1.5 hours labor! Really what a rip off. Guess they thought they could get one over on me because I'm a female! It was 2 wires crossed on a 6 cylinder... I will not be back and unless you have money to burn, you would trust them with your vehicle. Image 2 plug wires they claimed took an hour and half. What would a real mechanical problem cost in labor!"
+  },
+  {
+   "a": "Tammy Johnson",
+   "s": 5,
+   "t": "Excellent service. We highly recommend Domestic Auto for your vehicle repair. We have been doing business with Domestic Auto for many years. The staff is always very friendly, helpful, and knowledgeable."
+  },
+  {
+   "a": "Zolanda Burke",
+   "s": 5,
+   "t": "I recently had to take my car to get checked out and I was thinking that the issue going on with my vehicle was one thing when it was another. I would say that this team took very good care of me. They could have allowed me to think that it was in fact what I had suggested but, they checked the vehicle and provided me with thorough and honest answers. My issues were not as big as I assumed. This team fixed my car in an timely manner, had great customer service, went over things with me and most of all, they were very reasonable. Not once did I feel pressured, not once did I feel like I had to question the work or anything. I will definitely be having my vehicle maintained by this repair shop again. Thank you all for the excellent work that you did."
+  }
+ ],
+ "score": 64
+}

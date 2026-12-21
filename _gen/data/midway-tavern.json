@@ -1,0 +1,67 @@
+{
+ "id": "AR057",
+ "name": "Midway Tavern",
+ "kind": "business",
+ "group": "food",
+ "cat": "Bar",
+ "addr": "2634 Hendersonville Rd, Arden, NC 28704",
+ "street": "2634 Hendersonville Rd",
+ "town": "Arden",
+ "phone": "(828) 687-7530",
+ "hours": "Mon 1:00 – 10:00 PM; Tue 1:00 – 10:00 PM; Wed 1:00 – 10:00 PM; Thu 1:00 – 10:00 PM; Fri 1:00 PM – 2:00 AM; Sat 1:00 PM – 12:00 AM; Sun 1:00 – 8:00 PM",
+ "rating": "4.4 (172)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrTcy1qbzCYMw9JjS6VTXnwoXEgUtBwfmjawHzlXFiABI-xf5rCI1-5ttHKEsbZ2DH1UNwP8TTsJy7sZKCvrLS17WTRogToCY02u2ETXCLZj7FTNsOTxSP-pVtLlixzqG6HsI=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMhQYDIHY76Xlgm1-Lm-VuIV4EkwORzighGQQj5Gm7Cy9NaJzrbXUtOn54F_U_LORCFV3f2basHU8RQ6XE8R5rjlk4h7x4HVjVn1IrHGSItKnI-X2QRPlQQNmgnoppA3TUxxUg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPEU4lvfdW4WouBiC2OmC26KpsvdyDCO45KlncbCtKtF6H_oB9w71uaF7vvJUqlZ-HpTny8CQsdS2QEbr1TeEU2rTCu5-h1x5MwjOozY_42xAf5uE03kRcbDhsjBDC8G6EWhj2s=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPjTTxf2bhjqxHlP8SqsCFTJUR-EeRL1x8lgCThs_2hZz-a1ttu1oNyTe4n1r75jRP3vDATS8-IDWmCqS_utPbpWwcgxDt0A49nHL1KEtwq_3JVsFNNUm9tn_yvnEXpIDcbFcRC6A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNP9aD5f0cbMPW1tgcEV4v-NcFWgFLbgV2AUGSk5j33hDogpy8pUPHK7ufa8GaskCnkSddSwJtkWTLgBI0wNEsOIacTHGwnBZpgKWVCeqbYfZr-nj__XFFDHJw4VDjwbWKstWOmFVYoJC_9=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPtdcJ7KO2zy8dW4_sAw0AzWmRcLsZzl3daL8FGo-aMtKYTt9_GsecAiDtUNdlmlrHcfhsytdfX65jmQRmGOcNp_iF1OVO_z6ZmPMO2Z0VCB7tcsIo6h9kfec-mHvDeI-6Q3PM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMB-qS2_Uh_BIRrKWi1oBdtq6k_ekMnalgqh4g9GbBEpaQDgO_FneYnVLyXwzmn_TnVALEoZuR-3sxb9yaCKEAdEh18DWxmvpV00Swxep4CoHdOgeJdjqzBWd1k36JhESVSemHDUw=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mara Busuttil",
+   "s": 5,
+   "t": "Went in alone to a shady dive bar!!! Welcomed with open arms!  Great atmosphere, very Cheers like atmosphere, everyone knew everyone else.  I was a stranger, but was introduced to everyone.  Was shone around like a new friend!  Such a happy atmosphere, no politics allowed.. it's a safe space!!  Great prices, smoking allowed outside.  Great place."
+  },
+  {
+   "a": "Frank G",
+   "s": 5,
+   "t": "Great bar with good food and excellent beer prices."
+  },
+  {
+   "a": "Gustavo Henrique Borges de Oliveira",
+   "s": 5,
+   "t": "excellent place to have fun. great music and there is karaoke and lots of good food"
+  },
+  {
+   "a": "Sabrina Surrett",
+   "s": 5,
+   "t": "Small and quaint; clean and calm old school place, a house turned into a Tavern. The staff was friendly. We did not eat so cannot rate the food but what food was prepared smelled delicious, we had a soda from a can.\nWe were able to play pool without interruptions. The pool table is coin operated."
+  },
+  {
+   "a": "Consuelo Loftis",
+   "s": 5,
+   "t": "Great staff-owners.  Always an amazing Halloween party and cheap beer, pool, food!"
+  },
+  {
+   "a": "Tiffany Ellis",
+   "s": 5,
+   "t": "This place is on top of everything and if you like wings then you have to try theirs, and their fries are awesome as well. I love that it's not a huge place, so not a million people. They have dart boards and pool tables. My favorite part is the jukebox that you can control with an app on your phone. You can pick and pay for your songs all from your phone without getting up. Coolest thing ever!"
+  },
+  {
+   "a": "C Whit",
+   "s": 5,
+   "t": "Great people they have ice could beer Great snacks couple of bar pool tables nice place we will go back!!!"
+  },
+  {
+   "a": "Erik H",
+   "s": 5,
+   "t": "Very divey and they have my Yuengling on tap. You wouldn't like it..."
+  }
+ ],
+ "score": 70
+}

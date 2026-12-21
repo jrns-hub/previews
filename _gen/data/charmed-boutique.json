@@ -1,0 +1,53 @@
+{
+ "id": "A257",
+ "name": "Charmed Boutique",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Women's clothing store",
+ "addr": "46 Haywood St, Asheville, NC 28801",
+ "street": "46 Haywood St",
+ "town": "Asheville",
+ "phone": "(828) 255-2676",
+ "hours": "Mon 10 AM–7 PM; Tue 10 AM–7 PM; Wed 10 AM–7 PM; Sun 10 AM–6 PM",
+ "rating": "4.8 (54)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4IysjIgPOIDHW2qRFGzNM2CAUWz6nze4r9BZ5QHpXvs6B65tDhYmBId7AZErcR8sjrAxFlBSsqX6qRc37cAJf3Qq9X5aXhu0cJxgZveW_X3JO2wu5Akf0o245UoiwvNL7Q8vBYX4WkrM1a",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4flUc4KmRoGtq_EZzW61nSFsvdAPVSFJ_MOgMpDCoIGTr1decQ016EE2eVwOMjtrLpEXGjDfxsxV0ucHT756gUoMAB2KR6AWk3r8J2ZKSdRsHEZPI7hKRyK0Ulg4q4AE7aF2OWgsVQhUjH",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb497bFDR9IDQoANXtg1lZ7Ktp5U5IUUP5ZAvf0gkxNLPyL7gz3Q8etF0BpNHdf5hZDUNK17REL-Nap0FOOrydcqwS7w6zkHYeikezGqW26vmIzemq34rKOzSoXb4NNquxTwtt22",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4Sk9BLHfrv3_R7o_7815vtxrm7a2bcXcLxSpGD9shqWGPnj-_8igvUiI_v-9Gvu-T6lYuScIo5mgmey2IPspF3w_heA6xS-lYPQyUBENcoFRMOubKIxaNwMU5hyaXtQNFcRJ0uAURO1_Su",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4_W5cPCtwkQzbvA-rRN0gmH1ZCILcNh1DOsnQWczu6Wjzh0WqjU_b9EMkCgFBUNLXS7c2MsUS5PE4HtcJcBcO-UtUG_zi17GXmZX3OxFMxhunUa80dj_qymrjoJ9E5dYWGA6vy",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb72oHf8MrHKXThBUzRPADMUYHW8lEjPTIV4HFBuCfgi28I3bhmO73f1mbPFP_QB-63qkJsGHHFLJESP_3I5ZkkvYC0ohGOBYrOYsNhIxSDD695awQgBDBALwbQ2KPItCmLxIyzc",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6LHH_PdWWbItjmC-dC-h6b1KhOWJo8jlMNmkqPbUMZCSc1kGs9iByoeMRlm4DFB7_mCzDssOsTDk7C2LKmNyolPDcQZNZBn4kGiY35g9qyNl6CBExVdk064ieBf33n9qGRqf5A",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb72jjIhqTGLWnwdMDX52V-7lE3aOKDFVoBTveODO-7wkdCJxBTlFy1hioyKd3hIs75mF8HoLIUuUTiY_oD3LXwfAoS14BZQl2eaQKVRlXZvXc3SX9Y-7ffT7QscnslQVc1wJk_sGA"
+ ],
+ "reviews": [
+  {
+   "a": "Marnie Mitchell",
+   "s": 5,
+   "t": "This cute, downtown store is the perfect place to buy a unique gift for someone...or for yourself! They have a nice variety of creations by local artists, crafters and jewelers. The staff is always very nice and helpful."
+  },
+  {
+   "a": "Rick Barnhouse",
+   "s": 5,
+   "t": "Wonderful visit today and very sweet sales attendant. She was great. We got a cute little ring for the Mrs. and some of the Messner's Honey solid cologne. Lots of cute merchandise."
+  },
+  {
+   "a": "Julie Miller",
+   "s": 5,
+   "t": "We popped into this lovely shop on a whim (and to get out of a rainstorm). My daughters and I were delighted with the beautiful pieces they had available and purchased a few keepsakes from our visit to Asheville. Upon noticing a defect in one of the necklaces, I contacted the company and they graciously worked with me to resolve the issue, much to my appreciation. Such wonderful customer service! I will be bookmarking their website for future gift purchases."
+  },
+  {
+   "a": "Debbie Duvall",
+   "s": 5,
+   "t": "Loved this store. Such beautiful jewelry and many other items. Bought Seed & Sky earrings set. Hubby bought a neat journal\ncombo. Cousin bought a gift to take back to kitty sitter. The woman who waited on us so nice and enjoyed our chat about the area. Suggested a great place for lunch too. Love the little extras small shops do. Pretty tissue paper and wrap. It's on my list for next Ashville visit."
+  },
+  {
+   "a": "Amanda Cowing",
+   "s": 5,
+   "t": "We love this place. The oil blends are a must!"
+  }
+ ],
+ "score": 50
+}

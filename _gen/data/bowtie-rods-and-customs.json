@@ -1,0 +1,65 @@
+{
+ "id": "SW046",
+ "name": "Bowtie Rods & Customs",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "309 Park St, Swannanoa, NC 28778",
+ "street": "309 Park St",
+ "town": "Swannanoa",
+ "phone": "(828) 702-5050",
+ "hours": "Mon 8 AM–6 PM; Tue 8 AM–6 PM; Wed 8 AM–6 PM; Thu 8 AM–6 PM; Fri 8 AM–6 PM; Sat 8 AM–6 PM; Sun Closed",
+ "rating": "4.9 (35)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wji8aGQHXAl4bg_iF1REz4ov0WSlo3jWKHS-vnt8sL_eKY1oaswyYbcPu70HnqVt9ADiURJekh0VrwBotdYQcGVy1rkkslTGFbWDi-GMYWX3TOXP7_VDOYj4OO6CUgY3Y0HkHZYQw=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP1o_Cs4i94xTRRRNcQF7qnTR_b8Kn5CaTdUeH0zjVeYDIAO1AE-7hwap6O0zNFnzPiaEEy_FXbiWpAgJMffI5Iz-C4McFpQ2A94LqQ2VzBPRgSzOxy8RcCRRFEqvgabEenhVD-Qg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOKt0ZB2w_YU9D6whzMwGu_bbzq6HkKkiWE6ViYZwZGAAuwan36gzS5LrOLovFNUDjzRTqUPBSMLO9KyhMm6QmItYB4aKctHoGPQD7vKiC7bgZCIBqlSGd4VrKR23_DWFb52bwe=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOCAkgxa5THxqqYHZrkoJIn8HrLgTky4Z4Wb_ZVTcgWdy6IPGeT9v7kCYhLx0JpxLBoujGm5c7fPSvHvJjNAL-JjuOSLV1pY7uX2hZyIt13nco1X5f95wKJOyGyCfONcmNJoGN6=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPXNH0K4LjkXOHWzXZmj4vRRRoJHa0pgmy43I7UJZOyaEEr_dNP83z-62WLUMJ7otpRr2Rhv9fcW-DbCmSNpjV5Yg7oLkBrPn7JOv-iTYZZlaoeWLfMkTeQg661ULbIkKJ8zM6h=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jeremy Salyers",
+   "s": 5,
+   "t": "Mike and Stewart both have a vast realm of expertise from modern to classic cars! Great folks with big hearts and reliable work."
+  },
+  {
+   "a": "Elaine Singletary",
+   "s": 5,
+   "t": "Tops for service,workmanship,and efficiency. STEWART,OWNER Shows interest in HIS WORK AND I am completely pleased...I hope I don't need him alot,but recommend him highly"
+  },
+  {
+   "a": "Quentin Shaw",
+   "s": 5,
+   "t": "These people are highly skilled and take pride in their work  also very reasonable price, I am definitely, going back to them if I need more bodywork!"
+  },
+  {
+   "a": "Keith Richardson",
+   "s": 1,
+   "t": "By far the worst customer service I have ever had to deal with!! I've called, texted, and stopped by the shop multiple times over months and I still can't get a yes or no if a few easy repairs are fixed!! Hire a secretary or someone who answers their phone!!!"
+  },
+  {
+   "a": "daniel edney",
+   "s": 5,
+   "t": "A wonderful experience I was able to have my great-great-grandfathers farm tractor brought back to life a piece of him with it thank you bow tie"
+  },
+  {
+   "a": "Tim Stamper",
+   "s": 5,
+   "t": "Very plight and helpful enjoyed the conversation, offer help anytime we need it just give him a call"
+  },
+  {
+   "a": "Nikia Meadows",
+   "s": 5,
+   "t": "I had an urgent problem my heat stopped working and Mike wheeler fixed it today within hours this is my new go to spot for car repairs"
+  },
+  {
+   "a": "Jada Rentas",
+   "s": 5,
+   "t": "Love this place. I use them for my personal and business vehicles."
+  }
+ ],
+ "score": 66
+}

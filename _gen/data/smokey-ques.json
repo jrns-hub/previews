@@ -1,0 +1,70 @@
+{
+ "id": "MR037",
+ "name": "Smokey Que's",
+ "kind": "business",
+ "group": "food",
+ "cat": "Barbecue restaurant",
+ "addr": "1700 N Main St, Marion, NC 28752",
+ "street": "1700 N Main St",
+ "town": "Marion",
+ "phone": "(828) 652-9800",
+ "hours": "Mon Closed; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu Closed; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "4.6 (1172)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/p/Smokey-Ques-100063675755767/",
+  "https://www.facebook.com/profile.php?id=100063675755767"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgf5YtHWL8j_nXEOmcMrerrUAJONTWS9qd4eJXCW4Kd1OO_vNjQCyx0JeoY-joQLGEH759Eq6REc_6wTDrE2qvGIUyhrXLQ5MBojlQOcmXMnzIU1HeuCFn_rkOO9PZLQwJwni60VA=w2910",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM9lXYqDNDKk5oX0WY3-e5B13myfEKmb8Nf-CUmV_-DZkcevcuLri8RNkNrMnKt8ATko-F6SP5NygEZYFkJ_QADC63iOuUVTV3t1E1yjGdBawM7I6dcPAcQ8CEqT-2KKfWVDImBbA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM5uD40sIa7f0-kSKA3UhYi_6j_QPx1oXN158TqCABXJH7rt84WPYsHsAGmHlK4kxHGqc4JWvrCjogb-CpRrMXFLko2-Wm0_5e9Vww4-N7ROdtx9LkWp_uHcmED_LqzuHeZe5QNGHADdYfd=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM5dBnydb7j8QlSZvbZwksAoAWaPNcF02L_cTlt6MqFNeOHfEeNdSHzLc0-N60NG2MToCOYzrjzP5bBYC111XGjgW6KeWJ_dr3509jp-3-rra1Ei1b-MJrisW7cKoj0oehhoKK-7VRyH4w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNuUhzQ5Y0g8dC3rqSY35rP4-55ZF7IuRND6rXEqK7SnrZF2xSUqiGKEwDWtvLQlOg42cvI4buUUfFy7TblWVn-yl5-m-DzlZMdyeR_5HjG36T2DImYuwhbN05fJK8WtoSetjhFHjBR4FUp=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMHV6P1qxdA1qgF3XCX2xt6vZtWA2J-so1pRqYeCaVBapdL_b7E7zLI3cxCgc2Iwd-QTiQm6WSvuWf0W7HGEXhpxwVGfaWJW4BvpL9dC2jdstIkp2DqvrsyJZrnyVh9vgdVzcI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNRieusqx-9EuZ_IWHcYBLQy0JiRGiaKUPGqwTWHJ8G39C3VC4HU82497ZEVuzFl_G9L6KBXp6wgob_VbdDcujcBVIK2RHotRqFcDSl_CI4u9XUnB_vcjxweXUI-Fif-zNtseSXtPECUwkI=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "David Theriot",
+   "s": 5,
+   "t": "Great BBQ restaurant in Marion! My wife and I are spending a few days in the area and enjoying the cuisine in town. Smokey Que’s hit the sweet spot, delicious BBQ. They tempted me in with the pork ribs. They claimed “fall of the bone and melt in your mouth”! Guess they weren’t lying, because that is EXACTLY what happened! Also had their bbq beans and collards which were at the same quality level. Their Lexington bbq sauce went well with the ribs. My wife enjoyed the spicy chicken thighs over grits. Lastly, they served some really good hush puppies as an appetizer and they were also excellent! Give them a try, your tummy will thank you! Ask for Little Alyssa, great service!"
+  },
+  {
+   "a": "Timothy Williams",
+   "s": 5,
+   "t": "Very good food! Smoked meats were not “over smoked.” Brisket and ribs were the best. My wife said it was the best fried catfish she had ever eaten, and she eats it many times! Hush puppies were excellent, light and flavorful. Service was great, but don’t go for the atmosphere."
+  },
+  {
+   "a": "Ralph Patterson",
+   "s": 5,
+   "t": "You're Invited the small mountain town of Marion  - there's a large smoking gun next to the highway and the most marvelous smell of pork barbeque.   This is backwoods mountain barbeque,  cooked over Applichia hardwood.   This is a rare find.   If you don't stop you will simply miss out.   I drove 2 hours for a second visit.  What do think?  You have less than 8 years to find out."
+  },
+  {
+   "a": "Emily Mastin",
+   "s": 5,
+   "t": "As a celiac, this is hands down my absolute go-to restaurant in McDowell. They have a gluten free menu, which so many places don’t even bother having, they will answer any questions you have regarding ingredients, and from my experience they have always been super careful with preparation. I consider Smokey Que’s to be my “safe place” when it comes to dining out, and that says a LOT. The food is always delicious, I could dive into a pool of their potato salad and die a happy woman. The staff is super friendly, Caleb takes the time to walk around and talk to patrons, the entire atmosphere is welcoming and warm. And the tube dudes are a delight to see when driving by! Five stars for McDowell's best!"
+  },
+  {
+   "a": "Sean Hogan",
+   "s": 5,
+   "t": "Came here last week with my wife, we loved it!  The food here is phenomenal!  We loved the BBQ Cheese Fries the most hands down!  Their ribs are mind blowing awesome!!!  The owner is really nice, he walks around and talks to everyone making sure his customers are happy, he is very informative, and is very passionate about his BBQ!  We will definitely be back next time we are in Marion!  We highly recommend this place, especially if it's you in Marion the first time looking for a great place to eat!"
+  },
+  {
+   "a": "Joe Eisenhauer",
+   "s": 5,
+   "t": "Everything we go eat here, the food is always awesome and the portions are big. I love their pulled pork smothered in their bbq sauce along with the potatoes salad and collared greens. We never have to wait to long to wat either. The owners are friendly and ways willing to say hi. If you're looking for bbq, I would definitely recommend stopping here."
+  },
+  {
+   "a": "Jeng Xiong",
+   "s": 5,
+   "t": "Do remember to smile and say your welcome. My 1st time ordering there and I got mines Togo. Many times I say, \"Thank you\"  no smile from 3 ppl I spoke to. Cheer up, yall are doing great there.\n\nFoods are delicious"
+  },
+  {
+   "a": "Joey Miller",
+   "s": 5,
+   "t": "Fantastic food.  The flavors were amazing and the staff were just as good.  Our waitress was very friendly and knowledgeable about the menu and made sure our drinks were topped off and food was good.  The owner or manager also checked on us as well.  The price for what you get was surprisingly good for the amount you get.  The building is a little outdated but who cares? The food is what matters.  Will be back again"
+  }
+ ],
+ "score": 80
+}

@@ -1,0 +1,69 @@
+{
+ "id": "HV027",
+ "name": "Taqueria el amigo #2",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "5829 asheville hwy fletcher, Hendersonville, NC 28791",
+ "street": "5829 asheville hwy fletcher",
+ "town": "Hendersonville",
+ "phone": "(828) 702-6934",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–8 PM",
+ "rating": "4.5 (22)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/share/1GqrESe4Eh/"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIXwNWw_4XEni1ifQhTK5OBEfwflJLX6PDQ3xCB_Ik1-8ioiEfEf7Kb7a-Mo1q9W3aVoH33AraiuVrnwSzkLJjj-J0a_lrjAgNihDm4IrSbKqkIMCEsbv2kYB_QOxR23MRHYOf=w1242",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO87690_H7IMjcGNe6cduN6Ot5jdwQzjReO4GcOtGx55-KCyiyoF_eBY291FJaS6VkZtrjxfCAZSD6wtC7cHsU3_x_1G37bb7kHgLNi_thbm89h9_e6DZ70vb1TY7GZ0oYs8vhL=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM1Nby0Cyb30SHPUFs_8x9bAoO2S7IXdTzUF7OqAi3iM0ug9TMu0gyyiB35OnEFndMdEDRd5idiN9J3S52_6c7ZQr9JXP2RE6vPHPPWiRKWj493v3qEQnG2Na3c7XOcCKSUNhkO9QggmGo_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNk4lnd6cTA9a1wNYEx-frMd0phgeZS4ZZdoSqmVbndN0xD9Dk5p5Zof5JZl1ZYZe71G1C3vkPYXTgguO1wnsadN_93tOsNkf31-rcEUNUchPCUC9tXquy-nPix5bxpfmIQRxhg6KEewEo1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPT_bAeHBAF3gcWQAIfITLSkD22KtUUdlc-kuruSZA2BIB26-yLphs3CS_PjiPKkjGmWDh-tzGprjZWODeS5Rjls7HIc9r6dVyk6e8YRiybMtQVwEKyTilDh_TCRhHqCb2hCbPTVQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM6-SLw07zq_JfLQTF394pInQPSbnKbxfbuU5p230q2mIWcrHWA-MM3DAx3jzb9WxwIm9LjxTzwCZfAYVLHY1gQBDmGK1R0C8SHkErj6As8eAUEMz7GQS8niM8UZIXtKwxXEP8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPB5Ebf-9Ad79SnIXtVbIDdxbzCf3XvrH0X84zTMM5W3YuKCgXpB-kijZ1dh84eDyljdHw_VKFyJoBmaIRpMnKpPGVhG-avBv32N4NLr1FS_8Fbo_MTjzCq9Fn7Nvd8jX4sHNRkgw=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Yonas W",
+   "s": 5,
+   "t": "Great Mexican spot. I had the Cali-Style Burrito, 10/10 - wish I had more room for another one! Cash, or mobile pay only, no credit cards taken."
+  },
+  {
+   "a": "soliana yitbarek",
+   "s": 5,
+   "t": "Had some really nice shrimp and beef tacos here, well seasoned, no notes! The service was great and we got our food relatively quickly too!"
+  },
+  {
+   "a": "Luke Thompson",
+   "s": 5,
+   "t": "The best Mexican food I've had in western north carolina by far. Service was amazing. Have been looking for quality Mexican food since I moved here and this is by far and away the best any bad reviews are from people with bad taste or karen's there's no other explanation. 1000/5 stars\nWe got 3 asada tacos, and the choripollo with chocolate chorizos for desert!!"
+  },
+  {
+   "a": "John Whorrall",
+   "s": 5,
+   "t": "Cali burrito! 💥 I travel all around the USA and this was excellent!!\nCome get you some."
+  },
+  {
+   "a": "dillon Eisenhauer",
+   "s": 5,
+   "t": "ATTENTION TRUCKERS!!! Right next to mountain energy truck stop! Plenty of parking! This place was spot on. Had the Al pastor burrito and carne asada gordita. $19 with a $1 tip. $20 for more than enough food to eat. Hard to say that about any place other than taco trucks nowadays. And that's besides taco trucks having the best food known to mankind."
+  },
+  {
+   "a": "Victoria Karpova",
+   "s": 5,
+   "t": "The food is 10/10!!! So fresh, big tacos, so tasty. Best in the area!"
+  },
+  {
+   "a": "Daniel Harrelson",
+   "s": 5,
+   "t": "As an upstate South Carolina native American I love some spice in my food. This was authentic Mexican and not the usual Tex-Mex that you find in the area. The food was delicious in the price was amazing. Would definitely recommend eating here if you like picante food. 🔥🔥🥵"
+  },
+  {
+   "a": "Wayne Vega",
+   "s": 1,
+   "t": "For me I didn’t like the food here it had no flavor\nI got pastor and pastor and the corn tortillas were not good either"
+  }
+ ],
+ "score": 69
+}

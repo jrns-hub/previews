@@ -1,0 +1,67 @@
+{
+ "id": "FL042",
+ "name": "Shinsen Express",
+ "kind": "business",
+ "group": "food",
+ "cat": "Japanese restaurant",
+ "addr": "5601 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "5601 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 651-8888",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu Closed; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "4.4 (328)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjt4pRgaSq5EvQQPp_6OI-YPK-xEpfuiCizwASW-HVOw_3M_ss-OlUt5iaVP-vFfuimG_d_iTdrJXEWzIqRXPmcXYAEu2OIA-a7nn6t2O35RkpjzgM7EyLMHsHXH6uY-Kma8fLV=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOc9NPaB7qjpMZ2nBb1sVNQ9UmPb-P1CPYsZ4A_z6dizk8ZVM0SiwLdyT7_uPZbKqMOtZZru-FS9OM_fGevy2QM3a37OdjDcl65cu9gbXNzl0mTmjSpWvlDHbeng6vLwybSY0xK=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMGL7iHwD17kGNxNQjAcxDWiNtoUQYswn6hrygixHgdav3hdSuJnu8jYzEGji0u3WRQoay6vyPLAMAY2LS877OT7A2uK7PPGFw-0I0CAEmySpWV2Eb7h1TYMw-SYM6FHfUc3kxu=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5ZEEmbsVIX_rd9zSsRJyd163wzao0rKwZL1a3TKJjKv8NN4RbCEccytIRhwu3K3ObGZKqd70dCYK89sBvQB2MMJ6oT0TyqcnhC1EZprQo-BtpJp6NDyOvxZr0ufMWbjj5iiJOc5qAuzN3Xt5_BaQk8KJDFykoaf1RzbBs0IRK2yY6CoGr1myaTv6g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPHM6LaZoomFr-tLJdlm9w3F2Uhgb8IOToaM-dL6do5iNZm-b5Iaq8F-ugWEk7L1NksYA4HalFnpAh_jHk4zvKNrBvQcWFFc83pNh2oe7yFeIgDSxXVFCposbTvYF99c_f2ii7BN-WnMLfN=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5a-CP7CxjzJ4gdRqQod8uAttdzypK8IEgcLEkrwF6X6ztN5GmtN6H5O8wzrdUCdHBqO3MpVbhSQah9N7jw70AfOTt2AgNMkR8arbUitU_P0pmwVup9XedIR1tr4uKqL3zaejkK2Enhz7p97PyfjJ1P_ywR0sVHF-BovQ81la1dgmB-M12lCTRs=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5bofYPwpVGbsxIvzaUbyyKXH2rqTMpBYZACJqZi6J9vfGz76r8Uo-L156aPqVUxkTGjZCOu0j99Jzr-dWTO2llDSDUV_wevn5-D7MyIsc-gJsZM7nLpHRqX5RK2AoqDU_xRL96tG3zowvnqLucGi8xd7Aeb8rc6hcj63EHbALPJYTcxKpesieS1=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Amanda Davidson",
+   "s": 2,
+   "t": "I ordered delivery and was honestly pretty disappointed with what I received. I got the sesame chicken, but the pieces were so small and overly fried that it was hard to even tell I was eating chicken. The oil also tasted like it may have been old, which definitely didn’t help. Maybe I just ordered the wrong dish, because I’ve heard a lot of good things about this place. Unfortunately, my first experience was underwhelming."
+  },
+  {
+   "a": "Jeff Sheaves",
+   "s": 5,
+   "t": "Great family it’s been a bit since I been since I don’t work out that way. Even owner remember me . Said were you been. But that day was a good day they had my spider rolls which are my favorite. Food always good service is on point it a small hole in the wall place that serves amazing food and for a good price. It give those fancy places a run for it’s money. For the amount of of food I get there compared to fancy place I be paying way less for the same quality if not better."
+  },
+  {
+   "a": "Ashley Justice",
+   "s": 5,
+   "t": "Best Japanese I’ve had around the area! Steak was juicy and tender not chewy at all. Orange chicken Ken was crunchy and delicious. Prices are great too. The only thing is the portion size is on the smaller side."
+  },
+  {
+   "a": "May Blossoms",
+   "s": 4,
+   "t": "Small parking lot outside but we were easily able to find a spot. The tables could have been cleaner. I did see them clean them up after we sat down at one. I agree that it is more of a takeout place. There are vegetarian options available. I enjoyed the edamame and tofu plate that I ordered. Prices are reasonable as well."
+  },
+  {
+   "a": "Micah",
+   "s": 5,
+   "t": "We chose this place for lunch for our office team. The menu was versatile and the pickup was pretty easy. The team gave us PLENTY of utensils and lots of soy sauce. The food tasted good and the portion size was very generous. If you are trying to find this place, it’s over by the subway and Asian market in Fletcher. They do have tables inside if you want to eat there. Habachi is also good there, but be sure to check your items before rolling out as we have sometimes had trouble not getting exactly what we thought, but it may have been our fault. Overall good place for sure!\n\nIt also had a 97.5 health rating as well which is always comforting."
+  },
+  {
+   "a": "Lauren King",
+   "s": 4,
+   "t": "Not the nicest looking place, so I  was not expecting much. Was pleasantly surprised! We got the chicken Teriyaki and the vegetable crunchy dragon roll.  Both were so good and looked good too.  I'm not a big fan of fish so I've been trying to find a good place that has yummy vegetarian sushi and I definitely found it! Also good pricing, for the amount of food you get"
+  },
+  {
+   "a": "Katie Carpenter",
+   "s": 4,
+   "t": "Easy online ordering available.  The rolls were large and very delicious.  The building and interior leave a lot to be desired so I highly recommend ordering out vs. dining in. It was a perfect place to grab food after a long day of work and work travel."
+  },
+  {
+   "a": "Oliver Chuo",
+   "s": 5,
+   "t": "This is a very simple and small restaurant. Not for a marriage anniversary celebration or something similar, but the food is great. We tried many sauces and dishes and all of them were equally good. Ask the roll, the teriyaki or the hibachi. They are all great.\nTotally worth the price paid."
+  }
+ ],
+ "score": 70
+}

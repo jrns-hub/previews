@@ -1,0 +1,67 @@
+{
+ "id": "AR018",
+ "name": "Taqueria zury",
+ "kind": "business",
+ "group": "food",
+ "cat": "Fast food restaurant",
+ "addr": "2292 Hendersonville Rd, Arden, NC 28704",
+ "street": "2292 Hendersonville Rd",
+ "town": "Arden",
+ "phone": "(828) 242-0534",
+ "hours": "Mon 11:00 AM – 9:00 PM; Tue Closed; Wed 11:00 AM – 9:00 PM; Thu 11:00 AM – 9:00 PM; Fri 11:00 AM – 10:00 PM; Sat 11:00 AM – 10:00 PM; Sun 11:00 AM – 9:00 PM",
+ "rating": "4.9 (34)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1raZKaVu6YjFtpCJ3vGOZma-1KinnF_7KazVaxSknxSraqGuRK8GQjKc5KDQjE1i8jj_K8mSNT8HpXpBff45CuHnqn1zf1ZTpThvWp38s2aBr4rfu0BgU-DcXtKfkTj1ZFgTs=w720",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPoZBHKsXo1KxTnTbporGDBMEGaOYcP-pGj6iRBTxMk3CySfBLEuBR2IJaveAbQXN9L2bvhvtSp-dlrjDjq3iXh5X3SNYD3rKL4Rnx5nYsTKELKFZM_3glQ4zwnuzAKwG2_aFL8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMfY-tXSg6otDkvBEm7RLp1OhHeqV7G0op6GTi3IBrfX4e6cYAXPKVlzIcVPWJUbWXI70GicuR0Zj-26Pwf0VGxg1dJu9YvappGjnrDDNp5eFLlJy1BMElqhNpj5Ls6IWkssXERtQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNNn5fa72Cv-w8-uiKdADc_OWEgvlDWdGZVjcL0SZN84MmPfbYSsVRAlqTSsDG3sBXhkZBYr_2coPSRXJeCnx7HQfDe0m0_iAtEhLBrOwyQWgdHu-fNA39UIHu7S0Bh4-wGKiNf7jSbITMj=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM__f11FoyO6WWW8a1VNESgIWnDoFNEe0x8IXpegzSN4VrNNF20EbrbEXvgFayd3u6Ha11gQPoa3bH38JmvBmcIL6mG5Di5auRe8u_mOoPn2Fj5cqmYVs4TT3NAlXbq9m7jViA-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMWvpmxQoxXqLsSAoQfL089p_L6Tr4x3jXaF0a7i_02M1Nz9Wfi9U72P4MA6zp7WCY3-JzOxMi8ftT3AlwxF_njDnkciGDMDFg4ZeT3nV-E5OfYR3JVPSJN4F_4bZSfxUJBmOk=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMmEfR-F7l8mlj-078JAXJn17yjfo0-WnWywLMw62yBry9-4IGcdz9p3iQHiqqEksnOSeM5E6395CJgYNUcTN0Jt0SDy0GkRqiU9zN5P7gD2c9nzxui4q13rS9U2E-eXvL_KwWb=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Millard Ellingsworth",
+   "s": 5,
+   "t": "I'm inclined to have good feelings about a food truck taco and great experiences like this one keep the streak alive.\n\nThe TWO tacos in the picture, packaged to go (well, duh, it's a food truck), included an Asada and Pastor, a different container of what tastes like homemade sauce FOR EACH one, plus some cucumber slices and cooked onion and fresh cilantro. AND THE TORTILLAS ARE HOMEMADE!\n\nFor $6. Not each, for both. I would love them just as much at twice the price. And don't be mad when they raise the price.\n\nThe large horchata I got from the truck next door was good, but $5."
+  },
+  {
+   "a": "Anna Yuspov",
+   "s": 5,
+   "t": "The most delicious quesadilla I tasted . And I had lots of authentic yummy quesadillas.I like how they make the queso cripsy like it would be in a birria taco. The portions are great. I usually eat half of the quesadilla and leave the other half for later because theres a lot of meat :)Also love the tacos too, so juicy. They gave me plenty of sauces. The lady is also always smiling and sweet. Try the melon juice its delicious and refreshing 😋"
+  },
+  {
+   "a": "Michael Tancredi",
+   "s": 5,
+   "t": "Extremely tasty and thoughtfully prepared. We ordered tacos and a burrito. Tortilla was very good. Salsas were excellent. Burrito was especially excellent.\n\nWe also got the esquites from the truck next door which were good and look forward to trying more.\n\nEverything was fast and clean. I recommend"
+  },
+  {
+   "a": "Rachel Friend",
+   "s": 5,
+   "t": "Best pastor tacos in town! On house made tortillas! Yum!!"
+  },
+  {
+   "a": "David",
+   "s": 5,
+   "t": "If you want authentic tacos and Mexican food made the way it should be.You've got to go here.Everybody is amazing and you feel like family. Everything on the menu is incredible.You can't go wrong!!!!!"
+  },
+  {
+   "a": "Andy Toms",
+   "s": 5,
+   "t": "Incredible burrito!"
+  },
+  {
+   "a": "Matthew Bryan",
+   "s": 5,
+   "t": "Great food, fresh tortillas, delicious salsa, friendly people"
+  },
+  {
+   "a": "Shawn Day",
+   "s": 5,
+   "t": "Fresh authentic homemade Mexican food at its best!!"
+  }
+ ],
+ "score": 66
+}

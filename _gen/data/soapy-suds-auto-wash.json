@@ -1,0 +1,38 @@
+{
+ "id": "B122",
+ "name": "Soapy Suds Auto Wash",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car wash",
+ "addr": "2050 Rutherford Rd, Marion, NC 28752",
+ "street": "2050 Rutherford Rd",
+ "town": "Marion",
+ "phone": "(828) 652-3767",
+ "hours": "Mon Open 24 hours; Tue Open 24 hours; Wed Open 24 hours; Thu Open 24 hours; Fri Open 24 hours; Sat Open 24 hours; Sun Open 24 hours",
+ "rating": "3.4 (181)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb56gPPltqFtmdwY6KK58jQklb5-vP3gvzU0KV5ooIuRxP860OciPXFvouSbbldjE9l4VPsEocWwigGOBpg9Pgq196KOa_1n_4uuiBIm5DyU3mDmyKsS_DVVgiVfRkfkfP14N2M",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4LwOhZqXkjUd9B_-w_d87BarF8CCVDaTtN2W6pzuO2Eed9gFkbzu4QzyTVmhHM8coQKbOA_WhvUL2meY281YYf1gB8WxXrNXcIsZZpTP9J-YphLMZHzOtA6XkRlzW5m7sAvnPl",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6LBUGGmfztE4OmbWiEBFhluqE2iCm0iD-9dpISeMml3-xJ_RZPBf9SARqXMD5qF7m-kRBTt90vARAcgOwSHsXJp2Lpf5N7kUiECv-q26PZObnFHqn_3Qju4MMbDbJaTQ6TNeqquQ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6t-pcrFlDKQSC1BuJRP-T4Avh4n7QL65QEJ5c9QWcgXdMG2ldMCm1UNsePkH8dQxatlixYBE0o6tIMC6A0iZFCNLua6275Gge2U86wZ29iGceOI1iYyc2Q5SMCTmxXBUZHjCQ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5wey6iu8bntdA9P-r9dkvnWVvqo6Ce1HTVHc30lTshs1n0zgmfJVLbjejKfT4g2GywzX5cYg0Hf0WQn5Lrs0POIu7Drp4a-JCvd0RFENZNGq1CgGnBu3KWJ7SsGTccoM57Y_EYXA",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5A4_0vqas_hLoYxwVwxqnf777os9Ki75fmCSkRKzFTiaGKufx7UtCbP5SppvxOjWZnOQVTeZYdj5VjjoSbWhwi-xOyKeJzIxmUq72WuNyX8UI_e23ivfvepFANTPmAMX-1dNkcNw",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6-JCqC-6Zz-T71tvlN9eYTEPlK5MHSgL_B-xUJj6PT341ohEp-otgoN-HTKkcnUX6QI17vb4ochVVC9klFsiFk1V7QDSkupr513WhSahIrMmIAjzLBLAli2exnOCtD-ycOC1VR",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4J-X1AT_BerIbPr8WtzH3VkiP3SyhoJfhRbXN9MuhA3Og_DVzXRvkikCaw0KO4RjmaDLNbU4uy7Jdl67NYKzn3O_5d2bo1YL-8sGp1nehwAVCqckzwyg8daRUe8TIHCqJXLmME"
+ ],
+ "reviews": [
+  {
+   "a": "Wynn Thornhill",
+   "s": 4,
+   "t": "Great little car wash, but ran out of big and tar remover in the middle of spraying it.  Wish it accepted cards for payment too.  Other than that, it was a clean, and well maintained place!"
+  },
+  {
+   "a": "Dennis Derichs",
+   "s": 4,
+   "t": "A nice clean reasonably priced car/truck wash. The only reason it's not a 5 star is that the soap dries pretty quick. I was washing a Ram 3500 dually and I couldn't get around the truck fast enough to prevent the soap from drying on the truck. I pretty much had to split the washing and rinsing in half and half!"
+  }
+ ],
+ "score": 55
+}

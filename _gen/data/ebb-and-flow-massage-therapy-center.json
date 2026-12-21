@@ -1,0 +1,53 @@
+{
+ "id": "A128",
+ "name": "Ebb & Flow Massage Therapy Center",
+ "kind": "business",
+ "group": "wellness",
+ "cat": "Massage therapist",
+ "addr": "947 Haywood Rd, Asheville, NC 28806",
+ "street": "947 Haywood Rd",
+ "town": "Asheville",
+ "phone": "(828) 552-3003",
+ "hours": "Mon Closed; Tue Closed; Wed 10 AM–7 PM; Thu 10 AM–7 PM; Fri 10 AM–7 PM; Sat 10 AM–7 PM; Sun 12–6 PM",
+ "rating": "4.9 (282)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4aAxTy2TPMh4ZVLV5JJxTQChIV8p3pzIUXrgNqk5XyiN3NroNSC-wuWe4llWF7FAfbT9iUXh9015uaqMGCt76nu-nSTapPFYHLjcGH9cXEp_HlF0CCp33j9OzX-lru_FIDlO62",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5QTYKIWt63KGjjvBXM5GqHAwFTY_MGrQPqjXKANzEdXUpvReCx9ZqXvjyR55SfPsqsmoLfPxoeZnsgXMOHNtd5bkcZzoLt60e36KkKo8Q2VCvmRgIju0NqftJCKjXM5Posh1llrFaiqdQ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7yuOG0V5PsC0CCRAVmCudCKVb5r9yh_gTG9Ns5uA_KzD2d8UPXxuPFMuXtNGZk00SwbyaMygNcg09ALEeLW8ilem5vWblqxN5JmYu6SUzV9w4tM2zBoOXQRuaB0eQRvkXZMmjbMg",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5LUG1Y3Z3YA9O1QFkgy8gVR_9vJFjE_lvvAhZU-fRv3d0g0c8xH4ipXAS-CHY7LQL8bbEfMnI2RFo8OM1bk8PXHIBMHzwPxMRkO3tU5Z8ILu2F6pU7EJT1y16K6juHiGEMGgaJ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb48xIU8GWO9V7KCuJRgxKXmynAWAJiTkjoEJ0n0rLFLTfbu-MA6qNTLllYW2smPwHuvSqG2rxNSd789oPk0tRathSTejErypmgEzF9mabB7VuDLf8Y48qKTvX67wcjbV-hng2S6",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5ZgvbECczgACb1EA0byAakpzBt3F6JGtHAifpxarYfbvPgZHULbAtrb4cRkVLOQU15NmKeDunYEsN7x7Q8EoMtUKszQilbL7DZzkSTBTTKxQKg-Mz_HH1S06c39_GDveeLt-7lHtZecI6k",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6FMzuWlah_uki9i8n8yX-xC19ygeFdGm8RT7UIJ00123euQvL-91Fhy2hEXxx6g6KbYiLIPSgsLbhkCyoAVypLvyhjN0-01x11CBSdfEDmkSgeKBQT0sjnanxJ6UvjdW59dZxe",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6Tzu3V4SEq9ppdAosTSU6929uNl-vInJQoNoNtFM2I2TMBCztYnMc_J-wrzu8zvUofLIAh7-fio9fJatXxYsfWsTBSZsdC1Z7FXOr8LDfg632wDvjmB0hXUz_u3cK_AyYsRvqs-g"
+ ],
+ "reviews": [
+  {
+   "a": "Ashley Cantwell",
+   "s": 5,
+   "t": "I had an amazing 1.5 hour massage with Emily today. My body hurts 24/7 from my career and fibromyalgia. She really worked every part of my body and I’ve been relaxed all day. 10/10 would recommend and I can’t wait to return for my next visit."
+  },
+  {
+   "a": "Rebecca Phillips",
+   "s": 5,
+   "t": "Ebb & Flow is the best place to go for an amazing massage. Natalie is so skilled that I don’t have to say a word before she identifies the problem areas. I love the ambiance of the Tea Room and lightly fall asleep before and during my massages."
+  },
+  {
+   "a": "Amber Riddle",
+   "s": 5,
+   "t": "Emily gave me an amazing massage that finally brought the relief I'd been looking for for several days! She is very skilled as well as intuitive. I highly recommend her!"
+  },
+  {
+   "a": "Jenna Caristo",
+   "s": 5,
+   "t": "I absolutely LOVE Ebb & Flow! This is my go-to massage spot and has been for years. It’s always easy to get scheduled within a day or two as they have plenty of therapists on staff. The location is central and easy to get to and they have ample, free parking on site. The staff is always friendly, courteous and makes me feel welcome. The atmosphere is calming and the space is always impeccably clean."
+  },
+  {
+   "a": "Laura Hall",
+   "s": 5,
+   "t": "I am so happy to have found Ebb & Flow and Sarabeth. It was exactly what my body needed. If you’re thinking about a massage, consider this your sign to go ahead and book one. The post-massage relaxation room is just the icing on the cake!"
+  }
+ ],
+ "score": 60
+}

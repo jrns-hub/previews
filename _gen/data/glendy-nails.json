@@ -1,0 +1,67 @@
+{
+ "id": "FL091",
+ "name": "Glendy Nails",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Nail salon",
+ "addr": "38 Hope Opal Ln, Fletcher, NC 28732",
+ "street": "38 Hope Opal Ln",
+ "town": "Fletcher",
+ "phone": "(828) 819-4645",
+ "hours": "Mon 9 AM–7 PM; Tue 8 AM–7 PM; Wed 8 AM–7 PM; Thu 8 AM–7 PM; Fri 8 AM–7 PM; Sat 8 AM–7 PM; Sun 9 AM–7 PM",
+ "rating": "5 (22)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiFxHxL_SKD_-APtF7mFqFshOWhGd2L5AuXZYNCYRWOE6H0LXhsATdHBXLQtKUtjYZe5u5Ray3PpmstsdFCQpgvq6e1XiKw91J6S1eRd0z-w4m_LeX7KiQ8Td1wO8ZgzCYY_fzZ-o0A1vpr=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOUhPS4FmAQIm5HHXLjejSXdtuf-VMDr3xnv5FdUcqOO7HPeerG4KzsS5THCyusaLO5YTlLEebitc6Qkwx2VXP3Dc6xYdbME1x2AS9DjoFzl0wN3pSIcnovUQJKvFjR3mNM5F0V9b6ZklnC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNVxq9ixmkDzmDQLZ0Xmnwao36p3zydSmJme1qqu-IiyP0DLDsT9Q1tZBW26XiYqweUNaAkIRMqrLQ9cCLy2o9dDC9dylel9yjY7XFEcEBXR_Rw3LvyCvUXzJ8wVv3xea_StwBOOy35BKwX=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMhcMy9Vw90lLsB7kMAEHlDF_cndtw18fi5t2f00__Sj1vPF00NowXpVbzoAQqcV_eChQ-Q_lzUlgdz6wmTSwuCnXYpQMm_BACjll7B_OWYqRjlsWNUebwpZVJhvzfdweO9jJSLo0eGw69J=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN-2DUI6t-YWQtg7KbI25hU6mIJALgbx2pIBjsVLb2cKEha-2bRP0GCCN3QRwDWFpYCAwARMnQ6EoSNH2d-vNv0Z_AoNoMq3IWaczo_rCtKBsRkHcZ_fzNLj1ti6Lj8buz1FdCarriQ9fE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMAlT1zPB9WJT8aMvIGlAg3ezvaIK9UuEZS0Gcrp_WIG1Ec-sfVPcn3bOHDfZdemDHMbbukcMfe1-m8r5A18CJM5Bi0rHHObMQ0l6i_assLfGsBnTQi2Q5dl8GE_ix12bDR79UrjZNx4Jqv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPPuIyVswI8ZVdKpB-AwETwCa9QI5XFFWsR_SQHxZCmFwplSv2kObCFeD4vPqVpeAesdj3Dvh6Sf56W-RJDbKGTKMqjL2ngyPi0thwvy9yJM62mob8f-fLNfTnbBhoLfdC4ljmIACrkG4cQ=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Sandy Perez",
+   "s": 5,
+   "t": "Beautiful work"
+  },
+  {
+   "a": "Cris Pin",
+   "s": 5,
+   "t": "Siempre me sorprende con el resultado, las uñas me duran mas de 3 semanas y siempre réplica muy bien los diseños que le pido"
+  },
+  {
+   "a": "Jenniffer Maradiaga",
+   "s": 5,
+   "t": "Hermosa experiencia !😍🫶🏻 sus técnicas me encantan , y siempre hace lo que le pido 💕Siempre quedo encantada con su trabajo se las recomiendo full"
+  },
+  {
+   "a": "Daniela Soler",
+   "s": 5,
+   "t": "Un gran trabajo haciendo uñas 😍, un ambiente muy cómodo y una exelente atención , me encanta su manera de trabajar y como nos distrae escuchando podcast✨"
+  },
+  {
+   "a": "Cassia Gutierrez",
+   "s": 5,
+   "t": "Muy eficiente exelente trabajo lo hace con mucha dedicación súper recomendada 🌻"
+  },
+  {
+   "a": "Silvia Baez",
+   "s": 5,
+   "t": "Súper recomendado ❤️usa excelentes materiales además de que es súper atenta y sus diseños 10/10🫶"
+  },
+  {
+   "a": "Lucero Felipe",
+   "s": 5,
+   "t": "Muy buena, me encanta su trabajo siempre hace un trabajo genial 💙"
+  },
+  {
+   "a": "Diana Morales",
+   "s": 5,
+   "t": "Excelente atención y trabajo de calidad. Se hace notar  la experiencia por el cuidado con las uñas y el resultado, sus aplicaciones duran bastante. Muy recomendada."
+  }
+ ],
+ "score": 63
+}

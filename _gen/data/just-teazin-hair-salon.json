@@ -1,0 +1,67 @@
+{
+ "id": "MR070",
+ "name": "Just Teazin Hair Salon",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Beauty salon",
+ "addr": "2986 US-221, Marion, NC 28752",
+ "street": "2986 US-221",
+ "town": "Marion",
+ "phone": "(828) 652-1122",
+ "hours": "Mon Closed; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu 8 AM–5 PM; Fri 8 AM–5 PM; Sat 8 AM–5 PM; Sun Closed",
+ "rating": "5 (50)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgXJ5y2tOoWFgykWH0Tz_LvBpbwWL-cX0buuCYvs2S_5mFU2KnpoBd8CCpyawU6Af1WCaNf51Zb5d7OjZwZp8YBAf31Ucjnhc4G0Y2Nm7xBw5tZWVWbnhfjjclxiJJOk2rCcin-7w=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPkiIEkb6c8ZccT_zAs6k-Ka87Wkx45zCSoTCcSmvecIkHbEvazemLNVQpFtfwfuj31G0RkTzErA4FvoOovGmndKOA28K-3Nx4QoZdgq0KLCLEL0W4qKze5qwG167KS-4c3Zdcleg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP-t7LYutX3N5QAtNnjVjNHsLzJI4WL1fW7poTW2HvRk88flhgcoScFG4Q4aleKrlqjCK9T3Eu8Y8mBLIfyOr4L7DTVJb5o8kiK3nCBSWkrwyQd_v0zRsTQdOOQ8VcbEEYljJF_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMwjQe1RRsbMk0fAiMu0BYBbeipDb3iz8GMew4vm-aboc_qABKsZhSZUoqSfJogDQd8fVE6kbgmO13pcz3shQLd5Q1Q1wd-pXzJ87yonCEQBZ0PD6zZwVc3NLCqSGlnDTsa5OtW=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOKyJehBZ5LUCi-xuRZ-48TF5iZeOiiAg_UctuPJp1qlPoX9SOM_NZtN0AjGPEYlqd1oIoJodosL1oYIoBfhTjhlDuxWHeFDu3r0zlh0ruxOTPfj4RegSEWDwHcl4cVdMf-f15m=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO6r4a2XkTN8XF22eenXoNmga4BEsN4oALK9KXVUTAfE2V95I2HGAhF1otvWhHX1Vx_EMFsAZsFtl_BdZ6I4AjOWZeYJJTHFwENZbi6lh5Gj9ij3qiBUmx0E9zCTahQMQxeKqpNwA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOD45ezaOUIxG1KoRWP8eu2e129xmKQvc5bxNJnvgxYTKND0d7s2p5JVb79OWY9lQRrr1ERFyMTiPJQOouAonQ6n5Qcbmrhp3RjamCz6S_JE0qlRm6o4DUZWuoMZj2OxkbNQHo=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Lydia Hartwell",
+   "s": 5,
+   "t": "Taylor cut my toddlers hair! She was super patient with him and his haircut looks so good!"
+  },
+  {
+   "a": "Jesse Cogdill",
+   "s": 5,
+   "t": "I absolutely LOVE the haircut that I got today from Felicia! (Sorry if I spelled your name wrong) I went in not knowing exactly what I wanted because I have extremely fine, straight hair and it's difficult to find a hairstyle that works for me. Felicia was so kind and knowledgeable and helped me decide what I should do. She is so friendly and welcoming. We talked the whole time she was cutting/styling my hair, and it was like talking with a friend. I 100% recommend this salon! Ask for Felicia!"
+  },
+  {
+   "a": "Rachel Sparks",
+   "s": 5,
+   "t": "Today was my first time at Just Teazin salon. When I showed up for my appointment the lady that was originally scheduled to do my hair did not show up for work and failed to let me know she wasn’t coming in. Jessica was the other stylist working and she was able to squeeze me into her already busy schedule so I was able to get my hair done today. She was so kind, knowledgeable, and did an amazing job. So glad I was able to get worked in with her under these circumstances. Now I have found a reliable stylist that I am excited about returning to in the future!!!"
+  },
+  {
+   "a": "Rhonda Wright",
+   "s": 5,
+   "t": "Jessica Kern has been fixing my hair for over 2 years now and I am absolutely pleased with it every time.She is very knowledgeable about the products she uses and she knows what style looks good with the shape of your face.  She is very trustworthy and she also does a fantastic job with waxing eyebrows as well. I highly recommend her."
+  },
+  {
+   "a": "Susan Shumaker",
+   "s": 5,
+   "t": "Felecia is the QUEEN OF COLOR and all things hair. She is smart and intuitive and always gives be better than I ask for. Further, she is sweet, kind and funny and I truly enjoy the time I spend with her while she works her magic. I highly recommend her for your beauty needs. She's the best there is!!"
+  },
+  {
+   "a": "gracie ward",
+   "s": 5,
+   "t": "I’ve only had two appointments with Jessica so far yet every single time I walk out of there I absolutely love my hair! I’ve never been happier with the way my hair had looked! I ten out of ten recommended her! Your hair will thank you!"
+  },
+  {
+   "a": "Marche White",
+   "s": 5,
+   "t": "I had to find a new hairstylist in a hurry. My previous hairstylist really messed up my hair. My friend told me about Just Teazin Hair Salon and said they were really good so I called and spoke with Courtney Dockery. She was so sweet and understood my problem. She said she could fix my hair the next morning. I went this morning to get it fixed but she was so good I let her give me a new hair style and I absolutely love it. I will be going back to her from now on. She knows what she's doing...very good, smart, and sweet. I highly recommend her and the salon."
+  },
+  {
+   "a": "jane harmon",
+   "s": 5,
+   "t": "Kaylee is awesome and so nice and gentle!   She really listens and gives me the cut and color I want & love.  Thank you Kaylee!!!"
+  }
+ ],
+ "score": 66
+}

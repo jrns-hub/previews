@@ -1,0 +1,69 @@
+{
+ "id": "HV056",
+ "name": "Kim Bowl Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "133 4th Ave E, Hendersonville, NC 28792",
+ "street": "133 4th Ave E",
+ "town": "Hendersonville",
+ "phone": "(828) 595-3406",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "4.7 (394)",
+ "desc": "",
+ "social": [
+  "http://take-outrestaurant.square.site/"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfS3AkdXlhLKZ6-1yu67pD4_S0GvOuXNhRauwHPJp86I91wB1yqqutmX55EKgFS9B7VlF1yCUCx0AKI55-I40AVcAXpAoHdCN8JQycZKuO9eHx7h8_1h5JgvranBcfcXrTEzGFoF_xZnB2=w1920",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO-Xy4JywBqpu4KZRn55Ewnsh2t_leAPf9mjVS7ukJodDSF_X6JSamCLH7wNvNN8eGsNuurYRvTfWCZ05KX3zaZxz51ZymO18rLjXcgXaaJJHGNDAr_TY_BxbD-MXXfv4mkDQRC6DtPjg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPlSLJUJBzy7WfQdaykU3xX9OKWFw--ULvGv1iZ0p-Bd6MWCqxLTzCgomHwEY7-5XHsiiiB-yjDEkMEN2-xs5g1o-04Lew6mYeKtEopB3XANK3rBioUTiOlUrm0K6P0AQjx2DeQL2OWhns=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPvrrDex7oHp0MHUW3k6tOTA7YTvu6HYppT5yFM6kwbF8rAYyqbJVFJOmNUF85ph-r1dZjFkar_AjweaVUjIi7L7KkmPmCrOIsgRQoTv6pkf8dXYN-I5VxPEAYam0UW1Y5HekOdr-OwNdhE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP-ifSyG0Aonyw4KdMFhkaokns8_hIBWjV2M3AmVwtfnptSS39Z_5m97-UvqPSsuPSfTJg_WVdOVAe2_qdvuKewN66waB7YEA-4-smrOAB8P3wsnwoKuunG0fIPjP-zjyGdV7YjpHmra3w=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5YJ12HjhIIKxYE6_hs1uXSOZrFKyOjf3Qy9eI_Pd7u2jqc3H5vFJPqal9x5dW8TPygZwGDe0HYayAyWywxfQJdKiZStVqymRKcw_B5Eu3HQCKVUadT9Z9m5a-AyMaWrZ8WATcHxDqhriL4CjkhDKfmrQtgS_gjPn99uADSTaiHIFJfZ1rdGy8MPkA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5YmXG_FMG9EJAYQ5qpF-g4_D6d_h_SlnXRPPsU4TxyO--8Gj97WR3euALfvtCKe-FzCRpZBGD_Tlc-67NnZFDRZLbFLUf9WW1Taq3PuTrFKA9peispsSfbU8-XmqVpW4J3iPPshDGyQj698W-WSqegbIlwM6oFTAuadelUPAde4Xq8HGwEdlS56FQ=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jesse Baggerly",
+   "s": 5,
+   "t": "My review may be biased because I am a creature of habit and this lunch spot is walking distance to where I work. I come about once a week, sometimes twice, to enjoy a bowl of Pho Tai; there is plenty more on the menu but finding pho around here is pretty rare. Long story short, they do it right. At first I was skeptical because it's the first time I've had pho served without basil, but the bone broth is homemade and the flavor accompaniments need for nothing. It's an exceptional dish even on a hot day. I eat my lunches solo at the small bar inside and it closely resembles the nostalgia I feel about trying local cozy lunch nooks during my visit to East Asia, a memory I miss and cherish deeply. The atmosphere takes a hit only because the decor is lacking and feels kind of random almost as if the interior is a hormonal teen not knowing who they want to be yet. The staff seems to be just the owners and they are so friendly and quick to serve, it's honestly refreshing to see a passion for food again. Again, I've only ever had the pho, but it's always what I crave and I always leave satisfied and feeling much better than when I entered. This place is kind of hidden and only recently displayed their \"Kim Bowl\" sign, so I felt a review was necessary; I've never seen more than 3 people in here and I want them to succeed because I truly believe they deserve to be a staple of downtown.\nTLDR: Real food that's quick and affordable."
+  },
+  {
+   "a": "Mohammad Bouhairy",
+   "s": 5,
+   "t": "I came here after reading other reviews, and I had to leave one to confirm how good it is. It has a classic mom-and-pop feel with a quiet atmosphere, friendly staff, and great food. We ordered the seafood pho and vegetable pho, and both were delicious."
+  },
+  {
+   "a": "Javier Garcia",
+   "s": 4,
+   "t": "Some say you can never have enough turkey during the holidays. We hit our limit. We were undecided about noodles or sushi. Luckily, Take-Me-Out had a very generous menu of each.\nService was excellent, there was plenty of seating (I’m guessing everybody else was still eating turkey), and we were served immediately.\nBonus, Take-Me-Out has its own private parking. Awesome."
+  },
+  {
+   "a": "Don Ow",
+   "s": 5,
+   "t": "Employee not very talkative but he got our order right and the food was delicious.  Chicken was plentiful and good sizes of meat.  For me, the broth is the key and their flavor was on point. Will definitely be back.  One suggestion is the need to outline the red letters against the green background on their sign. When I looked down the street to find them off the main drag, could not read the sign and just kept using the google map.  If the “PHO” was more visible, maybe they’d get more walk-ins because people would see it!"
+  },
+  {
+   "a": "Jill",
+   "s": 3,
+   "t": "First time trying this place— ordered carry out. The crab rangoons were wonderful, but the fried dumplings were awful, worst we’ve ever had. Super disappointing when we were excited to try this spot! It seemed like they were over fried hours before. The shrimp chicken broccoli mushroom lo mein was decent, except for the fact that there were maybe six pieces of broccoli in the whole thing. The menu pictures definitely looked way better than the real deal unfortunately."
+  },
+  {
+   "a": "Julie Stevens",
+   "s": 4,
+   "t": "I had the shrimp creole bowl. Very tasty, especially with the hot sauce they had. Good sized serving.\nI also tried my husband's jambalaya. It wasn't my favorite as it is quite dry but he enjoyed it.\nWe also got the bread pudding with homemade butter pecan ice cream. The bread pudding itself was amazing. The ice cream was super hard it almost needed a knife to cut it. But I'd definitely get that dish again.\nService was ok. Server seemed a little overwhelmed but very friendly.\nCute spot. I'd definitely come back again."
+  },
+  {
+   "a": "Leslie Fann",
+   "s": 5,
+   "t": "The food is delicious! So glad we happened upon this treasure. We have tried several things now - we’re great! But I was really surprised by the vegan broth in the vegetable pho soup. It was a little different from what I have had before. It is now my FAVORITE broth!"
+  },
+  {
+   "a": "Oscar Gonzalez-guzman",
+   "s": 5,
+   "t": "This place is so chill and great, me and my wife loves to come here on rainy days and just enjoy the weather while eating some great pho. The food is warm, flavorful and nostalgic. It takes like a mountain hangout, the sun is setting and u inhale fresh air."
+  }
+ ],
+ "score": 76
+}

@@ -1,0 +1,67 @@
+{
+ "id": "PF007",
+ "name": "El Chapala | Mexican",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "69 Hendersonville Hwy, Pisgah Forest, NC 28768",
+ "street": "69 Hendersonville Hwy",
+ "town": "Pisgah Forest",
+ "phone": "(828) 877-5220",
+ "hours": "Mon 11 AM–10 PM; Tue 11 AM–10 PM; Wed 11 AM–10 PM; Thu 11 AM–10 PM; Fri 11 AM–10 PM; Sat 11 AM–10 PM; Sun Closed",
+ "rating": "4.5 (931)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WheBjOrEfRs3yrQjcPfFlhQhbHaTGKHbXYxJA5MKHTeF7PemOXPN6cNWH1H0Mz_cwfIOeXVxA-9Ga7Jbrq-cpCHZHOE4SnnsGeRYvpBS1aL7qSvFahnSyEa4BSgAkK-ijif7CVf=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOItr7zdqF8NEJXWf27bkVBKJQxJNv8id5cZN5ThvxIetPKbsqWqCPd-z94P8MRQOiwOAeP6RVlc3_UBqgpugdPtg0SL8owrZEfGwpACzqsSCGvxvat5uqlBGPMf-TVO7rqnRGo=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM6zTEIVlRLXlx8t1vgxa0rnbDo0IW2382icf4ajDJQ2rBZAWWFJeTWoZJ70bZo027qjAMtp6IkBn6K32pr4eTH0Qj0lqhNrIjquhC3zEa2gdwaRVXRfDeYyV-ANc0ynBmzFHT63A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNOKr00PYjR-GHx4UgIRbPDe0SnAiVmjC1Izaq_-R-9fTJwJ3QvWJ9ENq2EW5Iu4XYy3abHMyN5KJ1z7TMzDPun_lPPysbvMxmRvZoCFtBvx1PrpmhWVmLQp9Tw_kROqw_Um_M2=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO4kiVhuWn52zrDHA6Sr3pqQBsTH8BoYi_CPKUrH3S8FW2trR0VpEu63Am_dOekZcJi1E77ouHVVRKNpd_uBnbADIULq0-UaLp1TcHSkz1v8Yn_veqjMtvQJCBWeTUAj5xcze1YufhXHU1m=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOpf0S0w1wgW0sRuXCUW-KCOSxl2x_aHcRLJLLvxpWiPnCUXVIk7SAKWeeB2AvReqVC13cWhDUico7GJ0HTX1m2et6Nc0tOYpeYGbHeUzGWLBT6oN7noULbjSO9wXM7z8mdQHqb=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNC0W6YZ_Pj4rPxxfQ6OHo3AH_VLyg99VJbfwknSne-DQBodUDrdVwAUDvE4lPpL-4d0YhdBd53TnxGdhvq63RPR6cq7SVQeXlup8BQcmfCtUKsBN6vcpdq8Tzoqen-86I42VEO=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Ernest Minnesota",
+   "s": 4,
+   "t": "Had a great dining experience here. The grilled shrimp was delicious and well seasoned, and the rice was full of flavor. I also enjoyed the complimentary tortilla chips. The atmosphere is relaxed and comfortable"
+  },
+  {
+   "a": "Sherry",
+   "s": 5,
+   "t": "This restaurant is absolutely amazing. The staff are kind and quick, the atmosphere is fun and clean. If it is someone's birthday they will come out and sing and make a big deal if you want them to. Homemade salsa and chips are brought out when you sit down-- it's so tasty it could be slurped by the vat. The management treats people like family and they are amazing at recognizing folks. This place has been here for decades and is a staple in the community, but it looks new. It even still has the old fashioned 25 cent gumball and chicklet machines by the door that kids love. Festive, well decorated, clean. The food is delicious. Try everything."
+  },
+  {
+   "a": "Eric Peterman",
+   "s": 5,
+   "t": "This place is awesome!  My wife and I stopped in for dinner while visiting our kids, who work at the Wilds Christian Camp.  Being from Tampa, we love our Mexican food!  El Chapala met every expectation.  We are thrilled to know of this fine place!  The service is amazing.  The food is awesome.  We loved it!  There was one problem.... our stomachs were not big enough to eat more.... it is just so good, you can't stop!  Great job, El Chapala!  We will be back for sure!"
+  },
+  {
+   "a": "Chris Kohout",
+   "s": 4,
+   "t": "First off the service was excellent. The food was all good but not great. Everything was a bit underseasoned if you’re used to traditional Mexican. However the prices were very reasonable on the portions were generous."
+  },
+  {
+   "a": "PBY Catalina",
+   "s": 5,
+   "t": "Great place for authentic Mexican food. Try the Arroz con Pollo, its the best around."
+  },
+  {
+   "a": "Lila Navarro",
+   "s": 3,
+   "t": "It’s good food and it’s conveniently located on the entrance of Pisgah forest. It’s a great place to eat before heading outdoors. The service was great and friendly. The decor is really out there and really loud like a Cantina."
+  },
+  {
+   "a": "Cg223",
+   "s": 5,
+   "t": "I was actually headed to a different restaurant when we drove by this place. There were a couple of Brevard police officers having dinner here so we knew this had to be a good place.  We decided to swing in and check it out. The service was very proficient and our waiter was very attentive. I would give the food to four stars it was very good,  but the top shelf margaritas with the fresh lime juice were five stars. They also have a Texas margarita that was very good also. If you try el Chapala, try the Chile Colorado and top shelf margarita made with Don Julio tequila."
+  },
+  {
+   "a": "Kat Mama",
+   "s": 5,
+   "t": "I’m a local and I’ve frequented El Chapala for years. The staff know me by name and they feel like family. I highly recommend their margaritas. They make them strong, just FYI. I always get the steak fajitas and the fiancé gets alamabres. Delicious! Also, if you’re up for dessert, be sure to get the flan."
+  }
+ ],
+ "score": 66
+}

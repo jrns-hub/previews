@@ -1,0 +1,69 @@
+{
+ "id": "HV084",
+ "name": "Taqueria Mexico",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "1423 Sugarloaf Rd, Hendersonville, NC 28792",
+ "street": "1423 Sugarloaf Rd",
+ "town": "Hendersonville",
+ "phone": "(828) 458-3370",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun Closed",
+ "rating": "4.8 (385)",
+ "desc": "",
+ "social": [
+  "http://taqueriamexico.business.site/"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhkD_oyJFrNO9H3lgoH1JxeSxRBFWyvV_gFj0Ev5tFgq2fyGGCfAWWpExBKowmkuImVqNG16w9Nkw8LJkiTrSgKQEH-6QsN3RBB2dQ3dkyayoaA7282YydngMvSlotIOPcXnj9n06CwMsR0=w4284",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPensJUllKAxD0-RnThfX3gtxoxeeLuaa8afUQ9l9zFPqKgnHaiRYtBtcCbVl1ME9NsoGmWtQVwD5ZtvcFr3tiUAk04X_reZcwBkE29eMSDuqBbJFHKOgD_f6Qjdg5fnEB4ynxkrv3lOKFa=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPRGRGRyUDF0Lxy0-hQJQnVfo6RHoKSlyT6ZLMlVxub9u8zQjzUadRqxkT2jaXc-Vc9WNxgDnlQrRM2DcKLeQLBJCLS8qmc4OIRBHY-9UzadAFk-IKmemHOXvg32H7x11yLZnNAsMfJ7V7H=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOKA7qMh2VYvdUORCINorJFMjTOkukHnuFZHViiBMN4JIJ_2lnHv0Jm15ctNk6Zg4pnv1BSA3VwPjMZlmJsIIjEEjM12QFAk6j4fT1GMNANmJbGhx5mtwiKzAjLjPKgFK43Jv-v1EHz-Dn1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNbwpAnceI1gf1iUQ3h8Yjnv4--AlXtUSCMbkL68I5QvwbmvOomNnsMwAMHyKcfIG7gBxiaE437Kx5zhrCjnP5ZIb0K4kQazbIrHW6Vvst2zsGbk86Kd1noYocJ1FghYqUXdCHYYprngurv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN8_Lni3zQsf4tpnd7SrKorvgYDf0Bpv2MObYqGEfJJ0psLxdP9HDC7Bx5dJZRD6GNsZzmVtaZMXW2oawfBx3UqBoPOwO-Opql4C2poBCryXLZ6dsYDFFe5rw-hVeXI8_l8Nx9s=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOo7K9XpqQyIqZ7t2emGWOHWG6u7o9kY3nJ1myFf4O0kg2897GBsuLQRAymtkql7f0zLYSn960RI6soPFDzAzkPFPKgSNaaKr-LC4W85W84Pp7bVbV8vLUDFWaioRVjYLFAexdX2Svwna2U=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Wendy Morgan",
+   "s": 5,
+   "t": "So delicious!!  You have to stop & eat lunch or dinner.  Their shrimp is the best around.  I got the avocado salad with shrimp.  My friend got the chicken quesadilla.  You won’t be sorry."
+  },
+  {
+   "a": "J_ McNeely",
+   "s": 5,
+   "t": "What a local taqueria is supposed to be.  Modestly priced, mostly basic menu, and everything we have had their is great.  The street tacos are excellent, the shrimp and al pastor are standouts.  Barbacoa - shredded barbecue beef - is only available on Sundays and if you are there for that, add an order of Consomme, a beef soup packed with barbacoa. We are becoming regulars."
+  },
+  {
+   "a": "Stump Farms",
+   "s": 5,
+   "t": "Moving from Houston to NC, we ate our way through Hendersonville to find this gem. It's amazing if you love quality and authentic food. It's absolutely the best and we love supporting this small business when we aren't cooking at home. A must eat!"
+  },
+  {
+   "a": "John",
+   "s": 5,
+   "t": "Was considering changing the hotel I stay at on business trips to the area, but after discovering this place close by, I’ll never stay anywhere else. Can’t wait to come back to town just to eat here. Fast service, great prices, and authentic food. The alambre was a ridiculous amount of food for the price. $11 for 7 full tacos. Cannot be beat. Better than a lot of street food I’ve had IN Mexico. What a gem."
+  },
+  {
+   "a": "Anthony Bell",
+   "s": 5,
+   "t": "Love the Authentic street style tacos they make! The Cabeza and Pastor tacos are my favorite. Pastor Quesadilla is also amazing!"
+  },
+  {
+   "a": "Cheems Mojos",
+   "s": 4,
+   "t": "Tacos over the burrito any day. Burrito was relatively small compared to other food trucks that also serve burritos and for the same price. Tacos were pretty good! Decent little stop for a quick bite. Thank you!"
+  },
+  {
+   "a": "Shannon in Charleston, SC",
+   "s": 5,
+   "t": "Great little spot for authentic Mexican/ Hispanic food cooked fresh while you wait. It takes about 5-7 minutes.\nMenu items are clearly posted and described with pictures and in English. They'll cook and prepare it exactly as you order it, with it without whatever toppings/ fillings you prefer.\nThere is a lot of variety. Tortillas are handmade.\nYou'll need to ask for sour cream if you like that. Be specific about the kind of taco sauce you want. Mild is made with green chiles but still has a bit of punch.\nThe ladies working the window are very friendly and helpful. The one who took my order was bilingual and her English was as great as her Spanish.\nThere are small tables and a couple of picnic tables where you can eat or wait in the shade or sun. Parking is directly next to the ordering area.\nWhen I went, their NC sanitation grade was A: 95, and I believe it. Very clean!\nFood is well-packaged for carry home.\nDon't sleep on the shrimp tacos. Yes, the shrimp are deveined. Delicious. I wasn't super impressed with the fish taco, but that's just me.\nChurros were a tasty, sweet end to the meal.\nIt's slightly out of the way but definitely worth the trip."
+  },
+  {
+   "a": "Paul A",
+   "s": 5,
+   "t": "Never knew this place was here. Small, permanent, food truck with a nice covered patio. Had a wrap, beef, very good, and will definitely come back. There were 7 of us and everyone enjoyed what they ordered. Service is outstanding."
+  }
+ ],
+ "score": 76
+}

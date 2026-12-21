@@ -1,0 +1,69 @@
+{
+ "id": "MR104",
+ "name": "Nails With JennM",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Nail salon",
+ "addr": "358 E Court St Unit A, Marion, NC 28752",
+ "street": "358 E Court St Unit A",
+ "town": "Marion",
+ "phone": "(828) 803-7783",
+ "hours": "Mon Closed; Tue 10 AM–7 PM; Wed 10 AM–7 PM; Thu Closed; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "5 (10)",
+ "desc": "",
+ "social": [
+  "https://nailswithjennm.square.site/"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoIWMEiyBk9v5X-arEhfX5qjygDHO4AbdH7Zdyk3IpZUB247FjLPPO4H7EfuQw5aHnrAZgpykh4vMvWdCHB-y77JypycMx_T_B-PluCFnO4KJGm7Z5Al8ZzVOFLfTWnyU_EOQiIVO3-DU=w1942",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNIWWUw-ra6wfwJoxgOA3i8-cqeoty8dWXrC9Gk-KF9kaYw-i-PGVoSFBTFc0G5XHKqeMvHYCSoA4BsfjfqjH43HyF4jPlHaw965knHUqMkRB2GA2YlIz3OG2esGSUmnMboRVVpz7_4iJQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOeRrKTZ1vC1abLtTGESsU4LfBjEiE4PqwWLcHbQY3sY-wEZddfee8d6g0qywtVCFxt1otmAFUTK-okLpzgdu0pde6sl1I8MxSQiQSEUHt6ExcladL_vnKNjNXgcGknqX5pQFxtQMZ5eMQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOWdua0MJv9Dpn6Z2CEU-22IBJfJwDK58jjQjX33HL1jObWS5YVi3g-9A2k52jVT-AZgLmGR-5PYRM4MfOys7vInWQlVh_A8pzPR2bRxJ1TzEeUOTtoPYu5crvXvdDewpx9p0lsrOgdF76g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNZAVF1lQXplI0z0aCIYWcHLMoID7NVppnsYrDt3xgq--vzfDgsFwkjfPzJXRp0fWC1NzUaHj4-g-WY4k59o9dOxE5yMD2pbxOKaxjvx5oGmaoW2ZWnR_7NpdIsjk1ww7UYzS4SygX87sHn=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPPOgdrPyWIVbd2bceVTKme7OSCP3txiPLM9pr8sNnmxJMW1Sn0NdyQ6wluBnelQj_vLaiC0Vmy2LSo0rr_T8pLTnFZxXkTldJh1S3nmBh6hMjKnHzXmN_KU-sOULh8474qt27us8QYKfs=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMVJK6xH42wwL4xJSJ5WV0WmWPRLAebhU8CBKSnbnL_f9L_95iKOXzplVG_wYQmZLWQg6ICfD2d-qWvG1yXl7xP5kEaBiy1k-qBFv80n1vCz8aSLFWV5HX6hj01fW6q0axNCW6Dl3Sx__13=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Lisa Taylor",
+   "s": 5,
+   "t": "If your not sure trying a new nail tech, take my advice and do it!!\nVery relaxing and inviting atmosphere.\nJenn is very welcoming and knowledgeable. My hands and nails are in rough shape and she did a great job  making them look and feel better!!!"
+  },
+  {
+   "a": "Misty Tipton",
+   "s": 5,
+   "t": "She's super sweet. And if there's something your wantin done and she don't think she can do it she will be straight up honest with you about. She takes her time. I must say having her so my nails has been the best nail experience I've ever experienced! Highly highly recommend her!"
+  },
+  {
+   "a": "Shannon Pittman",
+   "s": 5,
+   "t": "An amazing place to go... Jenn makes you feel comfortable and the atmosphere is so calm and relaxing definitely my go to place when I need my nails and toes done go check her out you will absolutely love her ❤️🫶"
+  },
+  {
+   "a": "Marie Johnston",
+   "s": 5,
+   "t": "Jenn does such an amazing job.  Her area is so peaceful,  it's a great place to relax while getting your nails done.  I know you'll love her."
+  },
+  {
+   "a": "gary messer",
+   "s": 5,
+   "t": "Wanta place of peace an tranquility to get something as simple as a nail color change to a full on manicure and pedicure an everything in between go see jenn you'll leave feeling relaxed from a wonderful one on one private experience. You'll get a pedicure without others staring at you completely private experience"
+  },
+  {
+   "a": "Jessica Culbreth",
+   "s": 5,
+   "t": "Nails with JennM is clean modern and very nice services! Check her out she’s always running great promotions!"
+  },
+  {
+   "a": "Tammy Cochran",
+   "s": 5,
+   "t": "I really enjoyed my pedicure with Jen. She is friendly and made the experience more enjoyable with her fun personality. Nails were just what I asked for."
+  },
+  {
+   "a": "Marnie Torrez",
+   "s": 5,
+   "t": "She does an absolutely fantastic job and she is great at her Job, she has a beautiful shop and keeps it A1 clean and keeps a great atmosphere for her clients. I Vote for Nails with JennM!!!!!!"
+  }
+ ],
+ "score": 69
+}

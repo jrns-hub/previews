@@ -1,0 +1,48 @@
+{
+ "id": "A263",
+ "name": "Duncan and York",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Gift shop",
+ "addr": "33 N Lexington Ave, Asheville, NC 28801",
+ "street": "33 N Lexington Ave",
+ "town": "Asheville",
+ "phone": "(828) 575-2441",
+ "hours": "Mon 10 AM–6 PM; Tue 10 AM–6 PM; Wed 10 AM–6 PM; Thu 10 AM–6 PM; Fri 10 AM–6 PM; Sat 10 AM–6 PM; Sun 11 AM–5 PM",
+ "rating": "4.5 (89)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5E_VSfmKIpt1wvo9ywc5VC8euFMFPcfkB2opGQ8oTqAaLnz1SDy5F53ir3U5JvuseAzC9V2Y173UU3uAqaHcHw-rmTC6RrFVagcONcTmGGdBYXzi3WGPtJMuzbwsVdEFqfMThJ-g",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6ydBAR7mbaG3PtxWrZnTemDAEWihBAyOW_bDsuROjEmczMvC0o3azt7xtgdCXTcAtt9y__pRGUehgH4D1_DvIFE71Z0Ye3Ay1d_98bpN_hfMDfs3OCUipWRM29yLCzh3EsUa4o",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4-kmFEjGwIKYWFnAz3I-6WEfX3X316tfSBEbA9-gMCwHMC0wYT6SWQ4jYFgX6hWOtTs_pgGIS6qgK03xiLv0zu7UQ-14SLPzdJrofXxe6PkJaeGQidpx-3qQUOxFB1WwO57Rg",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7y36nfdNmFONxiB72ZaLHH9_yd88bCS2UTOXuCvpptStlzAxhGqZWEP_1Bw3VVNjBvSKWx4qbLl-Ohq7Dll52Sxl1COxzwiwx_f45TuEXjM4-ckE15ANkgkqNmPFF1wA0yTfs",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5t8uiyMMBC-EPjYr2bENe3lL9qaNxtzN3r2O2yXtc7EDIuh0vDNpdwDc3Ew1-l-E3XIZiF9676dRJ0w9CI9NzxRGhps-dnA4zLlxG5t7owfzY5Ke3uCQyevTR_FiEUAYWYg6av",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4dWI_xxUvNshZznJZcNoR9LwUg0Kah9j7QVmkEOvJ_6qbzI4hPgdshPVIUH-by2uV5PkuHhtocqnWRfPOyw09j6nydkf_vaH_rQhTEEaaFhBH2WBOhmef_8Zmh5wUPM3Ztza4",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7P4gyjayiNJEMwlU8PN-yL0GqgIpblVCEsUVQ1M33YLEqwWsAVQAYHRjwRGZr0sO3mXmX9r2VcFQ0fwTSU7PeLQG0NheYQV2VYzXvR0UICqWv4FdbL6yvWFce8Ks5gPIIDp85kWw",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6lx78bYsBn4Kc58R5wOngNj0TfXXuj5kISmQ8SlXHBGmIaqIi7luK1mfw5Ubas970fe89RsfAaUjxkmGSzMxVv--mdLFc7aCiQ-Cu6pojZfYvsi7fwzT2yOGSsNj69fiEPy9GdXg"
+ ],
+ "reviews": [
+  {
+   "a": "Johanna Weinheimer",
+   "s": 5,
+   "t": "As a UNCA student, I always send visiting family and friends to Duncan and York! They have a great selection of jewelry, stickers, and Asheville tees. I was also impressed with their arts and crafts section… so many watercolor books!!"
+  },
+  {
+   "a": "Amelia Lindsey",
+   "s": 5,
+   "t": "This store is the cutest! I always find the perfect gift for everyone here. I also love how the owners & staff are so friendly and point me in the right direction every time! They have great Asheville gifts as well as the cutest kids' section. Don't miss the jewelry either.\nThis is a local gem! 15/10 recommend!"
+  },
+  {
+   "a": "User1234",
+   "s": 5,
+   "t": "We love this store!  Always so fun to just drop in on a strolling downtown day or when we need a gift for someone. The staff is always so friendly and helpful. They also have all the beautiful Mahjong things!  Sets, racks, mats, and accessories. Definitely worth a drop in!"
+  },
+  {
+   "a": "Natalie Dierkes",
+   "s": 5,
+   "t": "This is the best gift shop in downtown Asheville!  The staff is so sweet and attentive.  The gifts are cute and I always find items that I can't find anywhere else!  They also have local products!!"
+  }
+ ],
+ "score": 50
+}

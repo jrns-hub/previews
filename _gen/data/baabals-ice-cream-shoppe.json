@@ -1,0 +1,70 @@
+{
+ "id": "FL059",
+ "name": "Baabals Ice Cream Shoppe",
+ "kind": "business",
+ "group": "food",
+ "cat": "Ice cream shop",
+ "addr": "25 Fletcher Commercial Dr, Fletcher, NC 28732",
+ "street": "25 Fletcher Commercial Dr",
+ "town": "Fletcher",
+ "phone": "(828) 774-9110",
+ "hours": "Mon Closed; Tue 1:00 – 6:00 PM; Wed 1:00 – 6:00 PM; Thu 1:00 – 6:00 PM; Fri 1:00 – 6:00 PM; Sat 1:00 – 7:00 PM; Sun 1:00 – 6:00 PM",
+ "rating": "4.6 (192)",
+ "desc": "",
+ "social": [
+  "http://facebook.com/baabals",
+  "https://www.facebook.com/baabals"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUKud-vZ9o0nEpofh3SWRKPVprMnLOle1rwTaDjvx3uXdi8aOXUOiyPNfV_EKdRwCPsZB-wmhZ4b7OfbeaQJaa8caRqLHtJNOgkSK_acB9ie5m2vAhOvNrMLct9dqH3xzwARUTzg=w1080",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOxm2AA6jDmC5djq956EvADgQnnhxz4hFeQpglS-kX3x_fOwjc9u9hOnKjxm8aiIX6ptxFQow8I2gG69zD-gzGuwN7eiRRkeI1euSXW5QbweA1sHfM4m-IAu06CFyYWSuF4bICzOw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMYSRFtrD-OUxR7GnqqpdjHeWzcjc4KpBRQLSVNleLOhT6Aw8v1n4jO3WwiQhPmdvL_Fbg6Ew32TD_60gcTpQ6ycpMAyuop9autn4zzkQOYoXs8snydSE9-tI8nnRr8PWsN7Rxq=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMXLIRpcjpLrbnIYpQB5_JHPK-s8Vi75izqUiTEWVfaQ-RQU2DS-TMq6bBwJB_6IDM6eF6UJm9tFaj83LhQYfWM27m5r6xXTW3OYlmKrwTqq_YTEJjxsRrzJB-2eLsWW-m-tpvO=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPhZGamvmXK6nyqvplAxCnrLZH7HoRgpckRdJFzoTvJq-TWycGUuiSjRx6oPeeuMYBlx77zxJh3rubxRSB-gEWzZi0K0H9HCHcJrsoOz2XitqcfQ-mFZzDEjAmFixbHqhQV0-Q1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOav4yfOHCLr65vLnjqTWdGfpJppvP2TksVAx90u4bPL1_sPDrrkq4wOENR2PTCvMO2hItXGkWF1KxEf9DYVnRPu_sEaICZD6lPWfrxxckCXiWODqFJoZDlqpwLTKJnDN7laJ2PKfCtgbjP=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOW_9TfFXaBZ5htJJLLO9MYjfNq8ZqYIALx_OS5CBzMbPZTyzdx3SdaNBaQN9CXTBthMn6YesWfDvoROvpcNBZb_SaKQ8oDZSapqG8nn2NMESSgAnKEasSws59g08pnY2baH5YGoA=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Aimee",
+   "s": 5,
+   "t": "Stopped in for a quick bite and had the place to ourselves.  It was like visiting family, probably better than some.... I don't think anyone in my family can make homemade pickles like the ones we had with our hot dogs.  Attentive service, delicious food, yummy ice cream.... Good old fashioned quality care.  We are lucky to have a place like this in our community.  Visit often, we all need more ice cream in our lives!"
+  },
+  {
+   "a": "Dave Reuss",
+   "s": 5,
+   "t": "This was a great find I a good truck park. All the other food trucks are closed on the weekend but the ice cream shop is open! Hershey’s ice cream with a bunch of flavors, and lots of options. Great service too!"
+  },
+  {
+   "a": "Edwin R Bolton Jr",
+   "s": 5,
+   "t": "I gravitate to this eatery for lunch whenever I can. There is so much to like about the location, ambience, nostalgia, food, and service. Sitting outside on an open air porch amongst the surrounding greenery is wonderful. The only road noise is from St John and can't hear any traffic from HVL Rd.  The homemade potato salad and pickles are a treat. Where else can one get a Ruben sandwich, side of potato salad and pickles, and drink for under $10. The food is served on plates with silverware. Carrot cake is a nice dessert to share. Left this time with a jar of pickles."
+  },
+  {
+   "a": "Ayden Berry",
+   "s": 5,
+   "t": "Stopped by to get some ice cream and man it didn’t disappoint. Great ice cream but most importantly the best costumer service I’ve had at a ice cream shop around here!"
+  },
+  {
+   "a": "Sebastian Stutman",
+   "s": 5,
+   "t": "Roy is a great guy and a masterful ice cream man.He always greets customers with a smile.Great place to get awesome ice cream and you can’t beat the great service.Not to mention the wonderful food trucks nearby make Baabals a great destination for anyone."
+  },
+  {
+   "a": "Judy Carter",
+   "s": 5,
+   "t": "Whenever I go to the Asheville area I have to take my granddaughters to Baabals. This is a family owned business with excellent food, wonderful staff and a lovely setting. They also have a sweet consignment shop on the top floor.  From the wrap around porch to the lovely decor and food, this is a must do when visiting the Asheville area."
+  },
+  {
+   "a": "Amber Black",
+   "s": 5,
+   "t": "Family-style, family-friendly, family-owned ice cream shoppe.  There are so many wonderful sweet options and huge cases of Hershey's ice cream.  There is also a lovely lunch menu with Nathan's hot dogs, sandwiches, and salads.  There is cozy seating indoors and lots of fun spaces outdoors to sit (or swing) while eating.  This is a place that has something for anyone in your family.  The staff is very kind and very helpful."
+  },
+  {
+   "a": "Cathy Jones",
+   "s": 5,
+   "t": "Great lunch spot! Bright, but cozy. Unique & friendly. And the best ice cream flavors!"
+  }
+ ],
+ "score": 80
+}

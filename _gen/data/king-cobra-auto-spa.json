@@ -1,0 +1,70 @@
+{
+ "id": "MV005",
+ "name": "King Cobra Auto Spa",
+ "kind": "business",
+ "group": "wellness",
+ "cat": "point_of_interest",
+ "addr": "5 Country Dr, Mills River, NC 28759",
+ "street": "5 Country Dr",
+ "town": "Mills River",
+ "phone": "(828) 674-1435",
+ "hours": "Mon 8:30 AM – 6:00 PM; Tue 8:30 AM – 6:00 PM; Wed 8:30 AM – 6:00 PM; Thu 8:30 AM – 6:00 PM; Fri 8:30 AM – 6:00 PM; Sat 8:30 AM – 6:00 PM; Sun Closed",
+ "rating": "5 (92)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/profile.php?id=61565965210735",
+  "https://www.tiktok.com/@kingcobraautospa"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaQGr4oQdUkhHvIPtI3l92STljFY7gEwUTawEF3GXX63_36B4wLR8ARZJ01fKsuXmoUymPYk4zscbHn4TeFdjvpeJdIAZ76f8fPVK03mWPY9PZqDbx7uSdVIo2lCcXMACDNJeL3dVL_vsH=w4284",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOzlWf_p1usjwVJqd2CCgQJSXH4zy44ECCHz8s6sCqMJpnuctYhtFqpweUHlrPrGf-lU3Tte-yd1aqBXu-uCSqDusCvWcvZJWbE26bYUkDwNQkEUpmpuMWN8wJqODIn-EljS06KnDP0cFLe=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPdSR1GlAdlA8mLAblYUuUrV68RjsM4CIyg8WPG7_d422Q6_4LuWqR5q5tysbcW50exhTmaMui_ubG_cugoEtRjGK6ux8Op3fFklNPlhpQQXEpkECfNPFsJqqxIWj55X2iyl-ad3DD4G0Y9=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMyW9JKRDn7HEhEoYc9Qq_4qxv2hUpfRVeeiWKkS7o_AOyAeo0P5ENrTkCsZRXaT8NZBNqnXzMuMRJTYPPQ0IysfHgTenqC5DKsVQcVUIKI3eMaHP5_FmjMn5MKjfYhE0-c5N4HYT0siS41=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNWMJ9yPeOZ9BWp0hYo7eXytK_qVeA0MGkxwyp4OdSHcmpcqvwE9oLKAEp9RcS2AwMF1OkdcBmM9aGl0fldlUSyTtzcA4398rX0FbLCVIeLifFLDxiwn6B-hsKNhlnBnu0x2srO7HseLpw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO7SJf9cdeasxszyOHAAKRJ65_iaydH20cXcFsro9cmhUP60o_pbJST3b03fkqWNfUUPC1W9uNHa7dwnRuagQObjwc369KQiL4AZuujHD-5raw-MLMbzY8DRufR8e5FypvohxTbs_-sN91Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNxFRZfGe8olApWqUN6Uj7ON6EZbSDcnV-Uz5qZgXx4sdv_Mo6mSMJlmSzPuGkXMoLFASDtBTO9ZivVBHR0TAhhVkgdA4qyI4o2KT2Rroyr3-CoWLkmkdqTUuFkBDiH9IC7tFutwkvyA9PT=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "D. Nelson",
+   "s": 5,
+   "t": "Decided to try King Cobra after seeing them on Social Media.\nCame to my home to detail the car and I was very impressed with the attention to detail such as detailing inside the gas cap and not leaving a line where the windows roll up into the insulation.\nWheels were spotless, including the calipers and the barrel of the wheel.\nI will continue to have them detail my vehicles and would highly recommend!"
+  },
+  {
+   "a": "James Holtgreven",
+   "s": 5,
+   "t": "Beyond impressed with the attention to detail and customer service. These guys know what they’re doing. Will absolutely be back!"
+  },
+  {
+   "a": "greg camp",
+   "s": 5,
+   "t": "Kyle and his crew have delivered foe me 100%. Absolutely the best detail job I’ve ever had and at a very competitive price. I decided to have them put a ceramic coating because of their good work and it is fantastic. Can literally blow the dirt off my car. I’m putting the care of my car completely in their hands. Try them and you will not be disappointed.\nGreg"
+  },
+  {
+   "a": "Mark Sheffler",
+   "s": 5,
+   "t": "They did a great job with an FJ Cruiser that I bought that was covered in pine tree sap and full of dog hair, making it showroom ready. Very pleased. As I live close to their shop, they even provided door to door service, picking up the vehicle in the morning and delivering it back to my home in the evening after a full day at the spa. Highly recommended!"
+  },
+  {
+   "a": "Liz",
+   "s": 5,
+   "t": "This place is absolutely amazing! The atmosphere is great, and everyone is incredibly kind and welcoming. I had my Camry tinted here and was so impressed with the quality and service that I’ll definitely be bringing my other car here as well. They also offer a lifetime warranty, which is a huge plus! Highly recommend checking them out!  (Before and after)"
+  },
+  {
+   "a": "Marissa Simcox",
+   "s": 5,
+   "t": "I couldn’t be happier with the work King Cobra did on my Toyota Camry! I had 35% ceramic tint installed on the windshield and 20% all the way around, and the results are absolutely perfect.\nEven with the darker tint, I can still see incredibly well from the inside, day and night. It gives the car an amazing look while still maintaining excellent visibility, which exceeded my expectations.\nThe workmanship is flawless with no bubbles, no dust, and every edge is clean and precise. You can tell they take pride in what they do. The ceramic tint has also made a huge difference in keeping the heat out, making the car much more comfortable to drive.\n\nIf you’re considering getting your windows tinted, I highly recommend King Cobra. Professional, knowledgeable, and they truly deliver quality work. I’ll definitely be sending friends and family their way!\n\nFor reference, the first photo is before and the rest are the results!"
+  },
+  {
+   "a": "Steve Long",
+   "s": 5,
+   "t": "King Cobra is the Best of the Best in detailing a very. He knows his stuff very much. Thank you again for this. I just cannot believe the inside of my car. It blows my mind. 🙏🇺🇸."
+  },
+  {
+   "a": "Allen Combs",
+   "s": 5,
+   "t": "King Cobra did an unbelievable great job on our BMW, for a great price!  Couldn’t be more proud pleased and highly recommend Kyle and his team for the highest quality detailing!"
+  }
+ ],
+ "score": 72
+}

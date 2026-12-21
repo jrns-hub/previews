@@ -1,0 +1,67 @@
+{
+ "id": "WV072",
+ "name": "J T Nails",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Nail salon",
+ "addr": "147 Weaver Blvd, Weaverville, NC 28787",
+ "street": "147 Weaver Blvd",
+ "town": "Weaverville",
+ "phone": "(828) 645-7888",
+ "hours": "Mon 10 AM–6 PM; Tue 10 AM–6 PM; Wed 10 AM–6 PM; Thu 10 AM–6 PM; Fri 10 AM–6 PM; Sat 9 AM–5 PM; Sun Closed",
+ "rating": "4.1 (116)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WinI2qamXg_-gtQTzezBP_AMiFRoECWaTnhSHU3BYpZHHFU3SsHKaeJYHi56l9K1Hsw3J2kzJJybKg2WhH3l02ENM__sZ_u30IswpINGDhsSpJ6MR3Hdy6Qb-x72Y4j4e3I-GQZ7g=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMzT1742prDCC-78ccBgQQvTF5AESJNqT7Zg4s0jaK1EK_vNDeUCsgjmvFydx1Ut6PylFsoo7HE1qWiSbJgwh54Vn4qBEnOIqAXldH4dgwYDkfNMvCcz7ilWMDIml5kx6cmL5SFeg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOuRNPabZdXUQcs2SVhjLAx-wqD-ZW-9WPw1SQyy6nuY6116dXIe_QePdlmKr7ZhKMltxGhLS16ZHdIhgFpji7rwP_21St3ak9brX3bwkxfqQKlCTJ0O3k2oGOiVOpLQw6ya9dK=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN8J3ViRHJvcZA6tXKo7khaZTpdVjanBF29KiKPItnn4MYOmf9DU7MubK9Hc1Tsn5-PfLLG4Yiul3GDSLiLjzB71wT634Coz394nWEoWT9b3mEiaJ4cLBMlmbzvA8q6YF2N3ulUDg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOZZih2XpWEFheC3sIqiSBWpbJqJ2uym-WhDBWb42nX_Ii7aOV5xnZHyMESnPFCCsGG3joly7wIe4qcsW4_xdQJ16YMiEWYIYCQao_77cCie1B5IyWtkV7n2NoZptXBiPz93D4MMw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMsyo53HZYwsrDX31zxvZ24AAfdomgguHs4omThwIRHzvRNYv_0a2xLyfEESA0IcsQIgXBHKBJAJnusaH-zJ0yGSVCwhH-C-8waqh5x3Fkbg5Szvmnmw9lmBpdpt81WSfS4AdQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMxzWh1m4UXcrCsuqMbL-yXB7LJiQR4FECiU-YDhqSmew3HlE_s2wqspy3lTk3AU2W7m0j9Ad2ivO1EZlbwM_PVdGeTH-L1Yvz7BtDWGYCHzZNfc72zmYNhva7hX-AScI5-O-tRFw=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Camille Wallace",
+   "s": 2,
+   "t": "I didn't have an appointment and after some discussion it was decided that I could indeed get a pedicure.  The place is dark and the service is seriously lacking. The man who did my pedicure ( Never introduced himself or asked my name) did an excellent job cleaning my nail beds. The massage was blah. The paint job not so hot. Overall not the best experience.  Ill stick with my usual place."
+  },
+  {
+   "a": "Michelle Raines",
+   "s": 5,
+   "t": "I am very happy with my special toe design!!  Artists at work 🎨💅 What a sweet salon with extremely friendly and accommodating staff.  I’ll be back!!  And the massage chairs??  Best I’ve experienced. 😎"
+  },
+  {
+   "a": "Shann",
+   "s": 5,
+   "t": "What a great experience!\nMy nails are cute, my feet are soft, but its the people here that will keep me coming back! We came as walk-ins and got lucky end of day. Carolann did my service, and she did an amazing job! Jimmy worked on my friend, and they were both very pleasant and friendly.\nI would absolutely recommend this place"
+  },
+  {
+   "a": "Paige Button",
+   "s": 5,
+   "t": "Everyone at JT nails is the absolute best! The attention to detail is unlike anywhere else. I had a nail emergency for my wedding and they saved the day. Cant say enough amazing things about them. Get your nails done here!"
+  },
+  {
+   "a": "Bonnie Lewis",
+   "s": 5,
+   "t": "Had pedicure and manicure today. Very courteous as I was a walk-in. I didn’t feel rushed. Technique gentle and thorough. Very knowledgeable and technique demonstrated precision and expertise. My tech was the owner but I did not get his name. I will definitely return."
+  },
+  {
+   "a": "Aleesa Williams",
+   "s": 5,
+   "t": "Clean, friendly, and relaxing atmosphere. I've never had to wait with an appointment and they are always accommodating to my needs and requests. The foot/leg massage, exfoliating scrub, and hot steam towels are quit rejuvenating."
+  },
+  {
+   "a": "Julie Hutchens Delesdernier",
+   "s": 3,
+   "t": "Pricey for kids but friendly staff with great massage chairs and lots of polish color options. I wouldn't rate it the best but good. A bit of a wait even with call ahead. Masks optional. No temp checks. Easy parking. Could do without the music. Something more calming perhaps."
+  },
+  {
+   "a": "Amy McMillan",
+   "s": 5,
+   "t": "Best manicure experience. I changed my mind from full color to French and they were able to adjust. Nails look so good and the attention to detail was fantastic."
+  }
+ ],
+ "score": 70
+}

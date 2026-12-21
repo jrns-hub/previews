@@ -1,0 +1,67 @@
+{
+ "id": "HV114",
+ "name": "Taqueria Gonzalez",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "525 Kanuga Rd, Hendersonville, NC 28739",
+ "street": "525 Kanuga Rd",
+ "town": "Hendersonville",
+ "phone": "(828) 216-4150",
+ "hours": "Mon 9 AM–5 PM; Tue 9 AM–5 PM; Wed 9 AM–5 PM; Thu 9 AM–5 PM; Fri 9 AM–5 PM; Sat 9 AM–5 PM; Sun 9 AM–5 PM",
+ "rating": "4.6 (342)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjW1-WTxlTaPbgKDVLQKFw8BQ4Ej2HXayZ44c1V6cgfSQfTaBThksiIggp8lLxxerOBz2M0A_npXb4uyYGqB9N7MsUK92HxKQYZXuJluPMWTpoSlQ_WYFAeXX7f_PnZN3pLKGe3=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPf1G3UX8n_0Hip1YqEmNNJ_rIhDWG7Ga5bQgMY1h3kpDbNzwb-eic1r8DTard-hhweaTpzVaxD6oWxIp3go0VINRs5lwQNgCLscc-u8dD3R0JMdGT0RPf93SPGd0p8uSGOv4WJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNOpxCUN2Hxr3UsV12TyPQIPNYWuuGCcZAPllY8ZHkb-tlwaFZm7slCNEU7gAbsPFK4TXgoL7oyCqNoVYZZt1hj-Dsn34TtgYPCbYooV9i75FMBkDG3szfecZiqHhzEwq1PuuH117LxpSXc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOwQ5xxBqNGJGvmo0-bw4YMzwGzovD2mDGqtUf62z5UEj2nKCMWZuAWi0N-IcIu1ONJpoty_IwZVAJIKiVWScaGWlK-zpceHLrK6-r4KyL9KPs2oiJkEtYl8piT8CzYZ-6cxao=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMrz7qXb2C85dX4wmqX17eH4KnrS6O-JtF9HyzgrkF3Tv4Y4clv1p_Vr-LrVlxCHpn3C24XwYVGldmmRgbuRK54YgiNnky3imTpAtre5tKTQrWPoocgbB9dYhHwCY73_UUxM_Ml=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPk7GtZVdXmWeVL2Fut0qu8brIbHhqfGiEaF4Ymy-sj3Y3b_lcTU14HmPNs9Zmmr5VhFGh2bMr8bILaucmJDsCDNsIzc1jrjYYvrweDfG4mdBwz05GYij4Dz7fVELt_61Zyvrg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPSffICqK5-yLJcxxpiFz4TBM3LThzcAvMqL54d6bkTmCCVqt9tAT8AtLPQPEFr9nl3YH5OfZ-VKt2yIIBVmpvSzFIQK7LadxGz_BOdCS535-TncOvihVIvuX2NnlSlWNpw3OnX1Q=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Tiffani Anders",
+   "s": 5,
+   "t": "Listen. I grew up around a lot of mexican influence and eating a lot of mexican food. This place is the best place in town to get tacos HANDS DOWN. If you dont know what something is on the menu, just Google it. They are mostly Spanish speaking and they are so wonderful. Everything has truly incredible flavor and they really work hard to put out amazing, quality food. This is the only place in town I will take loved ones for tacos."
+  },
+  {
+   "a": "Autumn Brand",
+   "s": 5,
+   "t": "Holyyy mooolyyyy!!!\n\nWe were looking for some authentic Mexican food and saw this little place had decent reviews. You always know it’s gonna be good if their outdoor sign doesn’t match the restaurant name 😂 but these peeps know how to make some dang food. Best lunch I’ve had in years, and don’t ask for chips unless you want to look like a silly gringo, no but won’t even care that they don’t have chips because the fresh tortillas are unmatched.\n\nGO EAT HERE, and don’t be intimidated if you don’t speak Spanish. They were so nice and helpful!!!\n\nWill come back. I’d drive 4 hours just to eat here again.\n\n♥️♥️♥️"
+  },
+  {
+   "a": "Peter Lenoci",
+   "s": 5,
+   "t": "SNAPSHOT = Excellent first dish and looking forward to trying more - details below.\n\nHandwritten menu is in Spanish so diners might not immediately recognize all dishes. Ladies at the counter are happy to help with ordering.\n\nHad Carnitas en Salsa Verde. Excellent! Pork was tender and very tasty and green sauce had great flavor and textured heat.\n\nI will be trying more dishes here. Can't wait!"
+  },
+  {
+   "a": "Phil McCarthy",
+   "s": 5,
+   "t": "Amazing. I stopped in after a mountain bike ride. My Spanish is terrible and I was afraid to even try and use it, but everyone was super helpful. I kind of regret not trying the spicy pork tacos, but that’s a great excuse to go back. I’m pretty generous with the five star ratings since if I don’t have something nice to say … but this place is five stars all day."
+  },
+  {
+   "a": "Danny Buraglia",
+   "s": 5,
+   "t": "Always excellent. The Pollo mole is a must have. Tacos carne asada and enchilado are really good.\nBest Mexican lunch  in Hendersonville.\nFamily spot with lunch ready made and quick to plate."
+  },
+  {
+   "a": "Steven Dykstra",
+   "s": 5,
+   "t": "Spectacular food, speedy service, and welcoming environment — couldn’t recommend it more.\n\nTruly delicious Mexican food!! Hidden gem in Hendersonville."
+  },
+  {
+   "a": "Ezra",
+   "s": 5,
+   "t": "AUTHENTIC MEXICAN at its best!  This place is incredible.  Fresh food and amazing flavor.  Beware of the spicy dishes, they will light you up!!!! In a good way.  Friendly service, cozy dining area, will be back for more!!!!!"
+  },
+  {
+   "a": "Rebecca Dean",
+   "s": 5,
+   "t": "Cash only! This place is TASTY!! I will definitely be back. Parking is tough (if you can find somewhere close and walk, do that.). Only one worker speaks English. He was awesome and very helpful. Some of the customers were also helping me understand the line and some food options. I was out of my comfort zone with how quickly things were moving, but someone around was always there to tell me what to do. The tacos were amazing. The spicy beef was top notch! The red, spicy drizzle we added put it over the edge. Fantastic place! Next time, I’m going to try their soup."
+  }
+ ],
+ "score": 70
+}

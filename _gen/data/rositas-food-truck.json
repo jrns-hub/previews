@@ -1,0 +1,67 @@
+{
+ "id": "AV051",
+ "name": "Rosita's Food Truck",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "555 New Leicester Hwy, Asheville, NC 28806",
+ "street": "555 New Leicester Hwy",
+ "town": "Asheville",
+ "phone": "(828) 423-6812",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat 11 AM–8 PM; Sun Closed",
+ "rating": "4.7 (248)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6LAXwgwS5T8HoNkvCPeppebVO2lJLYBFm-2S5wfzd2ZH1S-iZR_f1X7SpcSLa5nE1nSd7v0X71e8M0X952S000zt0L3t_v9XsY7eLORR0ObfP-xYmi_6yhJNIvSYVcDPqQ9bssj_XFv5z=w3060",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPqEgCfOcunfRJZFckCdEAH0xl8GLVXzC2m3bjvlVGGYnnMe1xz2tzBQcePuWb_l96DieigyhxW0-Si182d0jqwC-sfR2oWzDVfe29EFZT61EOdMANWkKSK7zWIb5SgU5dlceWZ5gMBLQ0U=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN_H3U1-hEEvJOE2cueHZfs2g4XRRB-W8ehqi7G5Lz5nvzO6weEqyUH3F9Z9h_O4hb89h59TU_RudvkYf4MqW0dEuVZUBRS7bj4q8WW3DTFl_6wdsxYV0SxJE3pUf8J5DB-_K1l=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOlCCc4Xd3rMS0ahAoH07-7pdu9SPOa2VDE3HRU_YD0DfAWkKlfhO8Eb9dDgzzLl-h9anE4Oz0Kq60_Y2EbJ3NmnCvqE8IaxURoFUyRPH_2ExwOH51V8qYhnCyJCcXPnzgdB4g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP7FDhE2mFGl5S6m5_K9xMXo6msEtSneA6-2Uu1_54-0Pk00cMCaT4oQm3Y1eUhz4lQcgfARB2mn4AnS0Tlt7HDyGJ4gOwtx_xHnfkPJPvBO4nCrYoABjN0Ai2MTGL-btCRXrc0Og=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOS0nZshaLmkbOgqk9czMyASoV--O3JFYoVT5q-jNKOJ5kh_UGPGRVbhduJccwezyzupEvvNdtDRqv1O3l0SwfygUxSKCjJhAn7I4JtN4AOxa2oo2_oGUtVQZFvDqCZn1TggLE0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO1tTjj2gYTooWpcXj_N0BFImtaVV1I0sQkn07IVcvkbsxKSOQq1-c0-IYyU_g-ZibT85SXF5XcNOCn8o260k6zePZt-GeQVHl-y-6UsN805us-HM9wJ4hrfkJ5gqBZUDSB3sb3=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jordan",
+   "s": 5,
+   "t": "The cabeza and lengua tacos are fantastic! Cabeza can be a little hard to find near AVL, but this is convenient and delicious. I like that they give you a buzzer so you can wait in your car. The restaurant they own right down the road (Rosita’s) has the best menudo rojo on weekends."
+  },
+  {
+   "a": "Isabelle Sloan",
+   "s": 5,
+   "t": "Was driving down Leicester highway and decided to randomly stop here without looking at any reviews. IT'S AMAZING!! I got the chicken gordita, which I've never had before, and it's just so flavorful. Really large portion, too! Could be for one really hungry person or shared with two individuals. Great deal for $11."
+  },
+  {
+   "a": "Pavel C",
+   "s": 5,
+   "t": "Their food is the best 10/10 I get twice a week steak and chicken quesadillas with hot pepper so good"
+  },
+  {
+   "a": "Stacey Vargas",
+   "s": 5,
+   "t": "Delicious authentic burritos, tacos, gorditas and more! Highly recommended local place. Portions are huge! Always comes out looking like a fancy restaurant, but it's just a food truck with a permanent picnic shelter set up. They take cash only (fyi)"
+  },
+  {
+   "a": "David Malchow",
+   "s": 4,
+   "t": "The Carnitas (pork) Burrito was full of flavor, the avocado, other fresh ingredients and verde green sauce were all very good. Most of the tortilla was completely burnt, but the parts that weren't tasted so amazing. The onions & peppers were overpowering all the good stuff, but that's just my opinion as Lebowski would say. Service was decent enough, waited at the picnic table area. I'd recommend it, but I didn't have the same 5-star experience as most people have had here. Viva taco trucks!"
+  },
+  {
+   "a": "Stephanie",
+   "s": 5,
+   "t": "Cash (or Zelle) only.\n\nI tried the $3.50 carnitas taco and it was tasty! A good portion of meat, a big side of salsa, and the tortillas feel handmade.\n\nThere's a few covered picnic tables which help with both the rain and the sun, and there parking. Just watch for deep potholes.\n\nDef worth a stop if you're looking for solid street tacos. I'll be back to get the burrito. They make 'em proper - without rice."
+  },
+  {
+   "a": "brian miller",
+   "s": 5,
+   "t": "we read about this place being authentic and great so we had to try it.\n\nI have the beef cheek burrito and it was fantastic!\n\nthis place is definitely worth the stop, and don't be surprised to have a filling meal with possible leftovers"
+  },
+  {
+   "a": "Ally Northam",
+   "s": 5,
+   "t": "This is my new favorite spot and can’t wait to go back soon. While I was ordering I could see the tortillas being made to order in the kitchen. I got a chicken gordita and a chorizo and al pastor taco. Tacos were great and the fresh tortilla could not be beat. The Gordita however was enormous! Literally as big as a dinner plate. The chicken was very good and seemed to be like rotisserie style. Will be back very soon!!"
+  }
+ ],
+ "score": 74
+}

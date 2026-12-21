@@ -1,0 +1,69 @@
+{
+ "id": "MG026",
+ "name": "Lucky Girl Coffee",
+ "kind": "business",
+ "group": "food",
+ "cat": "Coffee shop",
+ "addr": "2511 Soco Rd, Maggie Valley, NC 28751",
+ "street": "2511 Soco Rd",
+ "town": "Maggie Valley",
+ "phone": "(828) 944-0307",
+ "hours": "Mon 8 AM–4 PM; Tue Closed; Wed Closed; Thu 8 AM–4 PM; Fri 8 AM–4 PM; Sat 8 AM–4 PM; Sun 8 AM–4 PM",
+ "rating": "5 (76)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/share/17nparmrJJ/"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOmlvMP2PzrCESXYc8QdBw0FDfEsGdmegeOWWYcnTe1iY_PeELPbZte-StD1eT8JMZRyJ5jhakw4E-i4e26iyvvlw5Zl_BJD6hxptM7SDuJ6Ofr6UJUp6Kr2k2LhgN-ZC0MQqbxAZvQIvE=w3106",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMq0CndUfHWxdJvv3PCkb1BaknHHwLIoMsw-DJIekoXIOAZxs23m-6k3v66dqyqLx66uoHu8vgie9U89eQB7DKVGMOxaik5xGX09_lPWCOZKxnjbG0BlLZpnUx6Ujg-UHatkF5TdF8voFNv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNzlcEEWvxdjvpXXfyctgWFAiOSzPItCcpetRRpHZ6hmDCq5Gl2Oq0B2Gx0ixumYMNdxYaE1v-6TSrfogka8ivcUq27b0xE0A_SB7BR8rdI7plzBXGgKIlzk79SNJkdnTOscNIACgDPofg4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOsbC5eCsisz-lMFaP6T0cD_xAqaGefAx05YtiXrEalqSVK52f_cH9AWVsyiV9TPuYp8DWd3CP2ySHI7NFY4N0S4Ob9mQXvt5HHwWrQ7OUr_RRxY9UUMcRNrwXZAzTHxYZx0gxSzyoMsdc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPErKjRJdT5P2UmZWz7DtKzPb2kb9A6Z-NMZ6EI0EzwZZ4Xl42ISm308Bx1uYaxn28yi7F9s0V7KVJMJ6IMg4US7QgVJDCFoo4ywS9oYhEFqTiiYV9oQD0KG5wqchVgL1uMHdsiBBcr3RzK=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOmpXbYVfqD9ndBPuG_WmKgxX_lC9NsHVTSp0fLK5pn1qchvUXuj4ryXigDLj4K09wFZBQJPZoBSnyiR6qYBlWJ6kEturXV0bhgDHJ0Ge82tua-Vokb48gA6X9Q5v7GxsN0-RvLXOM9GuRR=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP4fIDscaan-9qY8J4jUTnYT69uYf0xL4VWEPa1aLar5_5EVHoi1Hz_qqwtBROjMY92WRU2aJsZ6G3CamLE2Vxf1MhdUaXLY-JHLL-oH3hsTN-yDWa7tHq7VSiUEYrSPcxCP18kdQXrSh4=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Brian Price",
+   "s": 5,
+   "t": "I ordered a large vanilla latte which was amazing and their cinnamon roll was cooked to perfection. Will continue to come back here for both whenever I am in the area.\n\nBonus: the company is pretty great too."
+  },
+  {
+   "a": "Sam Drafke",
+   "s": 5,
+   "t": "The best flat white I’ve ever had. Leah, the owner of the shop, is so lovely and friendly. The vibe is cozy and she has created a lovely community for both visitors and the people of Maggie valley. I would absolutely recommend stopping here!"
+  },
+  {
+   "a": "Sarah Haynie",
+   "s": 5,
+   "t": "Absolutely love this place. The staff are absolutely amazing and welcoming 😊 the lattes and chai teas are great. The cereal and biscoff lattes are my TOP favorite so far! I also recommend getting a Tiramisu latte or Chai tea! Also grab a pastry for sure!!! The staff make sure your coffee is to your liking and recommended great options\n\nThis place is a must try it has been a hit each time I've come! 🫶"
+  },
+  {
+   "a": "Florence Adams",
+   "s": 5,
+   "t": "Amazing coffee and service! We stopped through on our way out of town and they were super nice and helpful, making suggestions for drinks and offering to adjust the sweetness levels if our drinks weren't \"just right\" (they didn't need to though, the drinks were great!) Would definitely stop here again!"
+  },
+  {
+   "a": "Brian McDaniel",
+   "s": 5,
+   "t": "Best coffee in Maggie Valley. Very friendly staff. Will be back 😁"
+  },
+  {
+   "a": "Jen Stoltzfus",
+   "s": 5,
+   "t": "Stopped here while driving through the area. Got a large iced latte with half caramel and half vanilla. I asked for it not too sweet and they made it perfect! My husband got a chocolate muffin, which they get from a local baker. It was really good. The service was excellent. The cafe had plenty of seating and puzzles on a table to work on. Will stop again next time we are in town!"
+  },
+  {
+   "a": "Jeremy Hendren",
+   "s": 5,
+   "t": "Stopped in passing through Maggie Valley on a Sunday morning.  Had 2 hot caramel lattes, and was the best cup of coffee we have had in quite some time.  Definitely worth checking out!"
+  },
+  {
+   "a": "Greg Goldston",
+   "s": 5,
+   "t": "Stopped in to grab an ice coffee,  service was amazing.  Ended up staying to relax and work on one of the puzzles sitting out for customers. Great conversation with server and other customers. Will definitely return."
+  }
+ ],
+ "score": 68
+}

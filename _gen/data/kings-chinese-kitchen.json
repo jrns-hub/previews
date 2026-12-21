@@ -1,0 +1,67 @@
+{
+ "id": "AR042",
+ "name": "King's Chinese Kitchen",
+ "kind": "business",
+ "group": "food",
+ "cat": "Chinese restaurant",
+ "addr": "2270 A1 Hendersonville Rd, Arden, NC 28704",
+ "street": "2270 A1 Hendersonville Rd",
+ "town": "Arden",
+ "phone": "(828) 687-1088",
+ "hours": "Mon Closed; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat 11 AM–8 PM; Sun 12–8 PM",
+ "rating": "4.3 (251)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhoQz_ixMvDLe4bSJz0CEffsZcsPAXquJJcX80OSDEtInpGKMDThIIwe7ok9Vv8GU7iuzX-5ZwyBAl_lHI5AReSJC2CMlfZjipcv1QYj39S8u8A5iZM9etUsBn4fClEF31oDH2M=w1625",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOYVzgTfGbuu1YUlRisQJ0kxUWrLoKwCivZLgv59NQ8MFmV9Yb3UBOz9oQblhFwAvRgG6pcJk7o1_qdTwEGgy_tEd-leOLIgAuUGeN_sZ7arUC3CGY61gaCyvbpx-duIEAoXV6k=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMmfnOt3i53--zdmhM-yg4Yx8kb7xzGhHi00IoRYARzD8yyIhqS_7O4EMRu1v7wt8sj1BnBqIfzFhPsyy4nHvIHfmLpLJ5o3rsyYLoq3ZUVfBtRZtLmbu5fPds0lHwussekESY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP5mH5cx3u88zjSdyHlRj3XdumCzXGVHK08h-Ay5WdFZGfX5jXBBGXhOA6xVsQNulBakr9szytV95whOEC6ZSlClgixvRbDeBpxlZbRGArgPInAUI66EnP13Yk40uYlJvbRh-4eEQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNcvLCdHexhUrCtymWkEnMu5DEd4ujutwFc1N6rVzeAuVfLI3e_EWu-TV18f1vvjIuMBxNjnNK-00pWN3ITKgW7xO42hzxyH2UapDxitbt45tSpSautfeA2r075j0MrN4EpDMM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPINjrIpb9JaPiuep0-DyNRIuqaaRQJazwHK_jIyPOeDgzE6d6rBaOT3RZ4oqWmY5be8QwQY95biqdyrq6FXeEyvwhR-hK198bHrx53jKJQh3BQhkXamKfgtBJ_AX0cOD7sPh5n=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMUZRXLuDntz749gza7jW1iyneemnh0muxdCY7AD5CwT_SrTyU2hb7kOzI6KBjKEMbvpZLJao7-JND1KnUm620wNfjJjYLn1MTqYqgw1fW1B723QoOZp4jOmgJXDwNJVbNRNJbd=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Phil Harris",
+   "s": 5,
+   "t": "Finally got to try Kings Kitchen in Arden today for the first time and it did not disappoint! Got the General Tso chicken, crab Rangoon and hot and sour soup. All delicious, we normally don’t like white rice but this was good all by itself! Will definitely be back to try other dishes!"
+  },
+  {
+   "a": "Jenny Stafford",
+   "s": 5,
+   "t": "The food is always freshly prepared to order and delicious! The owners are super sweet!  Best Chinese food in South Asheville!"
+  },
+  {
+   "a": "Manuel Carranza",
+   "s": 5,
+   "t": "Really good discovery. Total takeout spot, so don’t plan to sit and eat inside for more than a break room at work vibe. Great service, solid food. Had the General Tso chicken combo with white rice and a spring roll. Also got some steamed dumplings. The spring roll was okay, but nothing to write home about. The chicken was excellent! The dumplings were bigger than most places I’ve gotten them at. Overall, great experience and I’ve got a go-to Chinese takeout established!"
+  },
+  {
+   "a": "Paola M Nogue",
+   "s": 5,
+   "t": "I've gotten food from here many times. Hasn't let me or my family down. I always order the chicken lo mein and fried dumplings. The noodle portion are very generous even if you order a small! The crab ragoon is also extremely good- its on the sweeter side but always hot and crispy! And the cashier is always so kind. Absolute peak."
+  },
+  {
+   "a": "C Whit",
+   "s": 5,
+   "t": "Got lunch today was so good rice was off the chain and yes I've gotten bad rice at places we got general tso chicken and ragons everything was so good!!!!!!will definitely do a repeat on this lunch!!!!"
+  },
+  {
+   "a": "Joie Pod",
+   "s": 2,
+   "t": "Fast Friendly service, highly recommended by two locals, but not good enough for true foodies.\n\nDish was very bland, minimal, low quality ingredients, virtually no flavor, and over-priced. Much better off with frozen $3 dish at grocery store."
+  },
+  {
+   "a": "Donald Overby",
+   "s": 4,
+   "t": "King’s Kitchen in Arden, NC stands out for its exceptionally friendly, 5-star service. The staff is welcoming, polite, and genuinely appreciative of your business, which makes a big difference.\n\nThe food is good but not quite at the same level as the service — I’d rate it a solid 4 stars. Everything was satisfying and well prepared, but there’s still a little room for improvement to match how great the customer experience is.\n\nOverall, King’s Kitchen is definitely worth a visit for the outstanding service alone, and I’ll be happy to order from them again."
+  },
+  {
+   "a": "Kyle Whiteside",
+   "s": 5,
+   "t": "Food is delicious, portions are large, service is quick, prices are reasonable, and most importantly the place is clean. Would recommend."
+  }
+ ],
+ "score": 70
+}

@@ -1,0 +1,67 @@
+{
+ "id": "OF012",
+ "name": "Catawba Vale Business HUB",
+ "kind": "business",
+ "group": "food",
+ "cat": "Coffee shop",
+ "addr": "37 E Main St, Old Fort, NC 28762",
+ "street": "37 E Main St",
+ "town": "Old Fort",
+ "phone": "(828) 668-6161",
+ "hours": "Mon 9 AM–3 PM; Tue 9 AM–3 PM; Wed 9 AM–3 PM; Thu 9 AM–5 PM; Fri 9 AM–3 PM; Sat Closed; Sun Closed",
+ "rating": "5 (24)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3K-im_eh6U_H-fK8V60L07eG7uxGpkB-blpOKjHOQ_4DEN3Ti4VVDFYCyWX8q8b29PQJa47DjZErx8sTctTX3yWGbACS1IL4mmonndMHQ9N7bH2EJTG8DkvFHB3n32r3UPsJJKKQB-hRt=w1400",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvONVbfVpjmZArIZyPnX1X5GCL8BSqPVeXxs-I2RicYqzWuRPgi_2Fw4M1Mx4VXcXO1O9jETB4xRJtONwlp3n9cWSdgkO71zTFo9WWZRUZMwVpOFN4ppfnZjhkWCf9k705kdwoC5ks6Tp5G1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP-Epm6hdB7YbiNwHDO159P-nPOZxIEuJHwQUYISsDgfX2mBT5jID36vftBPmvf3Ta9hXpX9Sli9tbWCQ1JwjGM8pMFBjbQyqk91eOMU41I6pxL9_zY8AUZxhdupELt1e3SE7x6=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOIuvfjXJ6zjdtkg0zljtTyHyIfR6Tug5w2cFiRnQre-J7AAoSOG1MO8xNe-Kxmk-3qc5Ks4miVuB8EzMGxm-jBO5jIZLy6ECcXp2dW8N6O0t_H_K7K5CUn0UUaWdBSEnLc7Y11VEoUftEx=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOvzlg_nchRz8nUVlN4bJHnJJXdGZMX1SN4YL_-0ucoGKncnFrgBKwDTN3z-PEE8YUmzYVvPnrQgnVhQ78ptUZiv216LWx-oZLNUZ62XrVLEpTRXNONm5-QPCtYYqCaGsscUlmDHQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNAzkKGeIyKtRteBzurDdePrayJUzU36j0wuawxoXS2ezqKaMo2vO33cA1l6B8lacG8tF22QZvKBzTUSwv1FdaSDllLHr38dhc9QrX2ioBwrW4iYwiYZeyPcTVzDaFCLDxCb4AzrTOc7F2l=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMQgDARTXTUWR8nOBAiR9QUHH7DN1VAfzWwHT4CGrvhLYPvQlPxWf5HyT3JBFwQMeVc5wXpXAFvQK754wnRkVv4o-NZ_AwbtMRT-85I8K91KFF5x4r8lG9eVatE5L9emT12Rfs=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Juniper Odell",
+   "s": 5,
+   "t": "We rented this space for a work meeting. It was a great size for our party of 10 people.  Had a white board and screen to hook up to computer so we could do a PowerPoint. We will be back next time we need a central location for our team that spans from Asheville to Morganton."
+  },
+  {
+   "a": "Sabrina Moneypenny",
+   "s": 5,
+   "t": "We are camping nearby and needed a place to be able to take our meetings today and stumbled upon the HUB. Y’all, it’s amazing. Everyone was so sweet. The vibes were great. The coffee was delicious, my husband enjoyed his chai and cinnamon roll and we were able to do our jobs."
+  },
+  {
+   "a": "Zach Pile",
+   "s": 5,
+   "t": "The coffee at this shop isn't very fancy at all, and isn't especially cheap either. This also means anything fancier than a simple latte just doesn't exist here.\n\nThe place also doesn't feel very professional, yet this is kind of why I love it. When you walk into this cafe, it feels like you walk into a momma's kitchen.\n\nThe cashiers are the kindest folk, always happy to talk with me and are amazing people. While they might not have the fanciest anything, they do their best to serve and get you what you're wanting.\n\nI'll be totally honest though, I don't come here for the drinks, although I do buy them, I come here because of the people and because the place is always quiet.\n10/10"
+  },
+  {
+   "a": "hannah natour",
+   "s": 5,
+   "t": "We stumbled on this place after swinging through the drive thru at GoGo's on our way to the mountains. Terri was so kind and carefully made all of our drinks to our liking.  The coffee shop is really cute, minority owned, and they serve Counter Culture coffee."
+  },
+  {
+   "a": "Locke Revels",
+   "s": 5,
+   "t": "Support sustainable Appalachian rural development projects! Good coffee, good snacks, and amazing people. Super hospitable as a coworking space and very nice to have in the area."
+  },
+  {
+   "a": "Sydney Crary",
+   "s": 5,
+   "t": "The staff and latte was delicious. I loved hearing how the business came to be about and that it's a non profit! I can't wait to see how this business flourishes next time I am in town!"
+  },
+  {
+   "a": "Jacob Cooper",
+   "s": 5,
+   "t": "Quaint and cozy coffee shop right in town. Janet was incredibly kind and makes the place feel special! Great place to stop for coffee and sweets."
+  },
+  {
+   "a": "Chris Sinclair",
+   "s": 5,
+   "t": "Cool little coffee shop. It's beautiful inside and the coffee is amazing! The only thing better are the people! Definitely recommend!!"
+  }
+ ],
+ "score": 67
+}

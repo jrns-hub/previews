@@ -1,0 +1,70 @@
+{
+ "id": "SW042",
+ "name": "Quality Paint & Collision",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "2078 US-70, Swannanoa, NC 28778",
+ "street": "2078 US-70",
+ "town": "Swannanoa",
+ "phone": "(828) 581-0296",
+ "hours": "Mon 8 AM–5 PM; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu 8 AM–5 PM; Fri 8 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.9 (51)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/qualitypaintandcollision/",
+  "https://www.facebook.com/qualitypaintandcollision"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1H3xIgtzWksFmN84dEW_2hSl-75yNjjIRrXQQ77chrggI0N1VitGAKblwXElL0xEw2OHLw97UPFSUnXS418SnTpgADhswkbf4SHadSgwB4YSpWxcoTmUlXu5G-GV61omS9vr3Cw=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPlORMOEHkJm6Z3Bo1BnGew0kRQ8jO6-ShdCnTR0SYvb2T495zTg91sRAsXRMdt6iSySMJ--Ljd3_gvZ2eny4F4HvS1CKi5t10CI6Yi_ArQR6W2Fv5CZhK6qtD6V6f4wpDTd0olJA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP3wR15cj851_zXGU7KiCqextFHRzoRf9dHb-w0-XcwZDSyrdKT5hBzNgJRWpgLYjTMaByq1lr66IVtQwF4boqqY0YDZzzyrlusRiWn7oLM1bZ1NlkWODa4_pqohwROktEDtNqSww=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO9isT6G5ahdG1_mwGVU6xbBmlzZsxkDNxB-kweLBSA5Q8PEdiIOzF6RFfdCFtsetA6FtbV6vEikiYLDmEl5MvHZ3YzPxWwKfWECIkqPEcystmmSlq93PCyar7J2ZuBcBIZTbyy=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP_Avp9hhTGaBaeGlL9zuYqE9lrZsGv9YRRNGyykyGWZ_T8TCaJgAdHWR5t2IyuVg8x7yI2H5EH-hjt4wZ8VodzGrXCiquZAr0qu7wXSNO8lkZm-KL3FbPgyfGUM_fHWM_c9hXgDvmLgeo4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNipfxtN1XUDZ8znAmXSa2lGdTqeQDGjVK3mD8B4G0cBL-0jVYHNfXwgWiEbUGHMeLRcMD3HS5HoM2j-Qsnwcgoon8WiGLp-AFd2cpygoc2BFcEzHfOa0qe9Ju5APHiopRNaStHDnp5ZGqf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO2K1nWCrL83DtKW12qAQpTlJCs5HuFXt3kBWt0vaF60cWC0yr-b613Hg6u9pDXRaSW0AYrk-mgOskNB4Q7l0DhT0Wq4MRB1vGkacQTPCZXcu1jePNnCfvGpYP4NlZFki89IO0=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jo Anne Williams",
+   "s": 5,
+   "t": "I drove in with a 20 year old car that had scraped a pole along the rear passenger side and the back piece behind and above the wheel was hanging down. It was already 5:00 but Sam fixed it while I waited. I teared up to see what he did in such a short time. He said this shop was the best one he'd ever worked at and that's because his boss wants everyone to do quality work. He was kind, good, and helpful. I highly recommend!"
+  },
+  {
+   "a": "Brian Romano",
+   "s": 5,
+   "t": "Very pleased.   Great communication and talked me through the whole process.   Hopefully I don’t need to use them again but will happily recommend them."
+  },
+  {
+   "a": "Ben Engebretson",
+   "s": 5,
+   "t": "The fender and doors look even better than they did before someone backed into me. They walked me through the process and dealt with frustrating insurance reps so I didn’t have to do anything but drop the car off and pick it up.\nHighly recommend for paint and bodywork."
+  },
+  {
+   "a": "Mandie Carlson",
+   "s": 5,
+   "t": "Rodney and his assistant are a pleasure to work with. They do excellent work and I am always very pleased with the results. I’m a repeat customer and I recommend them highly."
+  },
+  {
+   "a": "Mallory M.S",
+   "s": 5,
+   "t": "See the before and after. They did a great job and at a fair price! Trustworthy and upfront about any problems that come up!"
+  },
+  {
+   "a": "Jazmine Giovanni",
+   "s": 5,
+   "t": "I can’t say enough in a positive light about my experience with Rodney at Quality P and C. My car was nearly totaled and he worked absolute magic to bring it back to perfection, inside and out. He is detailed, thorough, and helpful in every way and I would highly recommend his shop. Thank you taking such good care, Rodney!"
+  },
+  {
+   "a": "Deedge Garzino",
+   "s": 5,
+   "t": "After a second to QP&C, I have nothing but a positive comments for Rodney and his associates. There was very positive and timely communications from the shop to keep communication ongoing and positive and up to date.\nI have had 2 experiences since Sept. ‘22 and, from what I have seen and heard, this is a top notch business. Beside the body paint and attention to my needs, I realized that my interior as well as the exterior were given a cleaning. Definitely, not expected.\nHighly Recommended."
+  },
+  {
+   "a": "David Libert",
+   "s": 5,
+   "t": "Quality Paint and collision worked on both my wife's vehicle and my own. Rodney the owner communicates well and doesn't leave you hanging with questions. He is very patient and worked with me while making sure everything was perfect upon completion of the project. For what it's worth both jobs were front end work with the total exceeding $10k. Top notch and highly recommend!"
+  }
+ ],
+ "score": 80
+}

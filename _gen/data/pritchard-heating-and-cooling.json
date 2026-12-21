@@ -1,0 +1,40 @@
+{
+ "id": "B071",
+ "name": "Pritchard Heating & Cooling",
+ "kind": "business",
+ "group": "trades",
+ "cat": "HVAC contractor",
+ "addr": "1922 US-221, Rutherfordton, NC 28139",
+ "street": "1922 US-221",
+ "town": "Rutherfordton",
+ "phone": "(828) 286-0053",
+ "hours": "Mon 9 AM–5 PM; Tue 9 AM–5 PM; Wed 9 AM–5 PM; Thu 9 AM–5 PM; Fri 9 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.6 (66)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7rJZ4nzH_-ozzb30IZ8gq-Izqnq6MzyIVzg9r8dRNQHKgMlzEmZ_-FVwOcgqG0napdkfQV54xEPgWrlAaP3qJrdghg03ctiFDKueE7j8tsRNFM5JM4x7eNmKAfIxWwXwnwOGI",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5ani3B1PncnjOzz25iGFtOHmYsJdohBmsQd5asI85iZuHbDbJ9XhtTDDSSBs0oDPq1zFcbtxMYsIQYszcu7wmuVzyewaZDrk_VQd7MgI4-WRLwe5qAeBN22Jz3HENwQqPPJqLb",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7EJntqTtSjX5AejWVL_OM-GF0psmpciAi7VwBuhMbaYZIHLqGNLley7fbmSLuKIJipMM3gzcUmTnlHwLLW3SdTuV5oRPsoHBs7LxH52iIYwMXtHZgPSzxbUUlVR00rLlRPmTIA-A",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb79YSu79Hr7nQVsOh4lRKkGZKkeMcnMfB5WSuqU6nalKAoBzq06jkkuuUzyEOGGxa-i7i8TgKHo5hIF2Y2c_woF90Jc64poPF9xc6B6OwCakE6Lk7mitiSenRyjseZ5rZrT58fW",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7L0VRqOFt6WAdOPSRwrYqm3iLOyfvZrYyMQpMoUrh03oyi8fkrWJVbzJuShulsrV0g7eO7540L5XAS7Q6s-VskZ9Z6gutW7kgfK4M98GQAZQktCAhkhVyf22vGUGvneBSI8A2O"
+ ],
+ "reviews": [
+  {
+   "a": "Hugh Bass",
+   "s": 5,
+   "t": "What a great company!  Our AC went out on a Sunday afternoon, we called first thing Monday morning and by lunch time we had wonderfully cool air blowing through our house.  The technician, Harrison, was polite, professional and easy to work with.  I highly recommend Pritchard Heating and Cooling."
+  },
+  {
+   "a": "doug stewart",
+   "s": 5,
+   "t": "During the current 90° temperatures, they were able to quickly respond and repair my inoperable Carrier heat pump. Very professional and parts were on the truck! Faulty thermostat replaced and up and running in less than an hour. Everyone from the receptionist to the technician is very professional, and pricing is quite competitive."
+  },
+  {
+   "a": "Drew",
+   "s": 5,
+   "t": "This is the second time we’ve used  Prichard, Heating & Air. Jackie the office manager is outstanding and did a great job getting us on the schedule.\nShe’s also good with following up on the warranty. The installers did a bang-up job as well. We highly recommend them."
+  }
+ ],
+ "score": 50
+}

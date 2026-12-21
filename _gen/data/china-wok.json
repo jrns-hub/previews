@@ -1,0 +1,67 @@
+{
+ "id": "AV157",
+ "name": "China Wok",
+ "kind": "business",
+ "group": "food",
+ "cat": "Chinese restaurant",
+ "addr": "707 Merrimon Ave, Asheville, NC 28804",
+ "street": "707 Merrimon Ave",
+ "town": "Asheville",
+ "phone": "(828) 350-1206",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun Closed",
+ "rating": "3.9 (296)",
+ "desc": "Basic Chinese restaurant doling out typical dishes such as sesame chicken & Mongolian beef.",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGuu67a2c15AmsSO9o8Dd6dVpES8izqUbC8Wbw_n6g-gSUQX9VkVAdbqMOtp2TNqyN0Q3AW2hu5PHeLfLbXpC15l-lVO2VpVFIBFjPQpdPRlYkaGZNi__iDNuL5TKkSn6ZqIHr=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPjxFmh3QcldpOhvvF3HhchH_o2Wk9w_iLPkj4ov5zrToy_Tvc4i-NMUgte2xScb30HkT9_U1EVceWWi1NBVObcAJEloLIRef7I1IsSBq4XTP-n6jX8Py3DSfSNaxiZkXozTY3j=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPWVC4uwBb-L1nI0vTXES8IwcA5xpfy0AJvs2tLTfVuPAH9qVmItaqPutwdDcueRqP36L1iUhUw6vR_-vzmQwDCs0-TNxs-mRq54-RqSbf7QzwgHiNrYsNoNIqnwSbkFN2-Ne_x-A=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5Y7DO3wtf4QjCNoSr4pBYNn4Dak1IbR4y3XAHGRP4cCS_SlhzYeSNOoTsUHzrgk_icVG0XkRHXGQiSEIeho_C2bY6QWZ_QqgEVL2pNEU6CN5OZso62OJn4R1YcA4fSTFTkYUN61eGBpQA-a8P2d8RxwoF---zhKa9lXFc-JRwgHr-bjmXaD2ukA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5bxWZ5iMkF3VJjo6E_pXupL9851_mJ3LoaofrPlmPQsMP3OSLsTtp1wJvEdmjZLwYPsjMXujwbo8GqGSEYf_-MjSaaJUx7NaP0gu11wiqP0HKttHwTHV4K4J9bxa8o3bEwKz-RoT09A4glDqG9wEhtvSrN3y75_ACaYN5Fdj4zBZCArYz0UwOw4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN3U48cZ9LbzV7A3dk2UCwMlbgfFlczzQtAhayyl1oYnYpNTsGMcc2Mj0jOziU1EJhkbEuV2hhw9qeFL--W_UxMzeUzRPjL-lBiFXSJRTdk88XmMZgaZZu2DJXt61716R3cAQU1bA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5a0XL7y75WvOSwgq3e4-J_0yu6oaCgUoTpMnvveTsckD8qDblHEP0q5DHIRTmYsSQ69HSBhKTz0wUwNshP7Lfb1yRdHklzbjqaRZ9Wc9lRLLo2hBvFuL52ftkb5Dl5VMpW95aboSqjo68DFhziqLyOdn6-eRahcJezHgj1NngWY6_Su3uE0APc=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Valerie Owens",
+   "s": 1,
+   "t": "Got dinner to go. We had sweet and sour soup and won ton soup and both were so salty they were inedible. The chicken with broccoli had a terrible oily brown salty sauce. The egg roll was good. Wouldn't try again."
+  },
+  {
+   "a": "Stephanie Merigo",
+   "s": 4,
+   "t": "Never had any issues with this place before until now and I wouldn’t even say it’s an issue. The egg roll seems like it was cooked way too long so it’s super hard to bite into. Theirs some pieces of the chicken where it was too chewy. Other then That the food is great. I would say the building seems to need air conditioning. They had the door open up but with it being a kitchen in there it seems like they need actual air conditioning. Keep up the good work!!"
+  },
+  {
+   "a": "Heather C. Banks Eggert",
+   "s": 2,
+   "t": "I've been getting take out from here over 10 years. Needless to say, it's gone down hill in my experience unfortunately! Our fried rice had no vegetables except onions and in-edible,  so greasy and unappetizing. Stomach hurt. The containers were of poor quality and broke easily.  We spent way too much money for such poor quality.  I hope they gain better quality of food and better pride in cooking."
+  },
+  {
+   "a": "Nick Sutrich",
+   "s": 5,
+   "t": "Finally, a really good Chinese takeout spot in Asheville. We enjoyed some big ol' crispy egg rolls, excellent shrimp fried rice, and some really hearty, saucy beef & broccoli. Can't wait to come back!"
+  },
+  {
+   "a": "David Ellis",
+   "s": 5,
+   "t": "Love the food! Excellent veggie fried rice and pepper steak.  But I really love their egg rolls. The service is fantastic, and very quick!  We like to eat here when we.want something quick that is not fast food. I have never had a bad meal here. This is a hidden gem for Chinese takeout."
+  },
+  {
+   "a": "Spencer Swift",
+   "s": 3,
+   "t": "Against my better judgment, I ordered from here yet again. 10.25 per box of fried rice is excessive.\n$18 for a combination meal.\nI'm over it, I can't justify the low quality, lack of vegetables and flavor for over Americanized bland food any longer."
+  },
+  {
+   "a": "Lockie Hunter",
+   "s": 3,
+   "t": "They’ve gotten pretty darn inconsistent.\n\nWe always order the same thing (the Singapore chow mei fun). This time, there was hardly any curry. You can see from the lightness of the noodles on the photo. Also it wasn’t spicy at all.  Sometimes there’s far too much curry. Sometimes the curry isn’t even stirred into it and it’s just left in big clumps.\n\nAlso please note that my son ordered the sweet-and-sour chicken without the sweet-and-sour sauce, and you can see from this photo how overly breaded and fried the chicken is. When the chicken is in the sauce it has a lot more opportunity to hide how over-breaded it is, but without the sauce, you can see that it’s really over-fried and has a lot of batter.\n\nThis used to be our go-to place, for years and years and years, but recently they increased the prices; my Singapore chow mei fun was almost $19. And I understand when prices went up after Covid, but if you’re going to charge $19, I’d like to have a little bit more consistency with the quality. I am fine paying $19 for good Singapore chow mei fun that is correctly spiced, but not when sometimes it’s overspiced, sometimes it’s underspiced, sometimes the spice is clumped and sometimes there’s hardly any spice at all.\n\nWe want to like this restaurant again! We want to go back. We live nearby and we want to make this our regular to-go Chinese restaurant. So I hope that if the owners are reading this, they will take this as constructive criticism and examine the consistency of their dishes. Also, the sweet-and-sour chicken could do with less breading and more chicken.\n\nSaid with hopes of improvement!"
+  },
+  {
+   "a": "Sam Brown",
+   "s": 5,
+   "t": "Very good food, especially love the Sesame Chicken. It is a bit pricey but honestly the worst part about this place is that it's on Merimon."
+  }
+ ],
+ "score": 70
+}

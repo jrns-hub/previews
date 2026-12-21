@@ -1,0 +1,70 @@
+{
+ "id": "MG008",
+ "name": "Pop's Biscuits, Burgers",
+ "kind": "business",
+ "group": "food",
+ "cat": "Breakfast restaurant",
+ "addr": "3253 Soco Rd, Maggie Valley, NC 28751",
+ "street": "3253 Soco Rd",
+ "town": "Maggie Valley",
+ "phone": "(828) 944-0677",
+ "hours": "Mon 7 AM–2 PM; Tue 7 AM–2 PM; Wed Closed; Thu 7 AM–2 PM; Fri 7 AM–2 PM; Sat 7 AM–2 PM; Sun 7 AM–2 PM",
+ "rating": "4.6 (1430)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/popsplaceMV/",
+  "https://www.facebook.com/popsplaceMV"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Whaxw4RcicrMiewbbmHeEEA5WXQGompcBpOyNj4gjOyuNhVefn0XvHBymoKPKN2Pp0PEU0HpXplBMUkilTM7okSZjdiKpfhyPYo9egGG6GCSUn8ox_puuVKU3VNPSmtwhM7SxZiI5gGjjFr=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP3ZTg8jv9mIB-jsajcsal6p72jOPbGrWDO_KIspx4p64h3P5sT7fe7hlzOFEqeFBl6xpGiWUdDLASbGwHpwTdpP5lP3FS8PQVDv_rV2pMHSMpt1jFdHWx4kDg-7_BYwG9HM_AmSyGikTaW=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMXaCIYJ_3sR_X11dtEIgIXv-hbqtSUC9xTxS4IYGSKzyXnjjdm5u1ODHuuFgJkIAspNz5ODPAHf-WlvfQu-yiiJqgSBVYSQauy2kze_d03hEQZ9P_fQ5LTEObTGJBOMri9LwpcyDix9yJg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMh1WNg4qcA68RcIhH0nvGnBmBF2rS0fw62eeAYr0PQvB7FpVdBB8Gut1C7pbiaB4g2SO26-ievy-eD4KKmYNttVc6kMe9Ok8e3M8BjlLWLj0doZ5HJytJIiJvbsHZojcBvm-BOk_fPHomv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPdOmt-WYSgfWVVfGA4-VZT_ao5fjYW2M2Y7nuTjVTvWFTVDFfsMMhrRIRTfGBewbdHgJl4DVfGn4tmOSqbbwaWpeOg3t8YBy6keesKeArTK9wKLJ6cyWFZautRKcG1LbZuOHgegusd0L6C=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOFjz9x8l_bJlFXIWNT3RilBbAo4HG_uo9W3-__Fl87iJk3P4Rh-YG8Ud752S10phBNYJB3SLLgDkCXLj7n3E4xm-9wA9p7kLWlkgzaFKoBdcS8YK9y_GdoxsxWOu6k8hzDfKMM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPt1u1EffgFbNT9SPX5LW3PpcXin6KHoY09PrisW1igPAKNeya0ZWEkpmrsFibJ0Y7AL21n153vjpqzJiclgsjWi1ZU3V7NUxWm2r6Sd105e7iwqvn_atgfjPzjNr6bga7WbAUkVkCS34GZ=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Teresa Lane",
+   "s": 4,
+   "t": "Delicious! A local friend of ours took us here and it was so good we came back the next day and got the same thing. We started eating before I remembered to take a picture. Sorry. Home cooking at it's finest. My husband got two eggs, country ham, home fries, and a biscuit. I got two blueberry pancakes. I don't know what king of syrup they had because I always bring my own warm pure maple syrup."
+  },
+  {
+   "a": "Eddie Hendrickson",
+   "s": 5,
+   "t": "Brunch with my wife for her birthday. We were able to get seated as we arrived and our hostess was fantastic. The coffee was hot and delicious. Our meal was perfect and the portions were perfect. The restaurant was clean and quiet. I highly recommend Pop’s!"
+  },
+  {
+   "a": "Brian Herring",
+   "s": 5,
+   "t": "We now make this an annual stop. My kids love the gluten free pancakes and I love the regular pancakes. Honestly though the country ham is my favorite item here. We make sure we leave right after church in Cherokee to get here by 1:00 so we are an hour before they close. It’s becoming a family tradition after the kids trout derby."
+  },
+  {
+   "a": "Kitwana Warstler",
+   "s": 5,
+   "t": "The most delicious breakfast my husband and I have ever had! The service was excellent. The waitress were so sweet and attentive. It was so good we went two days in a row! Pop’s place will always be special to us. We traveled from Illinois and will be sure to come back whenever we are in Maggie valley!"
+  },
+  {
+   "a": "Diane Czypull",
+   "s": 5,
+   "t": "Quaint local place.\nWe had a brisket sandwich (fabulous brisket), grits and catfish (delicious breading), light and flaky!\nI didn’t love the biscuit, but I think it was because it was at the end of the breakfast service timeframe, so based on the rest of our meal it was probably much lighter early in the day, when it was fresh baked.\nThanks for a delicious midday meal."
+  },
+  {
+   "a": "Karissa Jefferson",
+   "s": 5,
+   "t": "WOW! SO GOOD! I found it just looking at restaurants on Google Maps and it looked/sounded good. We love little, homemade scratch food places so it looked like it would fit the bill.\nWe tried a wide variety of food and everyone liked it all! The servings are a good size for a good price. The waitress was FABULOUS (and we even gotto see \"Pop\"). Our drinks stayed full. The coffee was tasty.\nAt our table we had: and omelet, brisket hash, fried pork chop, founder, sourdough, biscuits, eggs, tomatoes,  coffee.\nMy one suggestion would be to have apple butter and/or honey available for the biscuits/toast!\nWe must have gotten there at just the right time...only 2 tables were full when we arrived, but the whole place was full in the middle of our meal.\nIf we return to Maggie Valley, Pop's is definitely on the list!"
+  },
+  {
+   "a": "sara ulloa",
+   "s": 5,
+   "t": "We stopped here with my husband during an ice storm, there were not many restaurants open but this one was and after reading the reviews we decided to give it a try. And I’m very happy we did! It was delicious, fresh, and the service very kind. I ordered a veggie omelette 10/10. I also tried the biscuits and gravy, and it was so good too!\nIf we’re back in Maggie Valley, we will definitely be back to this restaurant.~"
+  },
+  {
+   "a": "Ed’s Adventures",
+   "s": 5,
+   "t": "This is a hidden gem right out in the open that is worth the time to stop and dine at!!!  Pop’s Place is a cozy eatery with breakfast and lunch. The atmosphere, food and service were fantastic. Well worth the stop for breakfast.\n\nWhile not attempting to eavesdrop on the conversation between Pop and the person on the other end of the phone due to the size and accustoms of the dining area. I had the opportunity to hear a Popism and will share it with the world. “Don’t cry for me when I am gone, if you can’t love me while I’m here”. A little deep. But let it sink in. It’s that type of old school honesty society seems to lack"
+  }
+ ],
+ "score": 72
+}

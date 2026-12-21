@@ -1,0 +1,67 @@
+{
+ "id": "MO030",
+ "name": "Uptown Wing Bar",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "116 N Sterling St, Morganton, NC 28655",
+ "street": "116 N Sterling St",
+ "town": "Morganton",
+ "phone": "(828) 475-6665",
+ "hours": "Mon 5–10 PM; Tue 5–10 PM; Wed 12–10 PM; Thu 12–10 PM; Fri 5–11 PM; Sat 12–11 PM; Sun 12–10 PM",
+ "rating": "4.5 (127)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbxQuirRC9t5N5gqjJzkXpo0vRM_6FJiT6q0tYHWoOr7jpMBui78aC_Qd7vYquPy1B74Pj89KfAvCtbk5gmoCCy-z-eQMlY94UB0ImKROjgSkPLVQeJ5I7I60XsRw9j4TEXOGJ=w4096",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPd-Snbw7Py5M0Fj4kdxpidM0dSIRPoyfrF8q-w2rHBdNH8WugXzf-XRYq-VQh-jTvA_EEWS-Uta2i-3KyaGBhza8v2-rj-i4D_rgev8E1LHgzHBUWjGh-5BCA8eQAAuw7FICumGQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP-xOZKveNOKvO0QKTkECsYCh9_xxYvP8v1jIeeywIQPBcuCtlutI-uRDS9FSqZbcw9qJ645kYm6F7E1uIgeky6iFWeL3Nc_fiycZ_4mG1TbNW59Yuf46St2SFdJmgIA9bJzkaKKQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPfS4hGYGX9jbqvJ1ds0EkkGAwlXekgb4vxomzu1Nmeiesx2HGXZ2hwx0kQxUZEcJaOSSx4fNZiKizQ_BIOBq0DnVM82hTyztJij2vt90TuwRY3f_Ji9dQYzjA1HS1xu0HSomRXjo-ImrU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNpHkFiLGluhtfNT8UTxjp5rVotAV5pHO3A7qDzb3TNR29wrO3DP9XM8Xsawc9e3P7-Jxkl7_g5pjr20nEco84378wW_Ch_z2Zaz4Jq_18MtG0OBq7MJ0gS8X5PS6B-z5Gq1LOe=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO-zfgPM-WJczVY-LdQN-MLFNEtZ1Qj0WBw6wSUDL-GsWBRIcHV-oSGo5HOtu6Ihgfzp230VTaPII8ini8z8dL8fhFk8RsE0tv80OwF63oiSs67Ljc8zv92T4MGPuV1DmAhRMRzwDpMsvwi=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOIaBJy_FbCCLFGeViZd4_xPjG1ErPFQtiSwzzhdGdOyBwlvy__uL5NgPuYtbEUF2dWFaatezH7bzkiqK9MMuNvGGncbw6C0E4TaEfZBOh2bJ8kpGYim6tgG1N-mY_bCL4pSDqjXB1UchBX=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Lisa T",
+   "s": 5,
+   "t": "Went to Uptown Wing Bar, so my husband could watch his team play.\n\nLet me tell you- the servers were on top of it at all times, and the kitchen also. The wings came out hot, quickly and done. Delicious!\n\nThe servers were so attentive and busy and …did I say attentive? And they noticed everything…quickly. Like what team shirt you were wearing to help you find the best table with the best view.\n\nYou never had to look for them, because they were always there and asking before you thought it!\n\nI got dry rub and mine were crispy and steaming hot(temperature). And crunchy! I enjoy crunchy. I got 6 dry rub Frank’s Red Hot and 6 Honey Jalapeño dry rub. My husband got Hot Buffalo (wet sauce).  The wings are $1 each before 4 pm every day.\n\nMy husband got some kind of beer on special ..not sure what.. I got water\n\nEnjoyable! And my husband’s team won\n\nDefinitely recommend….great wings! And lots of tv screens on all walls\n* I have to say everything was beyond perfect! My husband and I was just sitting on the couch discussing that he can’t remember a time in a restaurant or bar that the waitstaff was that attentive and focused on their job… they are not chatting up just one customer, or watching the game, or on their phone .. they were constantly working and clearing and asking everyone what they needed. Shared tables and orders. We were there the whole game"
+  },
+  {
+   "a": "Lori",
+   "s": 5,
+   "t": "There was a parade the day my family and I tried uptown wing bar, so it was crowded and a little bit of a wait. Food was really good. One thing we tried was the chicken taquitos.  They tasted like Chili's southwest egg rolls. They were really crunchy and delicious. Everything else was good too. So many dry rubs and sauces to choose from. We will try again another day. :)"
+  },
+  {
+   "a": "Jennifer Curtis",
+   "s": 5,
+   "t": "So many wing flavors to try! Well over 50 dry rubs and about 15-20 wet sauces. Fantastic prices, great options, veggies are fresh, pub chips are legit, fried mushrooms are dope and the donuts are fabulous! I had the bang bang dry rub… very tasty!  Can’t wait to try the mango habanero 🙂"
+  },
+  {
+   "a": "Ryan Kurtz",
+   "s": 4,
+   "t": "So many flavors to pick from.\nHad the spicy peach BBQ and hot Parmesan. Made my nose run and sweat.\nNailed it!"
+  },
+  {
+   "a": "Stu Myers",
+   "s": 5,
+   "t": "Stopped by here while in Morganton with the wife. Over 100 different flavors of wings. Moat of them are dry rubs but still have a good number of sauces. I tried the Carolina Gold and Mango Habanero sauces. Wings were cooked to perfection and sauces were spot on. Also got some mozzarella sticks that were just perfectly cooked. Great place to also watch a game as they have several TVs. Definitely will come back the next time we're in Morganton."
+  },
+  {
+   "a": "TuxedoKat Imaginarium",
+   "s": 5,
+   "t": "Fun, friendly and delish! Grabbed a beer and hung out with the town in this dive wing bar. I grabbed some chicken tenders with wet Parmesan garlic sauce (one of over 100 sauces/rubs for wings/tenders). Me and my Boo spent some time on a Monday, which is only one of the only places open in town to eat this late! Highly recommend for everyone! Seating inside and outside!"
+  },
+  {
+   "a": "S Y",
+   "s": 1,
+   "t": "The first time I went about 6weeks ago wings was absolutely amazing. But today I went and they were horrible no seasoning on the lemon pepper.  I asked for extra extra crispy they gave me the total opposite  the buffalo had no sauce  on them at all. 26.00 wasted  sooooo disappointing."
+  },
+  {
+   "a": "Erika Jones",
+   "s": 5,
+   "t": "Had a great time for lunch at Uptown. Over a 100 flavor of wings and great tacos!! Great 🎶 🎵 and fun atmosphere!!"
+  }
+ ],
+ "score": 66
+}

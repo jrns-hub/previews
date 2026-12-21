@@ -1,0 +1,67 @@
+{
+ "id": "FL077",
+ "name": "Amazing Grace BBQ",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Market",
+ "addr": "3937 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "3937 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 772-0674",
+ "hours": "Mon Closed; Tue 11:30 AM–5 PM; Wed 10:30 AM–6 PM; Thu 10:30 AM–6 PM; Fri 10:30 AM–6:30 PM; Sat Closed; Sun Closed",
+ "rating": "4.6 (13)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgX3n9mXfJIZxI7Bj7zw0y--sTXO3W6PSTmpMC0uZMqVzbMKtMb-nqu8CnMmJMnXhNu8PSYxaHi1tRZr4cwr4NmakFZML-NA8w6BRaxy2quZRLFK6tThY1Ivf3SgupzHDozaAyM9RN3gYHj=w8144",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPP8itiSVcD62mtwu9Qn0UifajU4hmqiXskLccR16buKumhhuaV6u2-uZ82nfTRA5EyHzW8UOWXuOOVy8cSWufDVwEns0NBKwmmdzR4FeweV-AHv14y29SDx_dq5ABwiItaGCM2Km1KNQHC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMhF7RYrW4PVAMlI4-0UW0a_SS1H4TAbcyrLbM9NbTIFixYMLNUHHlTjjvtGIoo6BUhvI68LnqkjY89zGFZOy4jotS8G9jOyyzHCvQUor1i1T2J5BhI2GEqUmp_xQDr_5KVPzfI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOWyJy1T2AowZ1ViN_YR6GKJqTtZ33lhwRPQZsiRc9BxmEqThgAdkUW0E38SjXSoK92t7Hfu1w3cyJEQJeDA7EnNvlI2yqwMU3xtvWc4yjdxow9HC9aL3PaPYqnaD6cY8L11KkvUWZcBG7R=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN9Lvm7Z9Args5bsI9xUapw6Fx_ifBxS-G6L-cg2ONUAmtMU2zppuy9kmOZEvoWldGR1ZS3Tzc5luAX4a_8Qjs7fSaH37Zz2upgI9V6gxu5z_bhApdTUjJZ-DoGo8cJpelk3usi=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOWyiiKe2-_N0A2oPG-UI-UqnAt6gETSDxQDJi5SOehvLTAvTMZrYzq1upqNBWOHo7n9TVDqlaGa_Pqd81pStuh93PPXdKi1DwxDJD47_fYj6p-6S1K5kq9fajNqCeXOtNR3-g=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPDgjcAL8W0SMkJ1m7cFNpIFH4EKRPdwbHhkbLI43lBpVjwRKgCfwtJOI7MteyTr4lc0Ynnh3-8-vo3WSj6BhZElfoiZUn73hmPdkXUueNlWmTvWZ5RqE3BFekXjujbV1rAGXyq=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Anna Hallett",
+   "s": 5,
+   "t": "GO HERE!! Best pulled pork in the area.  I don't typically get pulled pork because I hate being disappointed by dry flavorless meat.  That is NOT what you will find here.  The pork was so moist and flavorful, you will want to lick the container.  Also had the brisket, it's will melt in your mouth.  Potato salad was super creamy, collards were perfectly seasoned, and the smoked cabbage was a surprise favorite.  Good size portions on the combination plate.  The guy who runs the truck is super nice, down to earth and made great suggestions. We will definitely be back to visit him."
+  },
+  {
+   "a": "nia 0412",
+   "s": 5,
+   "t": "Killer bbq! Got the slop bucket with pulled pork, potato salad, beans and coleslaw with his sweet BBQ sauce. Its a huge portion so my hubby had to help me finish it! Def make your way here!"
+  },
+  {
+   "a": "Amy Campen",
+   "s": 5,
+   "t": "The BBQ at the NCDOT Christmas party was outstanding. Everything was cooked perfectly and full of great flavor. It was a big hit with everyone, and many people went back for seconds. Thank you again for helping us we look forward to working with you for future events."
+  },
+  {
+   "a": "Vitaliy Kushtan",
+   "s": 5,
+   "t": "Brisket sandwich was absolutely delicious. They are open on Wednesday, Thursday, Friday. Card payments are accepted."
+  },
+  {
+   "a": "Mississippi John Fahey",
+   "s": 1,
+   "t": "Can’t update their hours to mention they’re closed on a Friday. Wasted my time coming here won’t be coming back."
+  },
+  {
+   "a": "blake nardoni",
+   "s": 5,
+   "t": "Delicious, cool owner and stylish trailer. Caught my eyes"
+  },
+  {
+   "a": "Philip J",
+   "s": 5,
+   "t": "Amazing. Hands down best bbq food truck around. Brisket and pulled pork is Amazing beans slaw and mac and cheese YUM YUM YUM"
+  },
+  {
+   "a": "Barbara Presley",
+   "s": 5,
+   "t": "We found our new favorite BBQ place. The smoke taste of the wonderful brisket is to die for.  Try it, you won’t be disappointed!"
+  }
+ ],
+ "score": 63
+}

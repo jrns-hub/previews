@@ -1,0 +1,67 @@
+{
+ "id": "SW005",
+ "name": "Taqueria La Perla",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "2277 US-70, Swannanoa, NC 28778",
+ "street": "2277 US-70",
+ "town": "Swannanoa",
+ "phone": "(828) 714-0016",
+ "hours": "Mon 11 AM–9 PM; Tue 11 AM–9 PM; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun Closed",
+ "rating": "4.8 (87)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdusPjf_6UzyO2cOLi6wksZYTccYdE_z13BXwyJHo2JQQAwBLZo2lmuwS6JVPdL35vrbWzkOffMXhUlIfTpGavAdVB_6zChUiEi6XAsAPIL1atddnXuQd11IXoEiWZK9enZsEQ=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMk_3xf2TqqjqX2FHSKPhaqKgvUsKQ01erqD9U0EBTXC79p1Dj9HEKxX3I2WYfAbidtIgIuCyr76xUyHqmTGjw594ldleKFmStlMAy5IOw-4KtsyjUqC0TxCVp5b4ju_5qwJBq8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP1iRkBIf0HEjmDAiLYpqcgbN9Zogu6T8HtZAIDFvL4pf36tiAY62CEFG0-912yzJpQMn7OcrL2up3dhuhMlLgOWCoBrMlv2_we22njtBbfC8DQM3S5h3OhWxQLTUxB31KBiUuTmzN-dKM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOf7kiN-iOP5enZaKlNFztDvYJxc29wDBPDKQDS_cCsHhOIo7GmT5MILfGAp-qc7wnjvA-97PnifF1d9MdfgXvLgaHZz1PNJJ-DaTaghDKTawU0DLDCrkQd4xXls1E9gc4KEkIv7e1sMkc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOFx9ayBI-C1dzrBWYwhWCMaH5-NZoPYQSMjLtVzbfuXus_l9Y6gfdmt1ozoJMDX0YvAtIzsWj6GKNShkcntNm54NEKwHxcWXnK1LyR-3-kYkBSKdBaNmHTKXOfa4hoeh5GTZdN9eLQ-AVF=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMh6G9q5Xho9joK9JEhWHTI5QnrmMGXDS-XuSLcDDbzzP_z7P6sTLjcvqYZvuKMD_4aQzBqq0bhz1QvEdCCzKpLn8y3_FB9Fry-b17wWWRgraX0tw62136d8wXUVap9Wzcipj52R6h1Y8I=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMDpotEyYZbTpVVXm963U6eSZ5WtiVdEmUNKn3spaXnDfG3HokNq_C1FyB_oFc6XIqZ2i27jTOKOU1gmnwkqDvSR1wwvMYFWgqVWNpMF838tj5gLvOtUxETalvXS0-vq1fUmKxt=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Ant C.",
+   "s": 5,
+   "t": "I’ve been here a few times and it’s always been great. However this last time, I had probably the best burrito of my entire life. Pictures don’t do it justice. My friends, yall have the lengua burrito mastered."
+  },
+  {
+   "a": "Erik Larson",
+   "s": 5,
+   "t": "Really good food! Will be back to try other items. Happy to have another quick option close to home.\n\nUPDATE!\nI have been here many times at this point. The food has never let me down. The people are always friendly and polite. The prices are very reasonable. This is my new favorite taco spot. Happy to have it down the street. Highly recommend! More photos to come."
+  },
+  {
+   "a": "Stan Sagdiyev",
+   "s": 4,
+   "t": "It’s a fast, quality and authentic Mexican food truck. The atmosphere is a gravel parking lot just outside an insurance company just off the side of a 4 lane road. The same guy every time. Speaks good enough English. Food is quick and great, it’s a decent value. They give you a little buzzer that goes off when the food is ready so you can sit in your truck. The ground is littled with bottle caps from Mexican Cokes. I like it.  For what it is. It’s honest and genuine and I love it for that."
+  },
+  {
+   "a": "AJ Nidek",
+   "s": 5,
+   "t": "After about a dozen visits I finally posted.   This place is amazing.   Great food at a ridiculous value.   Haven't had a bad meal yet"
+  },
+  {
+   "a": "Amber Williams",
+   "s": 5,
+   "t": "5 star experience all around. Friendly workers and very delicious food. Probably the best carne asada tacos I've ever had!"
+  },
+  {
+   "a": "Shir Wolf",
+   "s": 5,
+   "t": "Reviewing this right after eating. The food is amazing and it’s a pretty Mountain View for just sitting at the side of the road ! The outdoor seating is cute too and covered. I got the vegetarian burrito and loved it. Everything tastes fresh and very generous servings.  The fresh salsa’s of various spice levels also amazing. Will definitely be coming back often during our stay here."
+  },
+  {
+   "a": "Rob",
+   "s": 4,
+   "t": "First time here, and the food was wonderful. If you're near and hunger. Look no further. Better than 80% of Mexican restaurants."
+  },
+  {
+   "a": "Elizabeth Raiche",
+   "s": 5,
+   "t": "It was wonderful to bring our dog here and lots of smiles. Truly some of the best Mexican food if not the best. Fresh ingredients and delicious food. Not a hidden gem right off 70 in Swannanoa. Easy to go here often. Thank you!"
+  }
+ ],
+ "score": 74
+}

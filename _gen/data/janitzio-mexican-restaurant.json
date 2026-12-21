@@ -1,0 +1,67 @@
+{
+ "id": "HV068",
+ "name": "Janitzio Mexican Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "1053 Spartanburg Hwy, Hendersonville, NC 28792",
+ "street": "1053 Spartanburg Hwy",
+ "town": "Hendersonville",
+ "phone": "(828) 692-2474",
+ "hours": "Mon 11 AM–9 PM; Tue Closed; Wed 11 AM–9 PM; Thu 11 AM–9 PM; Fri 11 AM–9 PM; Sat 11 AM–9 PM; Sun 11 AM–9 PM",
+ "rating": "4.5 (1046)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi47KRdfHmnDaEjxa3pQhZ6rL_YCKHXelCQPkNe_OERe6djTOwRF9UGtuTcrZY4sZq_HzcqHp4Dc1T2YfpnyALQuwtVDVL0MsCptJVAqKXU9H5Zg76MBMYOLGjR8FLES-dpsDqa=w2214",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPrk_DL6GCTPapUSiTsT4fRpOgExt4tcwzDYgZ37_wOLs5LMIQRgB-AURWxQxiDBNcCbASsE55YUs9Se1jvPbtqBRDaif2pNoSlDdDJmgHA6ViTu_RW_HCPj1wKyRB4lT4ZHYtm=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMZi_4X9f9jHu7gQ_6P-yFGbjqWKfWIfsKRdgTQAbvk6VHQJro2zmYoloBPivQnmEbSq9JyHeBBwtpnRAzqcmGzr3YKvV_mQi5GX8nCcYCPo-8c7RuvF3blfhvg9yakceX0D_Ku=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP1hl4m7SAFQ38fMOBAztfApEC4bnUpV0ocNx8hyANb_2qYAEmR5-QR_zro0iA74nJqVee6jvjNO8NhiAyXiD5VmSjL8Cu6lIOlfZ4g_kiU1rLLAS_jd-NZzbX62hH4j5DxDKW7mAlxrcng=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOdSmxixqI-_L0IN7fWpvDTVuAXgsYaKhNxWZoIHx7OkGVUI2qN6asV84SZG35yZYF8cCGJI4ntNcNbj_7ILPLzDYiyJP-_TSDe4IE0Ebs9TcP6oOLZBqIxZ0QhVKn9VTF1i_wL6agAtrCW=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMTInSGIq-70YoyEX0oA4D66_wS97nGNfJ174_5e8_lZnnvUeDJC5Ht3hrHYT4FaIvJeTxf9akl2tkGC2vAA77fj0Y1783sfn92iwQpcwLspmpLqf88st6A2wNgvHNayvb9IcSUCky7Op85=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMh8pPDTtIK4wJ8XgD0FUODTb13oi5UTbRj8T3XdSoPv65qjXXBb4YEDgQ3KzNqMJAknpKi_VbFEFa7mWBL5XtrtkgFkvXMr0IQq28pZkK9HY8Mczy8gTuj89cX-ICL7Bnno1F24g=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Liz Arnold",
+   "s": 5,
+   "t": "Wonderful staff, excellent service,  authentic food. Loved it and will come again!"
+  },
+  {
+   "a": "Andrei Leontev",
+   "s": 5,
+   "t": "Absolutely love this place.\n\nEveryone is super friendly.\n\nExtremely clean .\n\nHave a great sauce and salsa bar.\n\nPlenty of free parking."
+  },
+  {
+   "a": "Jessica Lively",
+   "s": 5,
+   "t": "My favorite place to go for Mexican food! Their chicken tacos are the best out of all the other Mexican restaurants in my opinion. The staff are absolutely lovely and happy to help you, they deserve your business with all the love they put into serving you."
+  },
+  {
+   "a": "MJ Hughes",
+   "s": 5,
+   "t": "Discovered this restaurant last year on our trip to Skytop and enjoyed it so much we HAD to come back! As soon as we walked in the door my daughter gave the hostess a big hug.  We wish we had a place as well priced, delicious and homey as this one!"
+  },
+  {
+   "a": "Charity Ogle",
+   "s": 5,
+   "t": "You want to go here!! We’ve been looking for a good Mexican restaurant near our house and we found it!!\nFood is delicious and fresh.\nService is great!\nAtmosphere is fun and friendly.\nNever let our drinks get empty and we’re very fast!"
+  },
+  {
+   "a": "Matthew M. (EvasiveVlogger)",
+   "s": 5,
+   "t": "Had a dinner date, and I love trying new things and I was not disappointed!, this place feels so cozy and warm. The staff were the nicest!, and the food was to good!, so glad we found this place!."
+  },
+  {
+   "a": "stephen",
+   "s": 5,
+   "t": "Amazing food.  Even better service. My first time here, however you could see the interaction between wait staff and customers indicated they knew each other well.  Can't wait to feel the same, I'm coming back soon!"
+  },
+  {
+   "a": "Sherri Lafever",
+   "s": 4,
+   "t": "Everything was very tasty. My husband ordered the big chimichanga and was surprised by just how big it actually was! I had the special dinner which had 4 different items on the two plates, plus rice, beans, guacamole, and lettuce salad. The waiters were very attentive and the prices were just right. The atmosphere was a little noisy at times but not so loud that we couldn't carry on a conversation."
+  }
+ ],
+ "score": 70
+}

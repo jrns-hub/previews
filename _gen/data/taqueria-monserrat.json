@@ -1,0 +1,67 @@
+{
+ "id": "AV196",
+ "name": "Taqueria Monserrat",
+ "kind": "business",
+ "group": "food",
+ "cat": "Taco restaurant",
+ "addr": "678 N Louisiana Ave, Asheville, NC 28806",
+ "street": "678 N Louisiana Ave",
+ "town": "Asheville",
+ "phone": "(828) 747-2381",
+ "hours": "Mon 12–9:30 PM; Tue 11 AM–9:30 PM; Wed 11 AM–9:30 PM; Thu 11 AM–9:30 PM; Fri 11 AM–9:30 PM; Sat 10 AM–9:30 PM; Sun 10 AM–8:30 PM",
+ "rating": "4.1 (104)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBNjJZEvrXwnzCuXAxXUjDtgsbPrwOwZvc2OPHrpUY9xdDJXJe_cEFvRmNEYPkKlYMAtfWfXLBZ38SMmaydfV2xRVR-tx_QrlrYQHxVoAJ-5XTnYPKMqcmbCm2iW1PcnQmgOOM=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPnwyUm_A7_QTHkZsYLLqg34nrWCe9yMXLcCM_BA2k7yw-owxVy1v907OGkOzxNe-Qfgf0ytk7XNE2Lzvaf7WerhVJ6rgKXqqnIam48MfoJm51IUiIzbFYskHyOoRlddcqfRDag=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNuFnzaYgBowJUEAaYNQRzWYt13nd9dGp_ByMJZPFlh0KzwnLpR1MiQaZEPNglQzItDQSCO1RbtyRXzMC0agvXcgJt8MpfRi21WGXhiXHMLX63A6sKhq964NsrmgoBleLll1LYqwA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNyop0saa6nn2B2y5zWWpxNz-F50DuP83mOnbpyJf1pZNxHmlerEo_VIddZiUBLHeJ8l8feGe6yLSIric-FCgHce4mXOO4cZpbgr-dLeE5KX5EUuUH_ldjTDlwneEu_epfIMU4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN4FynWI-FkyeVyUuigMd5mh0AGhV9alhL8MgM9uCHy94fnSDvJlZjElvC67JaCWMuoMkFf6KIRQMspVJt9W9nn4ieIAYvfqkxoSn6SKAZyoE5p-78L8zek_2mDYFRk9pRIW-aC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPtWVLP4hCenYyyFC5p1far1lQKOpdT6Do22tpcGiEjxlJ7nwXIUV2iTbvqhRs284xF-h-FQLnNJEh7h3O6JMr7ngl9S7pnNUm4GHTK0phUEINzuVCW4AmUcJ5Mheh5XkLq_EdTnA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMWMKfoHaJ_9nTw32LeYF2MfoTnLCvRtXGcIe459LsdZgb-IzbCm7nqrLX5AiKwkLWgJUj5O-8ndpBDQpwBv4fuDW7Fh4HFE7uaAjC-n_XKCgxrpFhAKp58hGKN4nQRmy6KaLwr=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Kelsey Robertson",
+   "s": 1,
+   "t": "AWFUL! DRY! FLAVORLESS! EXPENSIVE! The WORST tacos I have EVER had. We often eat at Mexican grocery store and the taco truck at zillacoa and they are great. This place is TRASH. Stay away."
+  },
+  {
+   "a": "Crazy",
+   "s": 5,
+   "t": "I got the asada tacos with flour tortillas. They were amazing. Possibly the best tacos I've had in Asheville so far. The lady that took my order was a sweetheart and super nice."
+  },
+  {
+   "a": "Gerri Poling",
+   "s": 4,
+   "t": "Best tacos I’ve had in Asheville. Authentic Mexican style. Flavorful."
+  },
+  {
+   "a": "Rose and Mike Farmer",
+   "s": 5,
+   "t": "I had one of each El pastor, pollo, asada, and Jarritos Tamarind to drink. All excellent. Great place for your street taco fix."
+  },
+  {
+   "a": "Matthew Broussard",
+   "s": 5,
+   "t": "Hidden hole in the wall. Had the pastor and carnita tacos and they were the bomb. Will be back soon!"
+  },
+  {
+   "a": "J Jackson",
+   "s": 1,
+   "t": "I came for some tamales to take home, and a couple of tacos for the road.\nI was told they were sold out, although folks dining at tables seem to have plenty of food.\nI am bilingual and lived in Mexico over a decade, so I don't imagine that language was the issue. I really can't rate the food because I never had any, but the service was horrible."
+  },
+  {
+   "a": "Luke L",
+   "s": 5,
+   "t": "Great little hole in the wall taco shack! Frequented by families and blaring Mexican radio, this little shack is quite clean inside and the hosts are very welcoming. Get some $3 authentic tacos and enjoy their homemade salsa. I normally take it to go, but they have picnic tables inside if you want the full experience."
+  },
+  {
+   "a": "Lily Sanz",
+   "s": 5,
+   "t": "The food is very good. The place is small. I noticed that many people ordered food to go. There's no restroom. The guy who runs the gas station next door WILL NOT ALLOW YOU to use the restroom. We were planning to buy something at the gas station, and he said that it was out of service until a little girl ( assuming she is the owner's daughter) beg him to allow us to use the bathroom, but at this point we decided to go to anothe gas station and buy some snacks, and use their restroom.  So, if you are planning to go to the restaurant, keep in mind there is no restroom. Take it to go. Overall, the food was very good!"
+  }
+ ],
+ "score": 70
+}

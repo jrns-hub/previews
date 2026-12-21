@@ -1,0 +1,67 @@
+{
+ "id": "AR056",
+ "name": "Taco bus",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "Arden, NC 28704",
+ "street": "",
+ "town": "Arden",
+ "phone": "(828) 435-0892",
+ "hours": "Mon 11:00 AM – 9:00 PM; Tue 11:00 AM – 9:00 PM; Wed 11:00 AM – 9:00 PM; Thu 11:00 AM – 9:00 PM; Fri 11:00 AM – 9:00 PM; Sat 11:00 AM – 9:00 PM; Sun Closed",
+ "rating": "4.8 (89)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wit6G33FUNb1LeXVcIvH17XpTbvSadkeVf1koiOH40beQQflnu5uGREgcox3Z7RG8cZyKF90q6fGyd0VDhddUfLJOp0XWtWTArZQ4v-shcEcS5pFqM7lzphdN_kUrkjlpNjHBsTLA=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM3ve1_i-NEqfX_Yp1PrMkwd_Clj6RWuy6qS99SQnF3VgIIFrkxR3yobLWSQtdvbNRjOib5ynqvthALGOuwrCPAMbc5gxUaWXnv0_VcPco7_MUS2zUlBAPrlSLdCSlFqsQOqkverA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOGn5q_49QA_blS0YQH06yNhA99VLq3TV2lL5FgBJopW4N4rZ1d6-dLPc-yu5_KQh8hWxM_ZG1aF9_XcNYaGZXyi4tMaE_nTt7kZAmkeA4bflZ7ryzTHM9JRJN-52OPLN5fiHs1KfifG9s=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMFIXtfBzJZQx413IYhR08EROHRIMnIXh8ZWHxGD4CzGmqlC2qNOpJWE9x9wLN-PVEBRXf8PnATBnngIxSacfMk4kVvDStJ1bxpaHgX4MjZlBKbGmbIvRksURpfBGvo4EbrnkPk64FZ59A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO9AVwAUEfY-cIiqiQmPjzWiaDkFB9OhdfERFB320bACYgerdpeX8vrn6aSeGi-ZY2NcbF0BNkQf26JyttaYy_TSszIFaXpuU5ilhAr_gKQHd9nPqY3IQqpy4Zm_8T3VK5QmN5M=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPLoVSBQv9T6AelCefJ28zVvwBo2RSLRjGeMJ2wCaKkYA4-lzsMSP8vUT6i_xlPanX1LFNruuNxxB1ntEUh7uruWvrc06LN4tjFnO5kvMxUafg8Gn2FTM8bv1HBVlxiPurq0OKZvg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMEVQD4Ju61hVuJ0ndA0bz1NlzrcZzi2s6HfjwhaX4M4-o_XzLgfV26OiEPoYhhiFXLBjNW9bBOIYn7IEtqQuEOENJGaB3jZoMBDGuvWXytLacfHeWmTVrwgaCL8Q9f3M1gqfs=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "benny carrick",
+   "s": 5,
+   "t": "I got the Alambre, It’s carne, chorizo, and pastor all together with cilantro/onion/carmelized onions/cheese.  It comes with 7 tortillas.  It was the best tasting thing I had eaten in a while.  You essentially get 7 chorizo/pastor/carne street tacos for $13.  No brainer.  Tastes great.\n\nI’ve never seen or tasted a salsa like theirs.  I’m not entirely sure what kind it would be, I asked for the spiciest.  It wasn’t crazy spicy but man, was that sauce flavorful.  I want more sauce.  I want them to bottle the sauce so I can take it home with me.  I want to love and care for the sauce."
+  },
+  {
+   "a": "David",
+   "s": 5,
+   "t": "Food was well worth it.  They have generous portion sizes, the food is tasty and the staff are friendly."
+  },
+  {
+   "a": "George Gelish",
+   "s": 4,
+   "t": "One of our go-to places. It's not fancy, it's not fine Mexican cuisine, it's just good home cooking at a price that won't break the bank. I rated the atmosphere low but hey, it's a food truck. they have a garage with some tables in it and picnic tables.  Very good for what it is. Recommended."
+  },
+  {
+   "a": "Rhiannon Eskew",
+   "s": 5,
+   "t": "BEST TACOS EVER MADE!! These guys know what’s good, every food we’ve ordered here has been top notch, and the pastor tacos are simply divine 🤤"
+  },
+  {
+   "a": "Cody & Eryn Malone",
+   "s": 5,
+   "t": "Some of the best tacos that I’ve ever had, the lady who served me was really nice. We’ve ate there a few times within the last few weeks."
+  },
+  {
+   "a": "York Schumann",
+   "s": 3,
+   "t": "It's ok but I'd prefee tacos from the other places."
+  },
+  {
+   "a": "Michael Payne",
+   "s": 5,
+   "t": "This place is WILDLY good! Not only did my jaw hit the floor when I took a bite of my torta but it was also my first time coming here. I didn’t know it was cash only so they took what I had and called it okay.\n\nThat is crazy unusual in today’s world and I love them for it haha. Seriously, so stoked to try more of your all’s food!\n\nBest Mexican food I’ve had in Asheville so far! 🔥🔥🔥"
+  },
+  {
+   "a": "Jonathan Gato",
+   "s": 5,
+   "t": "Our family loves it !! It’s delicious,quick , and great service!!"
+  }
+ ],
+ "score": 70
+}

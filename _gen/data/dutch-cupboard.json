@@ -1,0 +1,67 @@
+{
+ "id": "ET005",
+ "name": "Dutch Cupboard",
+ "kind": "business",
+ "group": "food",
+ "cat": "Breakfast restaurant",
+ "addr": "6500 Brevard Rd, Etowah, NC 28729",
+ "street": "6500 Brevard Rd",
+ "town": "Etowah",
+ "phone": "(828) 891-9050",
+ "hours": "Mon 6 AM–2 PM; Tue 6 AM–2 PM; Wed 6 AM–2 PM; Thu 6 AM–2 PM; Fri 6 AM–2 PM; Sat 6 AM–2 PM; Sun Closed",
+ "rating": "4.4 (413)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsEHfKM6hnjBWnbAIX7TzaI4CU-_K0IM3NGeQBWDIOz3tJ_Kd0aUDNBLUMDxJrQ1kh6nVCGvkAX7tf0kQc12m6iIPz3ccE0KE1i3IwKUTufGyBNxn6hCsAqwnQcgQTtWi-IosT=w4096",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNBgNUrMYqbAzT9Iw0t2rq5IjZtxW2Q2ZObTGUAYgHXp-0eLnQtfTCWHOy77IcPIUQZ3NbiYrSLgi7kDbNLFoTtWbQ9vJPWIvftmQNQoiw9sqcLDbC210yhlbchPhyRhotq6lgPGg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNELjGyPpYmDEdJ10m_bSo_gVWrj5AgpiHt8h-rIWFU8HqxGT5UNCCLaJeVxcxk0j_ZDKC4pvVGChioErkby6bTQf2SZsvlcACFFVAbz3DoyLjpBG_wMiVpvlZX0pydZQQa0XOsGw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPn5Zquaa9m6mPIAIOimcyHPW4uFCZDHaOCE7vOKKsCfxu1Z7zldnwFCXurdHpDvkMfQR-nLYqzpZa7wA0lfb6eNuCT4r0kCRQdJ26uek7x7DqJ_4LrBB9S4WNLIRjapGw8ud8sAUHCmraf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNP0VStaPmr8DovuC7j9TSnrW-E0n62fRFxYBDBhx-WU9p48gHQi7vJdWZoGnNT1vM25DUocEYSzzfUw71MxCUYfkoOvap_73JJGUeXjXWMv_kXNhEqnY3J9Ccl9E2r4Izp0K48u5mbluk0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMF0trWJmEq871v7ZKjdmyUC7YU5Roe017kuNMDnmebMyFSVRhzo09YyMYbUcVq_O_LOg970f0-X0nyqW1YfHR2VKBnCMLchiUNCuISObkPphHnEpqw8-b3FV4x4aUPP0pj1DmR=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMRIFnNXxvkHEMZ_LYDWj05kW84wN3iNsgxZNbb_QaqXco_Jx8v66s6HXUuq50Rui7ot3fqIB8_Xn-hSmskT6VbtVz8DOWRQdbNubM5R7wn2iTrmd7yheS9uV4_HoS1lheBGrmv=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mitzi Lentz",
+   "s": 4,
+   "t": "We stopped in for a late lunch.  I was fasting but my husband had the roast beef special.  It looked and smelled good.  My husband said it was very good.  Our server, CC was wonderful.  We will definitely return."
+  },
+  {
+   "a": "Greg Meade",
+   "s": 1,
+   "t": "I absolutely love a good BLT. Unfortunately this place doest know how to make them. Super thin, tiny tomato and barley any bacon. Never again. I have given them plenty of chances to improve their sandwich. But after 10 years of letting them know and still no changes, I will not go back."
+  },
+  {
+   "a": "norman brooks",
+   "s": 5,
+   "t": "It seems this restaurant has been around forever. There are always cars outside and that’s a good sign that it is popular. Recently, I had the open faced roast beef sandwich, mashed potatoes, and potato salad. The mashed potatoes and potato salad were the best that I’ve ever had anywhere. The roast beef was OK. The gravy is also outstanding. Great service! Excellent parking. Too bad they close at 2 PM as it would be a great dinner spot. Highly recommend."
+  },
+  {
+   "a": "Chris Wilhoit",
+   "s": 5,
+   "t": "Had lunch. Hamburger steak was spot on with traditional sides. Waitresses were very nice and timely."
+  },
+  {
+   "a": "Cheryl Eakes",
+   "s": 5,
+   "t": "We eat our breakfast here often. We eat breakfast out a lot and we visit Dutch Cubbard the most!  Our favorite waitress is who we \"lovingly\" call body art gallery girl.  She is a sweetheart!!!!"
+  },
+  {
+   "a": "Joe Frady",
+   "s": 1,
+   "t": "My wife and I went there for lunch the chicken tasted like crap and I was hungry and couldn't even eat it I don't recommend it it uses to be a good place to eat years ago what a shame I don't understand why everyone would sever something like that"
+  },
+  {
+   "a": "Gordon Kirchner",
+   "s": 3,
+   "t": "Everything was just AVERAGE, my biggest surprise was the Kosher Dill Pickle that it said it came with, I received 3 Very Small Slices and when I asked where the regular pickle slice she did say \"Would you like one\" which I felt was asking for too much.\nSo if you would like a regular size pickle with your sandwich, this is not the place to go.\n\nwhich I felt was"
+  },
+  {
+   "a": "Sharon Williams",
+   "s": 5,
+   "t": "Delicious food at very reasonable prices! The staff are very friendly and helpful!"
+  }
+ ],
+ "score": 66
+}

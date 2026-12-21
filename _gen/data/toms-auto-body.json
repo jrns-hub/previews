@@ -1,0 +1,67 @@
+{
+ "id": "WV100",
+ "name": "Tom's Auto Body",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "77 S Main St, Weaverville, NC 28787",
+ "street": "77 S Main St",
+ "town": "Weaverville",
+ "phone": "(828) 645-4635",
+ "hours": "Mon 8 AM–5 PM; Tue 8 AM–5 PM; Wed 8 AM–5 PM; Thu 8 AM–5 PM; Fri 8 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.8 (50)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WinGHxc7DzBaw_WsRALDexE0x8_dLg25i-ul0y2wr5ORkuAPnSl1FHq0qaCmEKmXL0ksTsRIaCf9NbBbueCpgHAJGptr_L0PWwu__AQQGmZBCTDC6sSD9JHUYKbEf9wiIOotJs4jArzHTSw=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNYDsQAu2t0vHzGQbhK2TlY7Dz7t6hVhRBepwCBJZ0jQ6fhTdOeq7cWlsCupykNqKyuzretfO3VA9LLFc8hgN872eGqt24Zwsu3ieVlbI3kNFDGXCOfNNS_B84kI0njfm4GXiQfHpywf2gv=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNuGyfB0zioR01lwlWkF0hi7AcjXYNcwB1xqcGTYqdEmYJ3KsZIjnEhomzWDTLIe4ZKtgw5RqzICox6WNX5EpXV-3ChwhZv_vhccLoudOkffMNb22m55ZIK5PCS0RDNaD_F33hAQPVOQ9wp=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPTpbt9QXxrWjXWqKxw-4jfW71vA3LtnEwohiIs_HM072njKo0iSUksjY41rOl2VSd5KlAR2E3V_weGN2ObpAr0zbSDpn9AXH8C0a41QcjLK4uXKxsZ71gO8J0O9U2bBl685UN8sM--MnRA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNCfKAVRQR5pHcdv3u1h2dcvPjHKt28fJmMxl87sn2dIB0Ih-HTJ6a2bfG5TGS4EwOP3kHUw3PEY3wK8t4E4k1JGutErgwhoQDjcHlvamfivCD-bQ0emBVuJcAPOTU3TyMo4pDG=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOJUhgDTSK2lQKKWFNaQO6ZpwuVmuDxQIhmkf2UFAr_rXljQ9P4RGUn4RYgDhGcIEujMO7S0F5a4KESXiWTpfKaQ4xU006bmrb2wkC8su8_4Dtxt7jibbBSO8em_gG2fmXDkY0p=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNYsY6T6b3dns-VbOzTV8mKzyXcGXwSflvsfzhAVU7QPQ_SU0zl61aoHmH0bMKqk0OAh_dpYHAMQkao4bazhcR3EyZ6SCzXQusTEU3QPILqcZeh6Qb5umMm_eVtcSe-otIs-r4WFQ=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jerod Freeman",
+   "s": 5,
+   "t": "I never rate a business online and this review will sound like I am paid to post this . This is probably the best experiences I have had stemming from one of the worst I had. I purchased a low mileage lexus and four days later I hit a dear. It damaged the hood and grill. I replaced the grill myself and needed a paint and body guy. I found Phil  ( owner) and Kim online. I stopped by for an estimate after getting an estimate from a few larger shops . They were very friendly and the vibe is what made me choose them. Price was competitive to others.  I am glad I chose Tom's body . He color matched a 19 year old black lexus perfectly.  He was able to repair the folded dent in my hood back to how it looked on the showroom Floor. Not to mention the after care. I scratched the hood cleaning it after a bird bombing . I called Kim a Lil frantical . She told me not to worry ,drop it off and Phil was able to make it look though it never happened.  I was also told to bring it back if anything like it happens again . You don't find customer service like this anymore. 5 stars"
+  },
+  {
+   "a": "Gary Berman",
+   "s": 5,
+   "t": "Just outstanding!\n1. The work is excellent.\n2. Great communication about the status of the repair and there communication with my insurance co.\n3. Phil and Kim are some of the nicest people you will deal with.\nThey needed an extra day and were nice enough to give me a ride home and come pick me up!\nCan't recommend enough!"
+  },
+  {
+   "a": "Yasen K",
+   "s": 5,
+   "t": "They were really helpful and friendly! Would definitely recommend them."
+  },
+  {
+   "a": "Linda Bonness",
+   "s": 5,
+   "t": "When other types of auto shops recommend Tom’s for body work, you know you’ve found a winner!  I am pleased to say my experience there was excellent. Phil & Kim are so very nice, accommodating & do beautiful work!"
+  },
+  {
+   "a": "Karen Olson",
+   "s": 5,
+   "t": "Phil & Kim were super helpful, so nice and and accommodating. It’s great to work with such honest, friendly people. Will definitely use them again if needed in the future!"
+  },
+  {
+   "a": "Ken Christensen",
+   "s": 5,
+   "t": "Friendly. Best service. Convenient."
+  },
+  {
+   "a": "Bill Heidinger",
+   "s": 5,
+   "t": "Got to meet Tom and Phil prior to them taking\ncare of several blemishes on my red 2006 Pontiac GTO which I have owned since practically new. They are definitely top notch,\ncaring, and do outstanding work. Also, it was a joy to meet some of Phil’s immediate family\nIn which are very helpful too!"
+  },
+  {
+   "a": "Haley Worley",
+   "s": 5,
+   "t": "The best quality of work in town! Over 30 years of experience in the business. Phil is an expert body man. He put many years of his career in the industry working for NASCAR doing body work,  prior to going to work for his dad at Tom's Auto Body! Also very personable and honest. Everyone that I know is beyond pleased with the body work that comes from this locally owned shop! Check them out! You won't be disappointed!"
+  }
+ ],
+ "score": 66
+}

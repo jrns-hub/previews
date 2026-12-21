@@ -1,0 +1,67 @@
+{
+ "id": "FL088",
+ "name": "Fletcher Plaza Barber & Style",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Barber shop",
+ "addr": "3879 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "3879 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 684-0751",
+ "hours": "Mon Closed; Tue 8:00 AM – 5:00 PM; Wed 8:00 AM – 5:00 PM; Thu 8:00 AM – 5:00 PM; Fri 8:00 AM – 5:00 PM; Sat 8:00 AM – 12:30 PM; Sun Closed",
+ "rating": "4.8 (125)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3TtAeqM3D2vVjIota0lB_R95SQdpmPD2ia7FzA_NYVny8tjDrumXyw_azFrc2GTJKp7lyxNPzJieLolSQbAmJLz7J5lM3PctKL3N6NXzFQ1g4vfygEWp8clAdurZAJkRGfMFQ=w9248",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMWAw1EeFTvnwKNchOakcvWRgpIYN4mZ01vuXSmFwpMwQrX9aQi4AviGEYlqeHhg4YJJixs38HnvcVz86hu1d440NE_5zIOCHF04yI236NYvQV20FqVpUi1zzA1dxYd-wSI4b4t=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOYV_nf4Q1Pe39J6THn6_8FAdhJk6rj0P5Kq91V6LQyuoQ-uBAWxwzhM0qXwr3GYN4k9fLTNSQ-O7d3OrpP2p96bRkK_F3UHZqJQqrP9g97GbSN1k-A---doxW79EVcLWeGUkeNpc93D9I=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPln1ywzgWOwot-55EfW8Qbm8rFiJBcqhWnmDYn1Dy22N_UNhhg9SD8PsC9ToX1Mbr5GLIFbSp1K1fjmN7QbAiBDSvyYP2EwgvgI5EbjqEc5WH-8fvFSwyFjcTNkF7cGO2wQh_V=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPBSWn_JxTE8ws6Py4Rpi0smn6MUU_o2dpRQiBvC3Wi3ABoSfY9l9B4fh8DKL-xRoRzLe7u2_gjVQ8rpRNtGx_c8jzUtohVwEtHeRnds1CGfKkUt-LTZLtRz6v3KaCLSHpiiHs25Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOIdyJRnP0_h_mPt0Pf0C8fa4TPQcEVrQG-zzkM2TDis-C51wzJ3OZ6Z0m3HNy7JynrfhYTVPU-cDE5p55omsvACdA8Q9kQClGAPK1RiWbSMGfDfqqZsB63x7pHFCkWKzl72gHu-w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOv6mRpdBpb3oT2YSM3q83LtIav2mjEhC5SxXzXwWVlYYqodlH0NA_Og7xo_rlvEkt_P-qkwLsMdx5cqrsdxdqV31dE2-MBiXstkq2PhwjHd0MsEXkjiNbv1LGlZkYh32EjEz9OLOujUqM=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Alex",
+   "s": 5,
+   "t": "Tim is a great barber and super chill guy. He hooked me up with a free trim before my wedding and insisted it was on the house. It's a real local barbershop feel!"
+  },
+  {
+   "a": "Ashley Drake",
+   "s": 5,
+   "t": "Last local spot left! We love the owner of this shop. He always takes the best care of my son. We always leave smiling and with a hot wheels car."
+  },
+  {
+   "a": "Bradley Lauterbach",
+   "s": 5,
+   "t": "Great haircut. Tim listens and takes feedback, asks along the way before making changes. Fantastic barber. Great guy to talk to as well."
+  },
+  {
+   "a": "Scott Norton",
+   "s": 5,
+   "t": "World Class Style, and experience! Old School Barbershop feel, with real world results. Always a pleasure stopping in to get a Good haircut in a professional atmosphere! Woukd recommend to anybody that likes to keep up with current trends, styles, and have a clean cut appearance"
+  },
+  {
+   "a": "Dayona Wilson",
+   "s": 5,
+   "t": "We took our son to Tim for his first haircut tonight, and he did an amazing job! Tim was so patient, gentle, and great at keeping him calm and comfortable. Our 3-year-old also loves getting his haircut with Tim—he has a special way of connecting with kids and making the whole experience fun. We’re really grateful to have found such a talented and kid-friendly barber.  Highly recommend!!"
+  },
+  {
+   "a": "jason baughn",
+   "s": 5,
+   "t": "Tim is a solid guy.  He gives great haircuts and equally great conversation.  I’ve been to barber shops across the country and this is my favorite one.  Tim made me feel like I had been growing there for years the very first time I walked in.  Treated me like a regular and made it feel like my hometown barber shop should."
+  },
+  {
+   "a": "Ryan Rohwer",
+   "s": 5,
+   "t": "These guys are great! We took our son here for his first haircut and Jim did a great job! So patient and kind."
+  },
+  {
+   "a": "Dirt Farmers",
+   "s": 5,
+   "t": "Tim does a great job! I get my haircut here every few weeks. One of the best barbers I’ve ever had!"
+  }
+ ],
+ "score": 70
+}

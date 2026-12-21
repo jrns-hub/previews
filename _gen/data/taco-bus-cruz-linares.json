@@ -1,0 +1,67 @@
+{
+ "id": "HV080",
+ "name": "Taco Bus Cruz Linares",
+ "kind": "business",
+ "group": "food",
+ "cat": "Taco restaurant",
+ "addr": "1926 Spartanburg Hwy, Hendersonville, NC 28792",
+ "street": "1926 Spartanburg Hwy",
+ "town": "Hendersonville",
+ "phone": "(828) 676-5042",
+ "hours": "Mon Closed; Tue 11 AM–3 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat 11 AM–8 PM; Sun 11 AM–6 PM",
+ "rating": "4.8 (72)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgbl523RX1nmwS6HCkXFJOm_6XhGfGM4J_JoTlJBZhUwqG-zPX3gnQ7oFEWiM4VCVDaOiwT_rd-QcH8GFkZt76fi5xRY1L5kdO2GCHdCux5-fg-Kqp5KQlM5HPt68Lvxc6H8D8=w4608",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPy5wlnkybt1NPlEVv2d4n65EK0QBhf6qRjmtuc9jOj2memB6dfGrHrq1om87Mbz-ClSeNFKGHy1p1MBuOy_j_fVSjzFw5CKZk5brYVYpHbxlB4HHqkPC0PmOR1uYA-bzdHuTc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMRDJ5nInjl5hd1vuO0CGSKNIq89tpVye9goeTcuV7-5Iaoljfy-JJ1MfKF_U9poJRTX4dPNgXHt0RF0K8nN0UXB8xIDcRdG0O-VFWNwEjrUg6NjSZ5xY3jxLFoba9Qkak7_dYeASFYyvI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvODHEWlyZNV45hlztEdbkQNTwnmrxPo9Bp4jls2L-kqFfWGz6o70ZAPPOsqw7xMivbg3jU4RDUrZMeIXxoiHaZORuqSnPrKdzS9fMn_N1iQO_fNRuvKB49aVJveI8NPMfT7GOb9=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNS1KMddxCu_NSUnXjn9-c218khujGrkvwJEc3264TdfeSE9SWNaLaYmSTh-NQne4Ttle-TDsrUvFixudGdotDgSQbe5z1VU5r8mroLYwbLiKm_hKaMgazxoX4ByBlI66ZCFHvu=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN58QtvZmYM4SRTPqkQForz8YehXwy3RcIWxdHdcA-B9r4M2hixyRppY0FedbwIEipT6fFM6y_btUq1qQtgKLYtZgRbe9uHeOeTlSSnBplrMWURjaA5xRTJANVyhoaJeXn0gvc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNf2l0tY4bMyOZrJ6wml3w1WPsef1wUoodq0TwNrys4xxX7YsD66JPzZX0YD1ied-eKNWUQBqDu4gmP3CmF9whqhOGYzkuC1KaoHyIynAe1Y7ZD2mGvkfksQWFEv6Kcw1ywD2qW=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Wyatt Reeves",
+   "s": 5,
+   "t": "Unbelievably delicious, I will absolutely be back for more"
+  },
+  {
+   "a": "Nainsi McK",
+   "s": 5,
+   "t": "What a wonderful surprise this place was! I live in a bus, so naturally was drawn to the Taco Bus for it's unique aesthetic originally. Turns out, they make some absolutely incredible food, so much flavor in each bite. I couldn't recommend them more highly if you're in the mood for some good Hispanic food. They even have a building they are parked next to for you to dine in if you would like. 10/10, great place."
+  },
+  {
+   "a": "Justin Hunter",
+   "s": 5,
+   "t": "Great attention Mexican food . Fast service . Lots of for cheap."
+  },
+  {
+   "a": "shad deady",
+   "s": 5,
+   "t": "Absolutely fantastic. First tried them during the aftermath of Helene. They moved locations, and I just found them again. Highly recommend."
+  },
+  {
+   "a": "J Knight",
+   "s": 5,
+   "t": "Delicious real Mexican food in a low-key restaurant. Very affordable. Walk inside and order at the bus window."
+  },
+  {
+   "a": "Yvonne Corral",
+   "s": 5,
+   "t": "This is my favorite taco bus hands down. The flavor of the food is on point every single time! I absolutely love it and would recommend to everyone! Its a must!"
+  },
+  {
+   "a": "JCSORIANO Soriano",
+   "s": 5,
+   "t": "Good food .a Real Mexican style place"
+  },
+  {
+   "a": "Jana D.",
+   "s": 5,
+   "t": "The food here was incredibly tasty. You must try the chili oil on the table. It was spicy for sure but absolutely delicious. The staff was also super friendly and answered any questions we had about the menu. If you are looking for authentic Mexican food in the area, do not skip this place."
+  }
+ ],
+ "score": 66
+}

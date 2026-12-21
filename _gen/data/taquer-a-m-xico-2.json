@@ -1,0 +1,67 @@
+{
+ "id": "ET008",
+ "name": "Taquería México 2",
+ "kind": "business",
+ "group": "food",
+ "cat": "Taco restaurant",
+ "addr": "Frente al the salty landing, Brevard Rd, Etowah, NC 28729",
+ "street": "Frente al the salty landing",
+ "town": "Etowah",
+ "phone": "(828) 230-5774",
+ "hours": "Mon 11:00 AM – 8:30 PM; Tue 11:00 AM – 8:30 PM; Wed 11:00 AM – 8:30 PM; Thu 11:00 AM – 8:30 PM; Fri 11:00 AM – 8:30 PM; Sat 11:00 AM – 8:30 PM; Sun Closed",
+ "rating": "4.9 (60)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZ1UT--mb7kvMBFms6mJypjFGaC8LiRLUag-AKXhEQr_lrkgQoy_4m1A5wfV5i2vrD92DbxiWNpKQ8-mACJU-ZKSMXTE--nz5Hy-c-67e3o9XnZY5tt9_jiZkSH1S4Cuibovyr=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOXx-UuLI45FkwmhJOZKsILrvk_ITWFYjvwGqgUMZQWyjR2SYoWOueNgbreyLoYUk5JImH0y0a5LRh9ERz5JfvdPcxJbTQZq1fmONPDt7T73HsYCcxdllstSw8VQEw21Xz3_Eme=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPvnjI-MACtpk94TbxwCXrVLn2nvhGN1qDAxM8oBldVZN2VVHTS29AfDkOt8JolrZwE83mmG2x6j4fiYRIJf9-jX0DaJ86AtRqhFb8gCLHJTSbaB-_i2kJ1QahSuxdALh4AHuEk-gf5kHj6=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP2jLZ5-N_fwYHkV6190YrQjN4famj_lnkPY4zNvpyGYhKu5Zti3wuMcgqIPhwSY-DeCNsFbFK6MXDfrSgfEipOTM0I-i2jMVOxYL4WyQH3BqK11iX5uJm7hTgWOhuFY14ZUKzVKiMv3dab=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPlBkpwpBtJuj_sEXBmsABqU9S9poq5yvt4whyQJAznSKMUtVOsnHsLgfG7x1788MWxK1WL_aINo_E-FIkI1MPPYF81JKbdQeqfGRauJ-b0dxmBoWzX7qqO6O0c62UcbJa9x2gt=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOtI6kml0-20t-HMJPNmeXRGVjcAtuwUxFs6R9HvLZxZzZlcb6AIfQQaxZ7pEkJAFnCg2Zsxj46ogpzLsLKiyoL82hcetwgX02sCkgGpSkV4zjQovOtKcjxlppcp54fHQOUig9xRHZikiU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMbxCyGx-k31eIHjD1lMb_NWQc0Dp8KdPYSjN_8dBC5Ct_IqcraVJ5VlomFUWG0lw6hehyQ7JdSUENz3jPocu6l9OHNUTFVFI6231GnW17jpAcrWcN-tT5DPf-u2xiBKBtwL0rL=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Dawn M. Roberts",
+   "s": 5,
+   "t": "Although I am not big on food trucks, I have to say the food here was very good, the service very nice and it was a nice seating area outside. I was impressed."
+  },
+  {
+   "a": "Jake Ashba",
+   "s": 5,
+   "t": "The service is always very fast. Food is always hot and fresh. The street tacos are delicious! My daughter loves the quesadilla too.\nSalsa is always spicy and tasty. I love this place!"
+  },
+  {
+   "a": "Kassidy Murphy",
+   "s": 5,
+   "t": "You won’t find better tacos than this spot! They chop the meat real small so it’s tender and easy to eat. The tortillas are so good and perfectly fluffy. They’re quick and cheap and the seats are covered so in the hot sun or rain you can still enjoy your meal!"
+  },
+  {
+   "a": "Daniel S.",
+   "s": 5,
+   "t": "I'm from L.A. and I haven't had any real authentic Mexican food since moving to NC three years ago ... until now. This place was really good and authentic, just like Mexican street food in Los Angeles. I had a steak burrito and my son had chicken tacos. We both thought they were excellent. The kitchen is literally an old school bus that has been converted. It doesn't get more Mexican that that! Lol. They take credit cards, but for some reason they only take tips in cash, so bring cash for tips. I highly recommend this place. They also have vegetarian options. I live in Wilmington, NC ... I wish it was closer!!! ❤️"
+  },
+  {
+   "a": "Jake - JZM",
+   "s": 5,
+   "t": "Excellent food, always prepared quickly and at VERY affordable prices. Happy to have this local business around."
+  },
+  {
+   "a": "Michelle Kirtley",
+   "s": 5,
+   "t": "As my husband said, this is what all taco trucks should aspire to be. Amazing food; great service."
+  },
+  {
+   "a": "Christopher Grundas",
+   "s": 5,
+   "t": "After living in Arizona, Florida and now NC. This is hands-down, my favorite Mexican food and favorite food truck. Great prices, good portions and delicious flavor. This is our go to!"
+  },
+  {
+   "a": "Alex Maines",
+   "s": 5,
+   "t": "Delicious tacos at a very reasonable price ! My go to taco truck"
+  }
+ ],
+ "score": 66
+}

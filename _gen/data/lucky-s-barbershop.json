@@ -1,0 +1,67 @@
+{
+ "id": "SY070",
+ "name": "Lucky’s Barbershop",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Barber shop",
+ "addr": "506 W Main St, Sylva, NC 28779",
+ "street": "506 W Main St",
+ "town": "Sylva",
+ "phone": "(910) 333-6234",
+ "hours": "Mon 9 AM–4 PM; Tue 9 AM–4 PM; Wed 9 AM–4 PM; Thu 9 AM–4 PM; Fri 9 AM–4 PM; Sat 9 AM–12 PM; Sun Closed",
+ "rating": "4.8 (128)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrDlGurGOl2VBvylAKjOJl11rShKmz7AZ1WC_48unDydIAxFK28ukysA29FHzNyNn_RCodKFuxbZPt9pO072GKWUxkWzkxcy89wFKcF_uuvULbCllf6fim9Dnb1JN_GNvb00ji=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNomnFtTi66uydzPr_nK1aUOkPKS9hBg2LvHtfnbJZF5ydtQ-dYq9eE2bLmkEfFAsTWeQ-3oQ3_6bpdrjp8_Y6O2g9bRoYKrRBnWtdVwV5aoRNe9C83HvwcON4q9crns24SUASM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM-kucvY9vKJdluLVtyc7nvL-wEuIycuqVcET_OXGGSb8pKV9gUZpsSVt9DfUrdxBgajbSBERnTrOTrNbll5OwtzJ5qlbKhjeS-OR5qw7bxO4XICZ4T1YfdzCfTG6kQjpTBKv9s=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPPsAgW16yuGpHyFGhvxjJABoLhjdT6WXFPiKBFIqoG9ZrU_5XwttINdjuJr6IrEQRvkldjDjROMYDiPP1JFHR5KL4CvciUR842v5u5fBqoIdUEIIWVQMdHp7ISASmHBULVBKkM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNjYkqkUkg7qCKFw1OkR1V3yClSxOy5ChRVbp9i6xk1PtzZt3lVpSgG-mhqAKYvfLFb-aHvP8H7kozrjXZxxQONdSeUnMD9oordxc5gmkUP4fH18odnQs5UFeKPVltbDE7CTEfo=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPWaiLjnt1KJkyCNTUuLoqJvpzxC2gv8oXAwb3ch3Nz474rqoOjP4aG_ugoTb6CnANP1dS3iR_X6zy5jyI9Rq_ABj6G7AARew5eHqNi6tKjMprlAMT0gjuvqYK4xrnCj9hVGCqa=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOLRFcCgwVX3L8-tAzU4d_MFnbg62wy1ts9a1e8pRBqSelq5BYBAun3h_-823b2Ub8sppmHGnGEKjmaMTRPv31GbuW_VxezBhwo6DqGbdFCWn6az4tXnqQYluF00FT386b_mFM=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mark Sullivan",
+   "s": 5,
+   "t": "A MANS Barber Shop, not a salon. This was my first trip to Lucky's and I will be back when I am in Sylva. Vance cut my hair, USMC medium, and it is one of the best haircuts I've had since I left the military.\n\nThis is the kind of place where a guy can go and not mind having to wait for 45 minutes to be the \"Next\" in the place. For those of you who get the reference this place is \"Floyd's Barber Shop\", not sure if they have a checker board or not but its still a GREAT place to get a haircut and talk and get to know people."
+  },
+  {
+   "a": "Kegan Kegley",
+   "s": 5,
+   "t": "Best haircut I've had in town! It was fun getting to play with the shop dog too."
+  },
+  {
+   "a": "Zach Felts",
+   "s": 5,
+   "t": "Great people Vance did a awesome job with my hair cut and I genuinely enjoyed talking with him and chip I will be back it reminded me of Tripps the barber shop I first got my haircut at when I was a kid it is possible to still get that experience again here at Luckys thanks guys!"
+  },
+  {
+   "a": "Nic G",
+   "s": 5,
+   "t": "Chip is excellent! Takes his time with clients and knows what he’s doing. Thank you Chip, Jack is confidently headed off to camp. And THANK YOU FOR YOUR SERVICE, former Marine."
+  },
+  {
+   "a": "Duke",
+   "s": 5,
+   "t": "Best haircut I've had in 50yrs. Great conversation, great pricing, phenomenal haircut! I highly recommend! Thank you so much!"
+  },
+  {
+   "a": "Jack Benjamin",
+   "s": 5,
+   "t": "As a local I have personally always gone to Lucky’s for a haircut. Best $15 cut you can get anywhere in Jackson County. Highly recommend them, the folks who run it are awesome and friendly people."
+  },
+  {
+   "a": "Sam Smith",
+   "s": 5,
+   "t": "Fabulous shop! They are as quick as they can be while still performing quality service. My boyfriend gets a beard trim here nearly every time he’s in town, and a haircut when he needs it. Chip and Mike fix him up good, and he has a good time while they do it. Plus, cute huskies!"
+  },
+  {
+   "a": "Mason N",
+   "s": 5,
+   "t": "Great barber shop conveniently located on main street! I walked in, met Vance (great man), got a very clean cut, and was out probably in 10 minutes or less. Very good haircut, very nice barbers, great place to go!"
+  }
+ ],
+ "score": 66
+}

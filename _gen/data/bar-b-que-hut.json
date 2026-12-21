@@ -1,0 +1,70 @@
+{
+ "id": "MR041",
+ "name": "Bar-B-Que Hut",
+ "kind": "business",
+ "group": "food",
+ "cat": "Barbecue restaurant",
+ "addr": "1879 N Main St, Marion, NC 28752",
+ "street": "1879 N Main St",
+ "town": "Marion",
+ "phone": "(828) 652-9697",
+ "hours": "Mon 10 AM–7:50 PM; Tue 10 AM–7:50 PM; Wed 10 AM–7:50 PM; Thu 10 AM–8:50 PM; Fri 10 AM–8:50 PM; Sat 10 AM–8:50 PM; Sun Closed",
+ "rating": "4.5 (713)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/p/Bar-B-Que-Hut-100057537344337/",
+  "https://www.facebook.com/profile.php?id=100057537344337"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiD9mr_haxlTSBT2qrlc8-sR-1TfXDooXK-Tqp53-ilaWWGSctzE0RKR1DUBgM0wCOS4--WgJOdJFJ9wIFuNy8EWbvCoNCCA0B70mmEeKSN8aVrdHiCcQGSsMdPwQtQWc3QmhB18w=w3673",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMmowtgrJOKkOd9LPgKaf8s-ClvZx-EeFqPQ_dB16bLyqug3z1HQ6YtawiVJBWtslE2rJzT43SgBcXXHxf9HZJqW20859104oOLFfwZd19a0OFqE6Gj1qqbw__nUct4qW5AxXG3Hg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN5dXePL_peB8YUQuOG-4EEefj3cuR3pXQNhSNTOsmx233yd_kMPoEeKGCd6_ID0YjcnRavtYRXBPAdo-QVaLVaAJ3SQCJTY495HGeYAviEtJXBeHlLUJvk83Q4EM7wHQiZ2MyE1w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP5596Zj_JJYxwiUEcMMEfzsUIVBkkVbBIBNWVjo43CbVtnZaNs46OWw3tBvSsxDivjSdcZRIsMRK5In7bKjJ-XROKNfM2tdSg13REQRqtWUklj0phpb5d5TRlp3TKrjXNy9b-cwW8fzLqM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPhgHzDT7J0XmHpVZue6S3HP9WCOgbHetjpHsXafXkNZMppWCN4NRVI-77ARrbbrIIRSH4hAfSKbtTVUtocTQR2BN94rSTfosdVeZav691bDjxJXZFEMl3z5_VVN_eiSOICL84uWU0y-S-d=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNu_k0vtmZta44phVE_y9cAHqUUjBb_vforn6WEKbB3BdM9Kt24nkXekh-DMnmPJfROak7cEIwoGH_VVf76JYa_E5TiTsupEbFBWiGB-vIkRJuR3r3tn6o5BVDnHcVnaJtmNQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMPZ1qpHPCy1Wxwl9kZqIwxUrrUzXsBaMEwchVhGAE5CPrexihH_x52FiGm2YJdj65TUh3IxLk-_QUEhSK9GgNZisewMv1Xe3asd4gCFxGCrmYOFVJ84G-flGn4kzLVVymln-hE=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Glyn Owen",
+   "s": 4,
+   "t": "Food was good. I got the fries with my cheese burger. I got the regular hamburger and added cheese. It is more than enough. I wish I had gotten the tater tots. I used to come here all the time. And forgot that until after I ordered.\n\nAlso, this place is just fun to go to. It has two windows. One to order and pay one to pay at. The other is to get your food at. After you order and pay. You are given a number and you wait until that is called on the loud speaker. And, then you go to the other window and get your food."
+  },
+  {
+   "a": "EL",
+   "s": 5,
+   "t": "Best quick BBQ eatery; where locals love too.  Home made refreshing coleslaw.\nBest of the best corn nuggets(cream corn).\nBbq sandwich was sooooo tasty. When you traveling to Blue Ridge Parkway, must visit this eatery."
+  },
+  {
+   "a": "Robbie Swann",
+   "s": 5,
+   "t": "I tried to wait to take a photo but I had to dig in… Local favorite and I’ve not been in many years. They are even better now! Delicious food! Highly recommend especially for anyone passing thru Marion looking for a local spot."
+  },
+  {
+   "a": "Nickolas II",
+   "s": 5,
+   "t": "Best hotdogs and hamburgers in Marion hands down. I recommend stopping by if you're in the area. Has a good variety of food that's fantastic.  Staff is nice and you get what you pay for."
+  },
+  {
+   "a": "Mike McHone",
+   "s": 1,
+   "t": "Nastiest BBQ I have ever tried to eat !! You would think a place called BBQ Hut would have decent BBQ But no it was some kind of can BBQ and was just nasty !!! Hushpuppies were burnt black not sue if they were offering up some kind of burnt sacrifice or what.\nI had rather had a can of potted meat and crackers over this places food if you can even call it food, we didn't eat it, there was four of us and everyone's food was to nasty to eat. Stay away from the BBQ Hut !!!"
+  },
+  {
+   "a": "Bobby bell",
+   "s": 5,
+   "t": "For anyone that wants a real hamburger not the process burgers from fast food these are like an inch thick cookout is great. It has been in Marion since I can remember well over 30 years. I would not spend $7 on a burger at Hardee's or McDonald's when there is a barbecue Hut around the corner. They also have one that's called a hot Burger which is gigantic you can tell they use real beef no processed patties"
+  },
+  {
+   "a": "Charles Young",
+   "s": 1,
+   "t": "We really like this place the service was slow to much playing around by the employees not very sanitary with the orders Note they where waiting gloves but that does no good when you have one caughting in there hands and keeps on handling the food then you have one scratching there head and picking there teeth grabbing the cellphone on it then goes back to handling the food I really wanted to say something about it but I tried before and they don't care ."
+  },
+  {
+   "a": "Johnny Styles",
+   "s": 5,
+   "t": "Great place and I have been eating there since I was a teenager and I'm 60 years old now and still  eating there at least once or twice a month"
+  }
+ ],
+ "score": 80
+}

@@ -1,0 +1,67 @@
+{
+ "id": "MR045",
+ "name": "No. 1 China",
+ "kind": "business",
+ "group": "food",
+ "cat": "Chinese restaurant",
+ "addr": "1234 Old U. S. Highway 221 South, Marion, NC 28752",
+ "street": "1234 Old U. S. Highway 221 South",
+ "town": "Marion",
+ "phone": "(828) 659-6221",
+ "hours": "Mon 11 AM–9:30 PM; Tue Closed; Wed 11 AM–9:30 PM; Thu 11 AM–9:30 PM; Fri 11 AM–9:30 PM; Sat 11 AM–9:30 PM; Sun 11 AM–9:30 PM",
+ "rating": "3.9 (433)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-0Sad_xwKY9PUHn0hnXcspGM8lsF4M6axuWgLffNfwPyI_cOnhfmf5VaDMbItE_yB2BCkGSwqtVhj0isLx15pLjSStYfIiWPn3QtZWWtQ8BUKgQ3ED0kEbySpw2tdvzyid0COnw=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOp1yOedbkqIqUUZJ3n4OcM4qzVXOS8SH0Ttrq-0YYDAhkn8BhEUt2IYvn8NXb0eR9r9ZrIlKt7ybABFksms7efjFGZg_Xz-oL8elGzQcU3-PIVdBQwYlTiqTwI-XhcIt54R1RMxw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO-_QPwJoXPK-7MgYbWJ6U1jWXcb7xrZ1ZTQe0O6xi9I9n9f2dDi3nJ4nY3QumkzGMk3hOLcLvzHSphhnAZg1KNxlUN7_HMdf8YUalPDz38heo6n_chWktBlMx6SO3x_ghKKeh9=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOkz-ZSRRMwzz2maJ1SpMLpTK80-i7dNzi9rAEP6FhUnAgGV-GGaGQ60Nqi3GPGFsPdRERoesdESBbSvIb9Y1zYw2OFh-dqdirWHgxftOMHRbM49FibgVtMJ-0qaKkqlbjxyxDTAw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM4-vPpZR8ZgIV1CAfwR9oak1X65jfVk-j6Z0OuPWFEbaXAxLSC9JYaDGcbCR8y5FcunKSMLIEfOWuStXQW3_bznFB2Xz3CwCp0tTSA5petWsdbXGvH8reEM1wrQPdt1HhWdDpChaZi6Qc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOgcNaSV6B1KcmnvRPtnI5L5THA23z7TXdu35rXgwbZy9vhf-LHgHSBP6E7npdjU6qjyQUbkNR1saKNq_FKd7Cx8qawWSXHAeD1QjaUmxL1dw-HEiW4Fhms7gGnTmvqzMrCCwP_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP1rxLFa8j9wATYG8zzeSqMrwnXFToDuSCsU8-m1Y-gN6urmA2tsNwRB_qipDB3rAjHyvq7SGNV6jkGnw_Hj0SCHJanyI4BMvlGqqCxBmaWfcAp9fY_zaP5vFRk06eBpI3qzDftPg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Scott Williams",
+   "s": 2,
+   "t": "Ask to see the buffet before paying. They require you pay before eating and had I seen the buffet first I'd have ordered off the menu. A disappointing experience."
+  },
+  {
+   "a": "Amanda Slagle",
+   "s": 1,
+   "t": "Buffet was pretty much empty, should have been full considering people go out to eat before church. Food wasn’t good at all. Have to clean our own tables, no waitresses. Kinda messy"
+  },
+  {
+   "a": "William Howe",
+   "s": 5,
+   "t": "It's a good hole in the wall place. The locals seem to eat here often. Sunday buffet was $9.25 with water. The soft serve ice cream machine was not working, but maybe next time. Hot bar, fruit bar, and dessert bar."
+  },
+  {
+   "a": "Russell Cooper",
+   "s": 4,
+   "t": "Not crazy about the buffet never seems fresh, but we go and order the dinners and combos a lot they are pretty good. People are very nice family owned, place is kept clean. Will continue to eat there, do recommend stopping and trying !"
+  },
+  {
+   "a": "Me",
+   "s": 1,
+   "t": "There's only one small, tiny buffet. The food is extremely limited. No shrimp, sushi, or even teriyaki chicken. We paid for a family of four, and only two had eaten, but very little. There was literally no dessert (a kids' favorite). We're not from here, but we come to the lake. We won't be coming back."
+  },
+  {
+   "a": "Sharon Hogan",
+   "s": 3,
+   "t": "Food is good but there is no air conditioning so its too hot to enjoy your meal"
+  },
+  {
+   "a": "The Grinch",
+   "s": 5,
+   "t": "Very friendly service. Food is better when it’s takeout vs the Buffett. But all is great!"
+  },
+  {
+   "a": "Mary P",
+   "s": 5,
+   "t": "I love this place! The staff are always on it and very polite. I enjoy the buffet on a regular basis and often takeout as well. The portions are excellent and it always is delicious."
+  }
+ ],
+ "score": 70
+}

@@ -1,0 +1,67 @@
+{
+ "id": "HV028",
+ "name": "TAQUERÍA PUEBLA",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "5425 Asheville Hwy, Hendersonville, NC 28791",
+ "street": "5425 Asheville Hwy",
+ "town": "Hendersonville",
+ "phone": "(828) 808-2945",
+ "hours": "Mon Closed; Tue 9:00 AM – 9:00 PM; Wed 9:00 AM – 9:00 PM; Thu 9:00 AM – 9:00 PM; Fri 9:00 AM – 9:00 PM; Sat 9:00 AM – 9:00 PM; Sun 9:00 AM – 9:00 PM",
+ "rating": "4.9 (52)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeKbTQX6rD0m2S71_soDvUtirM9dNWs6Z3NA8Ts-v9YsPnrbUeHs7xK9L6mdo6aIErrDvh8oSFIjTClCdUluIbyLjAksQ9LznDspQpDM_2XQeO5-hieqQDyAuuatntuwLL_BAJyA=w1920",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNj4yqHqADfpYbLk826o3D_i4P5n-4dtd7kZgUB7JTcHuBMa-yz829tZHG0vpOZrfQEh1BvJVd0cBYmWdjrJqtSPIqONNBky6P1jnTAwdlQj3SzD5cykvGxOekeisVEPP0ay5TwKA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOTmLvkYWEat2q58Btlmov0tXAJIf8w4haXKCJ1PWuMrKrOlXVNA4q2tKaBWt6sy2W-5kKunmSQxx4XUThAnIOUzqAkOubyQHle38WqS601O1-DJ2IizGaitvqiSk5RJO23H3ZrWSGl8Jzb=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5YWiwJw7LoXlp5dR06Zm6Kct9o-1ijPoU2X5ogDJAgqa7SI8zJ3477E5MvY_7vp5QBMGXkhuQN5FdxoeM5hMTnkt3K3rUp9GAeO3HxtXG3O0Mz_6FlotaebB0_sWWgdQTinZqoy3jSpSiQ-IYczaBBuzudEbx3E6ufSHhkyyLTm-_gu5ZJpmUAN=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMbihkKrNKk6qKlEjF5w2h2F3j54wzYChgFnwDYNhjYl07UXxREfAby1VdfH_yhVJ_A3U0OXLYAYn-D34HjMkXTljLzzxWWK2dofFsUlZdflr5cHrnQaKfZb_y5pp7R9U0QG8cnjs5prFuJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOSzpe5mqI3Jdm5UWmS5JCMYZEuTUMk-1TamG0-BRMvvOuycfxpYtKPNufqek_f1LknD2tENKObxBPgtYc2wH58_4H4JIKkXZTAI84H7MlizrIfGRmgkZs_dsRJFcmZ4CSzcGJi2CosyxEo=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPoIAN7q-M8qHWXTUv_AvoC_ZZkG_R0EtktWxU3dJPUnSlDB4DlYJRuzv7tX5IlvREacguLXixC98O3dMR8BQCwab2HMzOrLhLQqLrj6qDT4M5wcMr1iFlfVeJ8u92F2QvRKhPkdL4NbsAb=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Scott Tulk",
+   "s": 5,
+   "t": "This is your definition of a hole in the wall 🤣\nLocated beside a tire shop and in a giant area full of truck trailers, work trucks, and all sorts of stuff!\nBut you'll be glad you found it once you do!\nI ordered the steak torta.\nIt was prepared fresh and hot. All the items were so tasty. I really enjoyed the avocado.\nTwo choices of hot sauces.\nThe green was perfect to me.\nThe red was a bit too hot.\nNext time I'm in the area, I'll stop back in!"
+  },
+  {
+   "a": "Kevin Guerra",
+   "s": 5,
+   "t": "Great customer service!! Really nice people and Great Food!!"
+  },
+  {
+   "a": "Kimberly Childs",
+   "s": 5,
+   "t": "Tacos are delicious and staff is friendly! The spicy red salsa is also so good and my husband loves the steak torta."
+  },
+  {
+   "a": "Liz J",
+   "s": 5,
+   "t": "10/10 tacos! I could eat 10 in one sitting I swear. Super friendly service. Delicious food."
+  },
+  {
+   "a": "Daniel Vincent",
+   "s": 5,
+   "t": "I work at Advent hospital close by and eat here a few times per week. The tacos and tortas are always good."
+  },
+  {
+   "a": "Ryan M",
+   "s": 5,
+   "t": "This place had fire tacos. I loved the suadero and lengua tacos I had. The red salsa was also very good."
+  },
+  {
+   "a": "Haley Murray",
+   "s": 5,
+   "t": "This was legitimately one of the best sandwiches I’ve ever had. I got the steak torta. If I could give this place 10 stars I would."
+  },
+  {
+   "a": "Helena Ferebauer",
+   "s": 5,
+   "t": "Great food and awesome service!"
+  }
+ ],
+ "score": 70
+}

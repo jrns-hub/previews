@@ -1,0 +1,67 @@
+{
+ "id": "AR050",
+ "name": "Big J's Bubba-Q",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "3722 Sweeten Creek Rd, Arden, NC 28704",
+ "street": "3722 Sweeten Creek Rd",
+ "town": "Arden",
+ "phone": "(828) 676-1112",
+ "hours": "Mon Closed; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu 11 AM–8 PM; Fri 11 AM–8 PM; Sat Closed; Sun Closed",
+ "rating": "4.9 (315)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjfiUKHwfUxjITFALX-xgLBesRzLNF1Betd9AQQuzQmNx3SWqWZHkZ2dKGi0Eu9m18SVyMqrjp8L0jq_6e_asMNOXdcQnNqpyRxlbETUQKnitTmnxV12dpkxyzTJ0PP1dyt-1cpjQ=w3456",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNkTk96bQuhMnoeCYYOJYUbgTQgqlLaghQKFEnNnfmP3oJS3lOn_cHu2Pe8VJiKr1Yzs0_9snnYoFMxw4bLuJktaSJ2UJeVSKIJvA234Kt7AG-712JQcVu7ULdD_TRNvOZ3HsGSFQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNbYiQheQoZAISl0hDr65cT2KFWxifn4iv_hoxzBkEfuGf5QT7pe9Zx-2CeztTZV4sFr4d-rz5i4ngkjeBCcyw0C3qo0CtXFNw23l41SMiZHJHi_n42K4BuZgrpcFfx9vGtokMVqAiDajqf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMn2gCARlbPfMDbg9LuMk6eoblLf7m9orYHg_V_4JrLOdTiEp9020m2u-cg4yqOULUpknkb8tCFSYQhbIbXj30fXYIEvrBRtJd18_7d1SJfl0ykBEoLuwEbbeAehJFWcFTXeLxfOrxs2IJf=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO3X4gfQKkxZFzIy3W5-x0S-LYcgCN2NakFkXoFRd1S0AmTActebhoTLuXtGQ5-tEx1Jgce-tqvyzTE7NnpdaCyHb28IgFiFS4lNiKQWwXgE5VN2L88-n26GxtnW0aISI3AanKE7jTBOL5m=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP-jal8d_QYTLu28VIFjyU_GP415Wr2_Po_U8F2uOM2ADsWd6Bokpe2lF-eW_4qdZnDazRCyCAzSLhQGYTn3RRQsfPKWyBAk3gS9XK8Uxr8fmaZGvacmOyn9FhLgGN0jUlgbipEOWp-Zu1P=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNFOipB15OHXT2H9rE0BpO79HBLegLh-FzrkNwjcg1MRZYg9vKw6JwDcB0wejOcIgxl-QwU05txLDdLIFUiKBG8BmcS5nQ36mvSOYIiK2i7gaThlV9fi7oRZidX9NFTbyjaSRmq=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Lara Tobias",
+   "s": 5,
+   "t": "We went for lunch today- best made to order fried chicken and homemade Mac and cheese I’ve probably ever had! The sliced brisket was amazing too, everything was very well seasoned!"
+  },
+  {
+   "a": "Whiskeymovie",
+   "s": 5,
+   "t": "Called in an order for the fried chicken, based on the reviews I read. They told me 45 minutes. I gave them 50. I still had to wait another 30+ minutes, but you know what? I would wait 2 plus hours for this food. It's that good. The other reviews (and mine) are not hyperbole. I've had fried chicken at some of the best places in the country: Gus's in Memphis, Willie Mae's in New Orelans, Prince's Hot Chicken in Nasheville, and more, and I think I would put Big J's Bubba-Q chicken in the top 5, especially when you put hot sauce on it. And the ribs are amazing too. Fall off the bone tender. I would highly recommend this place."
+  },
+  {
+   "a": "Mike McGinley",
+   "s": 5,
+   "t": "Wow! The fried chicken is perfection!  It was so crispy on the outside and so juicy and flavorful throughout.  I love fried chicken, so I try it everywhere I go, and I have to say this may be the best I’ve ever had!\n\nThe Mac N Cheese was clearly homemade, and had a nicely browned top.  It was delicious.\n\nI also had the cabbage. I liked this cabbage, but it had a bit of a sweet flavor that I’m not used to. I like mine with butter and salt normally, but I still enjoyed (actually devoured) it very much.\n\nI bet all the sides are just as good, and I can’t wait to get back here again!"
+  },
+  {
+   "a": "Jae",
+   "s": 5,
+   "t": "I just moved to the area from Minnesota and came here for the first time. This place is way too close to where I live. I ordered the brisket plate and picked the baked beans and mac and cheese. The brisket was wonderful, the bark was rich and thick with flavor, the smoke line was something that people can only pull of with years of experience, it was fall apart good. Eat it with your hands as God intended, they include a plastic fork and knife for the sides. Getting to the sides the baked beans were sweet with a rich flavor profile that opens up as you eat it. The baked mac and cheese is the best I've had in a long time. It reminds me of the stuff my grandma would make for Thanks Giving.\n\nI'll be visiting again soon."
+  },
+  {
+   "a": "Luke Schaefer",
+   "s": 5,
+   "t": "welcome back to an old school fried chicken shack. You’ll be welcomed in with a friendly smile from Bubba at the counter. Yes, Rocky’s is across the street - but if you haven’t been to Big J’s Bubba-Q yet, GO! Be patient - but you won’t be disappointed. And you’ll be back for sure to try everything on the well-priced menu. A slower paced, made to order kitchen, that kicks out only 5-Star quality."
+  },
+  {
+   "a": "Stephen Butkovich",
+   "s": 5,
+   "t": "Got a hankerin' for fried chicken? We heard Big J's Bubba-Q was the place to go, and it did not disappoint. Don't just drive by because it looks like a hole in the wall place. We'll, it is a hole in the wall place, but the fried chicken was excellent!! I got the two-piece white, my wife got the two-piece dark. Our sides were mac-and-cheese, baked beans, fries, and fried okra. They must brine their chicken in some super secret recipe - chicken was super moist, even the breast. And the sides were excellent, especially the fried okra.\n\nDon't be in a hurry if you order on-site - fried chicken is made to order, and it took ours 30 minutes. But it was worth the wait. And the couple that helped us - I assume they were the owners - were the nicest people.\n\nLooking for a white-napkin dining experience? This is not your place. Looking for excellent food with a no-frills experience? This is your place. I look forward to returning and trying the BBQ, but it will be tough to NOT get the fried chicken again."
+  },
+  {
+   "a": "Erica Tricarico",
+   "s": 5,
+   "t": "⭐⭐⭐⭐⭐\n\nBig J's Bubba-Q was a huge hit with our softball team and families! We were feeding about 30 people takeout, and everyone was raving about the food. The fried chicken was hands down some of the best we've ever had—crispy, juicy, and full of flavor. The ribs and brisket were tender and delicious, the pulled pork was outstanding, and the mac and cheese was rich and creamy. Even the coleslaw was amazing!\n\nEverything was fresh, flavorful, and there was something everyone loved. If you're feeding a large group or just looking for incredible barbecue, Big J's Bubba-Q is a must-visit. We'll definitely be back the next time we're in the area!"
+  },
+  {
+   "a": "Chuck Roberts",
+   "s": 5,
+   "t": "Enjoyed the bbq pork, very tender and chopped so fine almost melts in your mouth. Hard to find that chop anymore. Good hickory flavor to the meat. Try a few bites, and then sauce-it-up if you must. Buttered potatoes and white slaw good too. It's no frills, mostly takeout with a few outdoor tables."
+  }
+ ],
+ "score": 74
+}

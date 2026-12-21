@@ -1,0 +1,67 @@
+{
+ "id": "MV019",
+ "name": "La Rancherita",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "4221 Boylston Hwy, Mills River, NC 28759",
+ "street": "4221 Boylston Hwy",
+ "town": "Mills River",
+ "phone": "(828) 489-8877",
+ "hours": "Mon 11 AM–7:30 PM; Tue 11 AM–7:30 PM; Wed 11 AM–7:30 PM; Thu 11 AM–7:30 PM; Fri 11 AM–7:30 PM; Sat 11 AM–4:30 PM; Sun Closed",
+ "rating": "4.5 (132)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgMKQHXmWtXRp7aw4UbzVle0DVFuu-hpaKrDYcnoFYETjJj7wjBrkANEZHf3vMQoINpw4Qbw3l_Ax-wzP11XRs-U7ELCCLSRVOFfHhYq5lV_OmPEqk5gNU22A6fmwf2CUJfWZmv=w5312",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMYfY09EVw3RG_I2imyJEzVFrdDIKSKgjG5VP0kipvyOkMURFfYZq-kA9rIinaU_7Jxpec2Qdgcotss5gPd2vNzMdaBFiZvYZBotqvwLoE6QyHIcvnuarsy-CfrRMVJEKbnfH68=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNFRMxgBTaG0ckAE7jST_RHzjLRxCnqcM8vePvxxuGDYtERIRSHfDVgkcP-u_78yBdApRK43jDUgdIyaLCxbEmym_SO52UPp9i0MRj2uFlvTYmJDE-ScLd3g7wZZXQ82SvCcmWH=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPJVt34e2h9PX-knJ7J2VCAkPi_Ym5JOk8rMz75tcOjHnF3XNUS0w9iXbUYDzLd4ziv6VZUcDuHpQ8x5jY7-KB9o8aKkc5MxcXC-30OKb1nDhGLw_6Z54V2Cnod3zRbrzzAX3Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMPxegmFfc04uXFmrIVKRfslFLjNKAufwOn84TZPaO30kneQOEiDzxnfboYi6zLPRsG05AjblEcE9sAwJgTJDO0_cQHjyaKYns6AG2B2YWHsNRUhelRh0gCmcUm0PLO1mOBUyQX6A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMlBxusnOOPZnzI0uJnAuJPkBKDtk6gl_kvt3eh18qvJFlkF8NSuRol2_jRA1_66TngSQjim5e-eG7tXPibJNEsEn3x-BGmz0BGSON_mO_Fhqxm0CgKc9i6e4RBE4lXADoxeMOE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNCMfFf2oZb5NyF9b6pffc6u3vmQ4KJrCtB-Fgst6eL-J732heVX9frNHTPP1BtuI_o4wfnDkqoDTZcF3zYieqt0Frg2Vmw3dpqZLYBYxNRYReTDXtfvM4GAcct9f6ClSckULcB=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Conrad Breitfeller",
+   "s": 4,
+   "t": "Food is good but I called with questions and they wouldn't answer them. They kept repeating the price and not my questions. They are super nice though and the food is phenomenal best lengua and pastor around"
+  },
+  {
+   "a": "Ally Northam",
+   "s": 5,
+   "t": "Very good tacos and homemade white corn tortillas! My favorite item was actually the tostada. Will be back soon to try the other things on the menu!"
+  },
+  {
+   "a": "James Graham",
+   "s": 5,
+   "t": "Awesome tacos, the agua Fresca is a bit overpriced but I love this place and everything has been great."
+  },
+  {
+   "a": "Casey Brittain",
+   "s": 5,
+   "t": "We always love coming to La Rancherita. We love their Agua Frescas, tostadas, and tacos. You honestly can't go wrong unless you haven't tried the salsa yet, because it's the best. The Red is hot and the green is more of a mild/medium, the flavors are so unique and delicious."
+  },
+  {
+   "a": "Jessica Leigh",
+   "s": 5,
+   "t": "If you can catch this little taco place open then definitely stop. IT IS WELL WORTH IT!! Approach the window and give them your order and in a few minutes it will be done. The food is fresh. The service is friendly and very fast. There is a small building with tables to the right... I always eat in my car."
+  },
+  {
+   "a": "he is risen",
+   "s": 5,
+   "t": "Good Mexican food very authentic no texmex here stay away from those phony texmex. If you want the best 👌😀"
+  },
+  {
+   "a": "e fowler",
+   "s": 5,
+   "t": "It was my first time - I tried the pollo burrito, I loved it! The burrito was huge, packed either flavor, fresh… I think they just gained a regular customer!"
+  },
+  {
+   "a": "Hunter B",
+   "s": 5,
+   "t": "The chicken tinga is so good. Everything here is fantastic."
+  }
+ ],
+ "score": 70
+}

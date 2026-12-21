@@ -1,0 +1,67 @@
+{
+ "id": "MR019",
+ "name": "Artesana Creamery & Cafe",
+ "kind": "business",
+ "group": "food",
+ "cat": "Ice cream shop",
+ "addr": "76 S Main St, Marion, NC 28752",
+ "street": "76 S Main St",
+ "town": "Marion",
+ "phone": "(828) 559-2023",
+ "hours": "Mon 11 AM–7:30 PM; Tue 11 AM–7:30 PM; Wed 11 AM–7:30 PM; Thu Closed; Fri Closed; Sat 11 AM–8:30 PM; Sun 11 AM–7:30 PM",
+ "rating": "4.8 (321)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WixTKEkZKwc93HSzkLZSa6oq-m_3u2VJsVuGHvoDjuEUCoOLgerRRhNBkywXHtSBMjs5b-dTN12c35l5eGBb-rXbYJuWx9U0JIuEj2Ls_mkbpNSwYdlZfGW9djyz6UnBdS9E7V_H_BGjV58=w2252",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMzyM-B8EQM_TYc0a5dwJuMyK_9D5LVNsnoFwppLuw0L08LvACIpu8zpBl0VCAXpHrTRFt_diOefzTV-d7ZTbKo0SBB6zgsnrysOpoNPwSKtr440ywj2SPxqvTyjBnYCQxJqPCiQKv51A19=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvONGgh6OoHrrTljdwfxiIh67v-8V-rSl_iLfsOIW_hvFVntHjJKzH4uoYDmDGc_W9w6LTv2a4bncmmJzbUTPwNL52EaYPvQC-MHPeIcS63vZMcM0LfM2ZC96b10j9BBqZD6m7Cq=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOdwe88cs2_BCs_gf5NIugXFFa0zmyVkU6Iz6PKjuz9H12OPOF1EnPl1LTw2foZhtRSP838uLfw5ST30rtr_WPuCpfip4qb62kfFPJgMpy_I5ZKrarDypJvCKae2I5hm4EdJZ7Y8HhNCwt-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOPzU9fxhjU-Bwk-KkwG8gtmC7_iujU9tmquw8A_hOO-lcqYCGdxXGdRwatbwxpHrhc5iepug2Ggqcq5XO4xsfu-lMSRqgdKPgdYgnDvFHvFNvFWW33czTmjWAmM24vHIhJIQZdb5Hv1ZYV=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOt8_rH5Xf3sYlpqivlqFaXQ2jjFu64BoQp2_mTQVH-8MaOW8efljTcpZvVfqIgcfSYfZGynWASUAzr5JZQgMlTqy-zdrmMoF8sdUhYGSS3EGgXjXi9DBzqgz_oh5Lu-q-x0R55=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN8SCiqidkNFyIFJY8CZu9ufvvh3-MHWeu4N-RURpsHKDAPVeBXTeJktRa-vHGGaSwUUA27W4Dzggvb4KoAP0d2kQCQVM92hjpRAiUN1jRT5-oAgE_tIu-gUv3KvvPnmw9k4jr5ivc4H5XY=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Derek McCray",
+   "s": 5,
+   "t": "Some of the best ice cream I’ve ever had! In town finalizing our wedding plans for October, stopped in for our final night. Campbell was great at her job, gave us some solid recommendations, perfect person for the job! I’ve been running bars in Florida for 20 years, love seeing people who know what they’re doing in the service industry. Will absolutely be back"
+  },
+  {
+   "a": "Nikki Gabrielle",
+   "s": 5,
+   "t": "This is a sweet little ice cream shop with friendly service, a variety of flavors (some seasonal), and indoor/outdoor seating. I tried the blackberry cobbler, peach cobbler, and peanut butter chocolate chip. All were delicious, but I opted for the peach cobbler ice cream which had peaches, biscoff pieces, and a caramelly ice cream flavor that reminded me of my childhood. It was a nice experience, and I look forward to returning when I’m back in town!"
+  },
+  {
+   "a": "Talia Schizzano",
+   "s": 5,
+   "t": "Best ice cream I’ve had!! Generous portions too :) Unlimited flavors."
+  },
+  {
+   "a": "Taylor Vogel",
+   "s": 5,
+   "t": "Best ice cream we’ve had in a LONG TIME\nCampbell took care of us and she was so sweet and so knowledgeable! We loved her!\nWe will definitely come back if we’re in the area again!"
+  },
+  {
+   "a": "M N",
+   "s": 5,
+   "t": "Delicious creamy ice cream and the girl at the counter was sweet and friendly. The watermelon sorbet is not to be missed"
+  },
+  {
+   "a": "Meraki Skin Studio LLC",
+   "s": 5,
+   "t": "I came in tonight looking for a place to get some work down on my laptop while my kids were at MACA for their play. Sitting here watching the 2 new employees I was COMPLETELY blown away. They take their time with each customer with exceptional service. They are respectful and explain and answer all of their questions. They are making orders as fast as they can and still taking care of the phone and reading the menu to the calls. I had to get their names to make sure I leave this review... so THANK YOU AVERIE & CAMPBELL.\nThank you for making so many people just in the past hour SO HAPPY! You guys are amazing. And you serve some pretty good ice cream ;)"
+  },
+  {
+   "a": "Brad Daniels",
+   "s": 5,
+   "t": "My family and I came in about a week ago and the ice cream was amazing! Snow was super sweet and helped my kids pick a flavor. She was so kind and made our visit even better! Whenever we are back in town we will make sure to stop here again."
+  },
+  {
+   "a": "Jennifer Bouchard",
+   "s": 5,
+   "t": "Stopped by with my kids B was super helpful! I can’t have gluten and dairy and I ended up getting the Blackberry lavender honey made with oat and omg I have never tasted anything like it in my life! Come to find out the owner makes all the ice cream IN HOUSE!! Will definitely be back."
+  }
+ ],
+ "score": 74
+}

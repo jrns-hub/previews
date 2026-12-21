@@ -1,0 +1,67 @@
+{
+ "id": "MR011",
+ "name": "Restaurante Y Pupuseria Dora",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "1020 Rutherford Rd, Marion, NC 28752",
+ "street": "1020 Rutherford Rd",
+ "town": "Marion",
+ "phone": "(828) 460-2491",
+ "hours": "Mon 10 AM–9 PM; Tue 10 AM–9 PM; Wed 10 AM–9 PM; Thu 10 AM–9 PM; Fri 10 AM–9 PM; Sat 10 AM–9 PM; Sun Closed",
+ "rating": "4.7 (369)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3cG_kzKbfO4irdRE1Se64V8aLhWBTTy6LkceosQgduJ9GOm5swMIUUjA3rQrXTzan6DxBzQEDfcbYfl4znCvxRr5cE2XchmB3wVh4L3Z-NGkUv5_3FEO6vrII3ZZOKegfULQ=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN63_cKW4h9U2s3_HFXy5TawHMI4sc8F1Po1zuylRiiJ8-RFEtDKiqqQQZDiLSNGjUHfvFQiAr1-il3T7YXxgvkjXh5rm9WPsMAtd-3JSGXUpwklGFNeYlkTZBuV0XR7_wJJ4M=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPTcN-YuxMKNFKLHlGZNVEFC384tsf84ZWNdUc3IiiehIieRwO2cvzPrDnyPRqE-vdy4l1XuyNWBJRE2kvI-vpU72ZOzFfkO8oNX69KSjbc9zaP5p1H_mvBqfYRtUKW0-785FKxhEhXccJF=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNIwWwXTHpTO89PWyV_Eq49MEiWxJLpAZtXpBOJJGWTDrxGoQZRrxhsvzpRRwSgHibjPRwMGEGhd6BYcQDdWqV7se95X7Fhe0eMwB_XJQCwaQmz_vNCPusRZnVPmaK91eyXWfzuUMl_xRc_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNl0CdCA07-vyWna_tKoFXrE-nAiSEEocsg6qck03fGJIzaaL78IV3Hc_YnbUMPgWsWzobawza4Jf5GaLWkwB8EAxBgGvVZ390qrqox4Vj1gCVPtmT13k2I_moT80u0reMXM3Fnq-1M6iev=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNqCnCMQy-4oLVKS8viyLs6C5fJTStNUPqdL65pDNPO9bUYTDbS_JY4L7guR-ejhnu-Td7cNYPqmIQ8HkB5vEm-nYeZrjGHcsGQlr829HUfdn0pNKyiaJCqiZlDFzoFK0sAFk9j45MJF5Ki=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOfwe75OJDrXq_8-Lh-P9HTlexxBnQZic2kL4f7OuHP3Qrf5Nxzods-K3MLM5VkkAS0ZiGvoLpemEIU1gAXCbbHLatApSe0Oh_ejQ6mUx8pbvkF-faFRD36kpxfUrcgo6MzW7Ek=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Melissa Church",
+   "s": 5,
+   "t": "Wow! This restaurant is absolutely INCREDIBLE! Dolores and Eddie took care of us tonight and we had the best meal! The food was fresh, delicious, hot, and the flavors were perfect. The customer service was excellent! Just go… you will not be disappointed!"
+  },
+  {
+   "a": "Zinc",
+   "s": 5,
+   "t": "I havent tried any other Salvadorian food within 2500 miles of this mom-and-pop shop, but I wouldnt doubt this place falls in the top ten tastiest on this side of America! We had the platter with a bunch of different bites and several different pupusas. The food is for the most part fresh, and portions are good size for the price. The service could have been better. They didnt have regular filtered tap water, but instead brought out bottled water. The environment inside was lively, but air was very stuffy air. Granted the day was the hottest of the year so far, so maybe their poor old window AC wasn't handling the load. But I cant complain for the price."
+  },
+  {
+   "a": "BHF",
+   "s": 5,
+   "t": "Extensive, authentic Salvadoran menu. We They serve only bottled water for $1 each and have homemade corn tortillas.\n\nThe mojarra Rancherra was good but a little difficult to get the bones out.\n\nCute napkin holders!"
+  },
+  {
+   "a": "Joe Eisenhauer",
+   "s": 5,
+   "t": "The restaurant is small but the atmosphere feels fun and authentic. It's El Salvador-style food. I appreciated the Coca-Cola coming in a tall bottle. Most of my group had plates of the papusa. They enjoyed them. I had a wonderfully filling asada torta. Everybody working was friendly and accommodating for a group of 7 in their ethnic, family restaurant. The other grpups were 2-4 people. There was another larger family leaving shortly after we arrived. I wouldn't hesitate to go back again."
+  },
+  {
+   "a": "Richie Calloway",
+   "s": 5,
+   "t": "First time here today for lunch and it was really great!"
+  },
+  {
+   "a": "Lola Hernandez",
+   "s": 5,
+   "t": "Really loved the food , I recommend this very much, thanks to the server and their team they make food very quick !! Great atmosphere 🤎"
+  },
+  {
+   "a": "Mariana Cidad Moser",
+   "s": 5,
+   "t": "If you’re looking for authentic, homemade food, this is the place. The handmade tortilla for the tacos is absolutely perfect, incredibly fresh, soft, and simply divine. Every filling we tried was delicious, but the beef head (cabeza) was truly outstanding. You can tell this is a traditional family restaurant where everything is cooked with love and care. We will definitely be coming back!"
+  },
+  {
+   "a": "Eric Dawkins",
+   "s": 5,
+   "t": "Nice little El Salvadorian place.   Love the papusas.   I will say that I wasn’t a fan of the cabbage (different from other restaurants).   But very good overall."
+  }
+ ],
+ "score": 70
+}

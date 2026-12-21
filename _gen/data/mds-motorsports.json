@@ -1,0 +1,67 @@
+{
+ "id": "FV033",
+ "name": "MDS Motorsports",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "15 Ballard Creek Rd, Fairview, NC 28730",
+ "street": "15 Ballard Creek Rd",
+ "town": "Fairview",
+ "phone": "(828) 280-6611",
+ "hours": "Mon 8:30 AM–5:30 PM; Tue 8:30 AM–5:30 PM; Wed 8:30 AM–5:30 PM; Thu 8:30 AM–5:30 PM; Fri 8:30 AM–5:30 PM; Sat Closed; Sun Closed",
+ "rating": "5 (13)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7JNhCIH-gp4BVWExfARGyCtJK1RTkWWmZv--vo8FsUUNLMTC-3H4VOcUxuW67whOn2qLoA8JspF_1JtbMhSMR1SR825Kapx5LQt677NUuppI-dsvtKK4Ne-XStEr5k_0-dvSa=w4128",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPL50X1J--vqY30ngO2eHH_26MD5Wzwxz43Ze0Bsd7r5vdkBIqj8Vaf9yuQvo6_pl7pro1rQxkuQf6iuRAogxD_Avqnwe-inLPpGIrwGaol4OC7yrCUftDLF0YQHiPNmkBPvGzB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPJ9ZgTplZSAEyGf5fCrzV37xixc7EHN_zntZVn7p6woO3nJ_JbS66rcFyQ_D9sVbDk1BNtD6WUAUnXJWaH2KzzkxvZd6em3rsdPxO33lLfuKnVeaju9McmtbIEWrb9s9XUrqoTEA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMdkavppEf9I_qkH49WL4aXGx8GLTEv67Kjx27Vky9BwoH-nbo9fmHUfPmxI3Qs5JXtEVoSZm5FkoDEvgl2nXb_A-9_dJoRybt4ia0LC7WkRZfql8mhoc1-RdrS28E8hsBS0sbh=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM5s6Zi9wXO8BG5YmBpRLZ3pdDYgtDdOYhdbKR53-Xrd0mqgZJchGkpdy4QCSjAofVdycjlwzBoOD_ncQEfGu2qrO_d2vAThZWaihnhCc6_6uvy5_Ad4q-Tq3fCScdaI5hvVITg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMiAjE0N9SSigW4kfunrSJQrqQVXcS-6_6Uj41Kl6dyCMxqguy78DJtN8iOkx-agNy_WOrR-dTl0ELt6CSu_EEBHvJsAmLu9xTQlYxeqTnvbE-wy8oicsgwLqQ6HwRDQODQXVA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPi4qMj3GnSFjCmlNN_eWPYAMz-k3RMYTjbyFFL0qdgxMA33b8_9l0uAAD7_TiRmc-WTwk4mm58Kv51J4oeeOKuzov5qCNDcRANNdbKh-UCdOZJh1QRjIFtB1l1DJGWchh3X7Q=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Dustin Rogers (Dusty)",
+   "s": 5,
+   "t": "Stephen Moore is very stand up guy.  Best quality chassis I have seen anywhere around this area.  I would put him up against a Jerry Bickle anytime.\n\nStephen will help customers out anyway possible! Rode with me 6 hrs today one way to look at a new car and give his MDS stamp of approval!"
+  },
+  {
+   "a": "Brian Williams",
+   "s": 5,
+   "t": "Have a 67 Ford Galaxie 500 that I wanted to put A/C in and Steve  did a awesome job"
+  },
+  {
+   "a": "Ty Whitaker",
+   "s": 5,
+   "t": "I reached out to Stephen about building me a custom fuel tank for my 1969 Ford truck resto-mod. I found him easy to work with, experienced, skilled... Mostly he got it,  understood what I needed, and delivered. Beautiful welds... strong... too bad it is under the truck... 100% satisfied and I fully recommend his shop."
+  },
+  {
+   "a": "dinobrunetti69",
+   "s": 5,
+   "t": "Unbelievable craftsmanship.......Stephen Moore is one of the most Honorable mechanics I've ever met.  His prices are more than fair......he's an artist an has a fine eye for detail.  MEN like him are few are far between."
+  },
+  {
+   "a": "Steve Cruickshank",
+   "s": 5,
+   "t": "I had a very small job outside of their normal work and Stephen&crew were super helpful, fast, and reasonable."
+  },
+  {
+   "a": "Jeremy Leifheit",
+   "s": 5,
+   "t": "MDS is such a top notch place. Stephen is professional, friendly and thorough with everything that comes out of the shop big or small. The passion and craftsmanship exudes this establishment. Thanks MDS!"
+  },
+  {
+   "a": "Lee Schwartz",
+   "s": 5,
+   "t": "If you are looking for the BADEST  builder in the Carolina's..Call Stephen at MDS..In my opinion in motorist for 40 years from Road Racing,Nascar, Sprint Cars, Dirt Late Models and Drag Racing...you won't find a more qualified and knowledgeable man then Stephen Moore...Period...His talent is endless and takes pride in his products and workmanship"
+  },
+  {
+   "a": "Bronson Boudrieau",
+   "s": 5,
+   "t": "Outstanding super helpful knowledgeable on multiple things"
+  }
+ ],
+ "score": 67
+}

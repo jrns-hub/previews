@@ -1,0 +1,67 @@
+{
+ "id": "WV001",
+ "name": "D & D Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "Diner",
+ "addr": "1130 Barnardsville Hwy, Weaverville, NC 28787",
+ "street": "1130 Barnardsville Hwy",
+ "town": "Weaverville",
+ "phone": "(828) 626-2998",
+ "hours": "Mon 5 AM–2 PM; Tue 5 AM–2 PM; Wed 5 AM–2 PM; Thu 5 AM–2 PM; Fri 5 AM–2 PM; Sat 6 AM–2 PM; Sun Closed",
+ "rating": "4.7 (170)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wii-ExDnpnaUCg1ljgzY4-yD77wUf6wytxipnF-F-vJ5KBZVY5J-WB7w0fFD2zFiNYy-6TMRNkD8xyQ_HZ-XXuJd1eQJE7RbHVBAkbN91qbFQjH2EOogpQRlaciz1aClBvFPA44=w4160",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNFtSRof9AFlzYL1Z8B5KHnjULqW8FiDhUADpxGo8JDuOQmXwRu6jAOKVydGYU5Ew_IJEdDKQxyKk83BzegrBZxtpHGfdhP1_ROxL-2iN9N1UGUGHG0g10X2WA1IKH04c3hqfnc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvObIrqo-v9fLt2cd83AusY2gIR25AuWwW5_-nx2Uaz_UY4xLufPJDaJ2AMz6BVbiCpwcbsGoa2rRBrGz0hAsCOQaE7aDBidD440vXKJT0CWyS3zIT1v_2UuOntiqJpFDgGPM4L7qg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMJ0vKxRtA3_gjvL7xt4fcg8l8eNXLOCuBNyICScrrwTR-vMkKf0SZ6lDk4adToSYuC_Ht5bXxWWp46rfs-1uUfQS56OrqrhdjFQ0eEEmypb1EW4YzbS-OSBhXfuw_L3XxJgd2gaWwyBOeV=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOakTaqyYyfEG2HOdCuOXkoJ1SF1FLOFPjMudzSRfogQKYj9jPTtI0_pot6Iv6yufzuY1Ir1m8yg5fA6xEZk6-jtRnmMjocSI7fB-UL7W7Khice4fourn7oRdSAIAfpVY8HvNY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOGfZ_CzOJdA9RWFMI26AgPhl3fBlBuiNzu1SiFt3QE9JWDE7Kk8zOrDTKiQLL2JcYJakvfHh8F7ZHxkfJryM6of8ayWPmAQMI_3uNdQkuIAj_o9_XJss_LMh0Em_9UO-MumXqs=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOQQEnX5wfh-a5aeIHPz5qby7f-clFips-cgHUx2Lo30dQVgYbcNFXEYPWjiLdukr8gBRaJnDoNreFSyTSNI6r5RDNj1ulYAQ2lZalzPgcmuVsoNY9U-v0TqxGX5TrOLZcUteQyw22bct6z=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Abi M",
+   "s": 5,
+   "t": "Best biscuits and gravy I’ve had in my life, really nice staff and the atmosphere is the type authors have tried to capture in Americana novels for lifetimes."
+  },
+  {
+   "a": "Nino Arranz",
+   "s": 4,
+   "t": "Good food and a great atmosphere. Our waitress was very friendly and did a great job."
+  },
+  {
+   "a": "Chuck Morris",
+   "s": 4,
+   "t": "I'm only giving 4 out of 5 simply because I feel there's always room to improve things. With that being said our burgers were delicious and the fries  just right, I requested my tater tots be cooked just a little extra for a little crisp and they done excellent didn't cook the taters out and give me hard brick they was great just right imo. My wife rarely ever finishes all her food at first and slowly nibbles it away as we work but not this one she devoured  it and her fries all at once, That alone is enough to convince me that it's worth the money especially being locally sourced and owned. Staff was excellent and food was done fresh and quickly. Have been back but my next stop  is going to be for breakfast so keep an eye out for a breakfast update"
+  },
+  {
+   "a": "Wendy Tesnear",
+   "s": 5,
+   "t": "Cozy country atmosphere. Reminded me of my childhood when people gathered and talked with one another and weren't in a rush. Friendly staff. Crispy fries and the Smokehouse burger was juicy. Both were delicious."
+  },
+  {
+   "a": "Randall Snyder, Jr.",
+   "s": 5,
+   "t": "You would be hard pressed to find a better representation of \"local\". The food is consistent, the people are country and great and the prices are just right. And the ladies love to play with your food once they get to know you. 😋😀😘"
+  },
+  {
+   "a": "Vanessa Kenworthy",
+   "s": 4,
+   "t": "Good reviews so we decided to try it. When we got to the restaurant, we realized it was inside the gas station and had our doubts. But don't judge the book by its cover so we went in. Very inexpensive and darn good after we added a little salt and pepper."
+  },
+  {
+   "a": "J Hudson",
+   "s": 1,
+   "t": "I saw this lil mom and pop restaurant while working in the area. Most times, those kind of places don't miss when it comes to good food. Sadly, this place missed badly and I feel like it may have been done on purpose. I ordered a double hamburger because I saw that they were freshly cooked and actual real meat. I ended up getting my sandwich in about 5 mins which was very fast to me. I went outside to my vehicle to eat. I opened my sandwich. The meat was dry as if it had been sitting around AND it was served on a cold hard bun. I was going to the sandwich back and put the interaction on tik tok. Instead, since I was pressed on time, I just threw the sandwich away. I paid over $10 for that nasty sandwich. I should have just visited Mcdonalds."
+  },
+  {
+   "a": "Autumn Grayce",
+   "s": 5,
+   "t": "The food never disappoints whether it's my bacon biscuit for breakfast or a burger and fries for lunch, It's always good. I usually can't eat early of a morning but I was able to keep a bacon biscuit from here down and I can't anywhere else so it's a pretty darn good place to eat and it's convent especially with the call in orders for a quick go in and pick up. The biscuits are soft and buttery! The burgers are juicy and full of flavor! The fries are delicious! I really recommend coming and trying it for yourself or if you have already been, then come again! 100/10!"
+  }
+ ],
+ "score": 74
+}

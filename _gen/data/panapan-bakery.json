@@ -1,0 +1,67 @@
+{
+ "id": "AR063",
+ "name": "panapan bakery",
+ "kind": "business",
+ "group": "food",
+ "cat": "Bakery",
+ "addr": "23 Airport Rd Apt C-4, Arden, NC 28704",
+ "street": "23 Airport Rd Apt C-4",
+ "town": "Arden",
+ "phone": "(828) 333-1606",
+ "hours": "Mon Closed; Tue Closed; Wed Closed; Thu 7 AM–1 PM; Fri Closed; Sat 7 AM–1 AM; Sun 7 AM–1 PM",
+ "rating": "5 (14)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjpcpquu_LiiAHuGL-831Wy6Xrpv118DyGWl0py83aPa7TZjuVE8_gU5KJrI9pc9WgLjIVWxRMOVG5I4KzWPHj6nTk1vfRMiE8nlnxve5IWUEc4i_g3uqM3uj1IMBCHBoceRn1rHUxEcsHC=w1086",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNSMNrVS51ZvU_PTnMsocJ2YqMIrx4L68uFhoOEDI-Ngi8pSfN_93YWL5xIxMQB3Py56LzJqGkK7w5YIBB8_RMZhhaf_trRGodCFZfus3kWKN10WfHv5lZb2-MtcGp8p5r3fzPZY5t5MkO1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNwCPKvdQN4DeqGcDpkBlaDTGcRWyymKXNG1u-edIWvBhWzmT7iIyF5Mi9KH7a5JmsfdSGD-ivxEL60oXKNj_EpLecQ1Uk8oIuP4kmZEzOXIhLEh8FWI6dRFmDJSZ0a1iecHki6gaPeR3_N=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMSNmX29ai2Tv3HE8HFfO8qLAWp3_aJilQb9i9AqAEy8V4CmROgS7kqA8nl07avINv5EQhKVAqKRHw6uiDdyhPMz6RViRHv62zbIdoOQKx5ypr0wWtNOdN9_mnQFZel72TwCvDBl0JNAuvR=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO043F8NoAuTsUQ3oiDNApTSHBNVDg1VyljlKodP9cBxU9DxDSjiK-szjAMZnX9rriOVxFlzoaWDcXJpHMEa0_pLiB0lZ9srI9oznP4FEiAlPg67yP_fmDd_P06vPH8ovlUKkSIvSyjpRm8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNWaKF43FLEVuAJBZ7BKBGHKF65UN0ScqyRgEtE8f20Q2JmthC6_-fig1EqxH0AU8v1RZ3vmLEGCPmENJE8pBZKetbsCqNswfqajSqZq9l-saSrTERrZfH_cJROfhbBHxfK94zgEM5sJGsB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPmweG3_6GGVpgafBNUu8Vb3HYeDDvZSRHoI__Edth3_S8iz77U3cpxwUpTZCM8levX-SlxUAx3Qqln6xLcRnPA4BdwaGp0XEJYN1bDOBxDPilbmDF_epCF-99t20jYGLztA8cKKxcdgnXW=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "NORKA URRIBARRI",
+   "s": 5,
+   "t": "Everything was delicious and freshly made! The baked goods were wonderful, the service was friendly, and my takeout order was prepared perfectly. You can really taste the quality and care in everything. I’ll definitely be coming back and highly recommend it 💕"
+  },
+  {
+   "a": "Jacsury Second",
+   "s": 5,
+   "t": "Absolutely delicious Venezuelan sweet bread and guava bread! The texture was amazing, so soft, tender, and fresh. The flavor was perfectly balanced, with just the right amount of sweetness. You can really taste the quality and care that goes into making them. 100% recommended! I will definitely enjoy them again.\n\n¡Delicioso pan dulce venezolano y pan de guayaba! La textura fue increíble: súper suave, tierno y fresco. El sabor estaba perfectamente balanceado, con el toque de dulzura ideal. Se nota la calidad y el cariño con el que están hechos. ¡100% recomendado! Definitivamente los volveré a disfrutar."
+  },
+  {
+   "a": "Patricia Colmenares",
+   "s": 5,
+   "t": "¡Que rico!  Los cachitos de jamón y queso, el pan suave, se notan recién hechos. ¡El golfeado excelente!  Sin duda voy a repetir."
+  },
+  {
+   "a": "Yorgisela Toledo",
+   "s": 5,
+   "t": "Excelente atención presentación y sabor !!! Recomendable"
+  },
+  {
+   "a": "Eduin Santiago",
+   "s": 5,
+   "t": "Demasiado sabroso los panes.."
+  },
+  {
+   "a": "Carlos Zerpa",
+   "s": 5,
+   "t": "Muy rico su comida al fin un lugar donde venden buena comida venezolana"
+  },
+  {
+   "a": "Vero E",
+   "s": 5,
+   "t": "Muy rico ..todos sus productos ..lo recomiendo al 100"
+  },
+  {
+   "a": "Rosaura Meza",
+   "s": 5,
+   "t": "Recomiendo mucho el pan de jamón super encarnada"
+  }
+ ],
+ "score": 63
+}

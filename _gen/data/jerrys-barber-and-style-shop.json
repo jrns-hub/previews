@@ -1,0 +1,67 @@
+{
+ "id": "MR089",
+ "name": "Jerry's Barber & Style Shop",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Barber shop",
+ "addr": "119 Railroad St, Marion, NC 28752",
+ "street": "119 Railroad St",
+ "town": "Marion",
+ "phone": "(828) 652-8667",
+ "hours": "Mon Closed; Tue 8:00 AM – 5:00 PM; Wed 8:00 AM – 5:00 PM; Thu 8:00 AM – 5:00 PM; Fri 8:00 AM – 5:00 PM; Sat Closed; Sun Closed",
+ "rating": "4.8 (106)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg2ja9sB5vvIFpMKE3AkEzU4uLes0cK7gmGriFpQ2bjKEqbHvmkewNkDOcO3kb5pkJd0W5pHU6HGpw6lDgjYxnYKOttpHZhtj5f8RDqD_ARFvalUYxweXFvpVMUxYngnIcsjxv2dQ=w2268",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO7CY0R4Qtu0P6jIz5lMTvmoh8vnoTTQ1BrNYXHdVHq7sJIKtFf5DjM_A92RtL7G5rTk_ZTkYC_RVgsoilk2WuGfEdm12X4wJ9fDE4GAnAVN2FzkgBZr6u-bm1gk47xD1oLkoaWqg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgum9N3Qj_2Spoy_mhfgzoVwCYQ5UQnDk7hu_LJOQnu0V1P08_oghOMThng9ORWBdCjCVbVrqymTd6v54X5rvoFnkPJllhR9TbZw36QwoVWpMxkWUpw4IcctiWUC-eaDV2l37MXZjvRAmJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNi0Vb_zhndDx4lcOMb8hFBfQOnsMijISWME4_u2aKDjDJDh_tTi1rN3HzKdKDbTdmWo9P7lQC47S4JNZkKKTMuaWaDlDOOZAdhHxOjO7Jz4LRg9XfGrRYC54aWUScly--c9PfoQg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO0J4a1hN4Pszrry7CX9ukJKayqvk_LtAepPKIeIJlnZG8V1dLcI9eU5YI0j5wCwd0vZZQwLStVNx3N1VsPXq1mI-jO8rLlkMJvkUnsl3jxt9q2GBBjVTUDZDL6T0pb3WBU3dxQbn4pcRqH=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOtL2uIOcdQ46irmRh1rK_EX2zHYR8pZPfqShRlsjqS9rUYIt0_qkx6o0A3FNRnC8x5POIZf4nbSqrqpTjUWoEtubG0WQK8TINRpqKPvAIkguZPvjh77bn9nKvt5CYZJLqEveJY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP5z80eAL3AehKLnAZ0HZ7YrRlq-sXiqmGR0vMU6SdXTfIDbDDsTZ7NDzxq8cMr42CYv170yv-im145JNj8fkbtjDE7c7v4uJbVJXcnp2X3tQdJQfRDY2JCS62kNR4NffmLPTUq=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Catalina Montes",
+   "s": 1,
+   "t": "There is a new person cutting hair. My son went twice with her. And she has butchered his hair twice. He was in a hurry so he had to get her again.  Next time he goes, he’ll wait for Jerry to cut his hair"
+  },
+  {
+   "a": "Nohemy Guillen",
+   "s": 5,
+   "t": "I’ve had the best experience with Napoleon, he is got a lot of experience and patience, he goes with the  kids flow and makes them feel comfortable. They love going to him (would not let anyone else cut their hair) 100 recommended."
+  },
+  {
+   "a": "Karen May",
+   "s": 5,
+   "t": "Jerry gives the best haircuts.  He's the only barber I \"send\" my hubby to!  🙂 The haircut he comes back with is always wonderful, neat and trim and 😉 and with more hair than when he left. Thanks for all these years of great and caring service. K and Terry"
+  },
+  {
+   "a": "joshua hernandez",
+   "s": 5,
+   "t": "This is a great shop, clean, professional polite courteous, and good with children. If you're looking for anything, like skin fades, burst, fades, mullets, Napoleon is your man to see."
+  },
+  {
+   "a": "Guillermo Reyes",
+   "s": 1,
+   "t": "I went with my son with special needs and had a very bad experience as one of the people who work with him refused to cut my son's hair and he yell him to sit down that he would not cut his hair. It was a bad experience. I think that people who work in such a place should have patience with children.."
+  },
+  {
+   "a": "Patrick O'Donnell",
+   "s": 5,
+   "t": "The most friendly barbershop,  Jerry and his staff are all exceptional"
+  },
+  {
+   "a": "Kalei Thompson",
+   "s": 5,
+   "t": "We came in here the day before our elopement to have my husband’s hair cut and beard cleaned up. John Michael was amazing!! He took such great care with my husband’s hair and beard and made sure every detail was perfect for our big day. He went above and beyond, teaching me how to style it and recommending products to us. His attention to detail, kindness, and professionalism will take him far in life!! We highly recommend him to anyone looking for a fresh cut in the Marion area!!"
+  },
+  {
+   "a": "Brian Thompson",
+   "s": 5,
+   "t": "I have tried several different barber shops over the years and Jerry’s has by far been one of the best. Very well established with talented barbers that really know there craft."
+  }
+ ],
+ "score": 70
+}

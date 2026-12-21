@@ -1,0 +1,66 @@
+{
+ "id": "WV067",
+ "name": "Tri-City Barber Shop",
+ "kind": "business",
+ "group": "beauty",
+ "cat": "Barber shop",
+ "addr": "1 Tri City Plz, Weaverville, NC 28787",
+ "street": "1 Tri City Plz",
+ "town": "Weaverville",
+ "phone": "(828) 645-3690",
+ "hours": "Mon 7:30 AM – 5:00 PM; Tue 7:30 AM – 5:00 PM; Wed 7:30 AM – 5:00 PM; Thu 7:30 AM – 5:00 PM; Fri 7:30 AM – 5:00 PM; Sat Closed; Sun Closed",
+ "rating": "4.9 (166)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgI12Op7Fr6DTvNqqlcZpx6d1QkLCn6lY-w_B2X5YLVE-3ABuDn_TvFuYxsQut7zaHjO_r9WfwJaLrd2XG8bvxwkXuu7tnCFHIaplDrO1LtBeFCSvlSTXmtTisa3qbUKh24vVIanw=w3024",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNPVC_GsH-RA02-5LhFOPEfWBGOMhyLdCRXyXkU3EpCsG2S3glbktveV4ZJws08NZXI1KplzcBya6dTpMmMUyyOHoSMtlU428TcRrI9OBc-6JN0CwcXwnEaU5P7Xi8gATft1XtHsg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgxnZjrKkHPZrj3B0-luY-x-cuEC8JlAYTMUExXmf_FWBGZQx8jwJLhlnSeUyltZAw9C4hthHuwliFOGcVScNKkU5jwSF9oMG7oq7LfYOR_zqduCQAaqO_9OxCCfdswN_tqovlMA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPbJMr_w_94lcJk3LkGDSEWZWGgBPZRaGMbvGsDYyt7GM2NWzGzJo71YSTaZ12MbBHaNcvhGYIuHtW4Ovh1E-AG9BJZFW9e1uR9PgE9R9TRoxJGvonPmQdVOJSq36ievFPnuu9r=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPu8uHRCDZA94V4hBlTBUTJNWLk52UkxYaO-1Ov64dPl7QavM_1KuddVpt19dfSiYCBRvh9na8M3Z69r5RG6LL6PS8bp8lKwlSWhPvmwOKuWcfsNx8cBBX_GXb7d9_wVZG-t8eN=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNAs4EooPHzRZVI3Ca_uKiggULYjA6gr4dwiO8lgJst5FBG_cVxyRrHq0bZssJfW7ZH_WX5oR4_nO8sEDRqKsljULf0SDvNDjKk62zo_lULdQB4X8yMI0aFHDbqY5HG8ckWX7PT=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jen K",
+   "s": 5,
+   "t": "Tri-City Barber Shop was fantastic in helping me get a haircut and shave for my father, who has advanced dementia. They were patient, conversational and did an excellent job of making him feel when he walked out looking great!"
+  },
+  {
+   "a": "Stephanie Merigo",
+   "s": 5,
+   "t": "Came here to get my nephew a hair cut and the lady that did his hair was so nice and very good with him. Totally recommend going here. It wasn’t too much of a wait either!!!"
+  },
+  {
+   "a": "Jay",
+   "s": 3,
+   "t": "Quality wise it's great I used to love this place then they quit making appointments for some reason and you can't get in this place if you're retired and have time to just sit around for 3 hours then sure but if you work for a living this place just doesn't work at all"
+  },
+  {
+   "a": "Brian Beard",
+   "s": 5,
+   "t": "Caden did an awesome job. Best haircut I’ve gotten in a long time. Great “old school” barbershop feel where they take their time to get to know you and don’t rush through it."
+  },
+  {
+   "a": "Gage Austin",
+   "s": 5,
+   "t": "Caden always does a great cut great environment new updates to the shop"
+  },
+  {
+   "a": "Edi D",
+   "s": 5,
+   "t": "Love this place!! Just took my two year old grandson for his first haircut. The man who cut his hair was so patient and put us at ease. My husband also loves this barbershop. It’s old fashioned yet modern at the same time. Great location with plenty of parking."
+  },
+  {
+   "a": "Canaan Chapman",
+   "s": 4,
+   "t": "Was fine—popular spot locally. Many people knew each other and the environment was friendly. Took about 40 minutes waiting when just a walk-in, but it could’ve been busy! Glad it’s here in town and an easy option."
+  },
+  {
+   "a": "Julian Cannon",
+   "s": 5,
+   "t": "Heath is amazing. He does not rush and try to get you out and the next one in his chair. Well mannered young man and is one of the best barbers I have ever had. Tri-City is lucky to have him on their team. But truthfully it seems like all 4 barbers are with the same quality’s. 30 min ride is well worth it for the cut that is great every time.\nThank you Heath I appreciate yin very much."
+  }
+ ],
+ "score": 70
+}

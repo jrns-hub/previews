@@ -1,0 +1,70 @@
+{
+ "id": "CA012",
+ "name": "Canelos Mexican Family Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "15 Plaza Loop, Canton, NC 28716",
+ "street": "15 Plaza Loop",
+ "town": "Canton",
+ "phone": "(828) 648-0303",
+ "hours": "Mon 11 AM–9:30 PM; Tue Closed; Wed 11 AM–9:30 PM; Thu 11 AM–9:30 PM; Fri 11 AM–9:30 PM; Sat 12–9:30 PM; Sun 12–9 PM",
+ "rating": "4.3 (915)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/Canelos-Mexican-Family-Restaurant-499019680194555/",
+  "https://www.facebook.com/profile.php?id=499019680194555"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgL2I3t_42mvnNT0k-3NxTrwFCNIZbyyBahd5kO1boVc0-jdMe36S7ZS4cRpbfUq_ojkaK2N1kr7MnAwsXIqGgkrRA_H6-DrRKoTOrwJgaLyU2jgjpdO42vRmZpt9HC5Ok4znI3kg=w5312",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPI8IHN0PsaHZgSRbKOzygTXjnH_81_E9wfoU2PDtzC_LoeY_5g5_gTGI0BZ_WjNNoH-zwU3bkLcmJKs-co3L3LSCQTo54m5dFWSdN4rh978jMmkHJYhTz3WXG216XwoYiv0rODkw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMmjyxxhx8iby_cuT3BIFIBm9jPJjkv1xy6C-juEyimv4iyBEAeQn393hNgKTr2yZSJEX8KRMZMKahzmIePBAQ1FMHtIeVPHvKsKMsMDLPcU8p9W9N3BXAr0KFRN3LMWs3XmZK-0tT2Lm27=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNkzHH5VQQdnDHonrQjlGIa-HoQ7XreDa_HVSzgUrq44oNgjTYlMUJiphsl5PF164gfasXU4f5-vN2VwqJNjnncKoogl1T796iR1qmGqrF-pHYPY6d27cZR7XoTMxSdEkItzqJB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPTS5ur3qNyc15-JvN7D6o0R42Qmf2c60OXHNT1Ah45MkGWXWhYQB7__GSPdoqSgbIyR7S104ESFrzhmTDMEuzyxpzzbZzfc0uteRR9OGXpbB6rLOoTywYgahlKcmggE14IaIclfA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMjwN5ZpQ2ZCQRoyH7OFhf5BnarbSZqmSYjDjPJ87L1DxXQlrZ2575HSN3RdtuNuiLRVlp9dN-zKmnO0eLiRU_g27Q3aWvUSWWVM_wHaSSBbM30xWsKPAvkhiFDCZzl5gMkH51-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP50Q80zyET6sIlGtkYPU-qsVyRQ3CpY98FV2ty0T7l3mHOJ1EiJ7hp-QF3nts9LA8diLgE0CZVLBD9VI-2vv3m27rf_ZLcy0wv_KyyRh4AtGxXgRCy8OTj88F_4n2dp4Ei01ea=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jade Rollins",
+   "s": 5,
+   "t": "Our favorite place to visit! The staff is every bit AMAZING!! The food is delicious and portions are plenty. A very happy atmosphere with excellent customer care."
+  },
+  {
+   "a": "Chelsea Choe",
+   "s": 3,
+   "t": "The salsa bar ~ something underrated and rare to find.\nThis family-owned restaurant is extremely casual and borderline dive-bar vibe. To clarify, a three-star review isn't a bad rating. It's a mediocre rating.\nThings you should know:\nI. PARKING\nEasy and convenient. There's an obvious private parking lot out front.\nII. SERVICE\nYes, the salsa bar is complimentary. We had to figure that out on our own, so let me spare you from wondering if it's your first time. We couldn't figure out if you pay your check at the table or go up to the register? The waitress didn't seem to find an urgency to come back and pick up our card, so we just went up to the register. That method works too if you're wondering about that also..\nIII. QUALITY\nWe ordered Chipotle Fajitas and a Super Fajita Quesadilla. The portions were great ~ no complaints with QUANTITY. This is my personal preference, but I was disappointed in the cheese on the quesadilla. It was pure liquid (very melted queso?). It had no retention like other cheeses do and made the quesadilla very soggy & greasy and impossible to pick up. Some people like queso, and cool, this is for you... But I like my cheese to have some solidity so I can pick up my quesadilla like pizza.\nIV. CAPACITY\nBusy for a Sunday night. Business is great."
+  },
+  {
+   "a": "Brian Ledbetter",
+   "s": 1,
+   "t": "Took 45 minutes to get food and wasn't busy. Order chimichangas, and they were 2 tiny little chimichangas that only had cheap chicken from a can also very over priced. Food was awful. Do not recommend!"
+  },
+  {
+   "a": "Samantha Bos",
+   "s": 5,
+   "t": "Everything was so delicious! Fresh and we couldn't stop eating. We ordered the fajita nachos, chimichinga with grilled chicken, and special canelos dish. Service was great! Enjoyed the salsa bar too."
+  },
+  {
+   "a": "FFAStorm",
+   "s": 1,
+   "t": "The waitress was very friendly and doing her best, but unfortunately, the rest of the experience fell short. Our food took over an hour to arrive from the moment we ordered. The menus are confusing, and a severe language barrier made it impossible to clarify the prices before making an order. After the meal, I tried to get clarification on our receipt, which was just illegible scribbles. I asked the gentleman who had been sitting in a chair for our entire hour-long wait—never once getting up to help his solo waitress—and he gave me terrible attitude. I've been coming here for over a decade, but I don't think I'll be coming back."
+  },
+  {
+   "a": "Debbie Alessio",
+   "s": 5,
+   "t": "Quick service excellent food.. great service highly recommended"
+  },
+  {
+   "a": "J Bahr",
+   "s": 4,
+   "t": "On my way to Asheville, I got of the higway and decided to take the local roads and check out the local scene in North Carolinas finest Hills and mountains or the back woods at it's known.\n\nI came up to this very authentic Mexican restaurant lots of food to choose from.\n\nI order enchiladas while my guest had a Tortilla bowl of avocado, meat and salad mixed in, also 3 Coronas with a typical Orchata, drink that consist of a Milkie sugary ingredients of Mayan Aztec culture very tasty and satisfying.\n\nI finnish off my enchiladas it was very good a lil salty due to to much melty cheese, but over all the meal was very good for a North Carolina Southern Comfort backwood restaurant.\n\nDrop by and check it out the staff were excellent and the service was very good it's one of a kind from this part of the neck of the woods it's the Southern Comfort way."
+  },
+  {
+   "a": "Kimberly Maurice",
+   "s": 2,
+   "t": "I’m aware that take out has an effect on your meal. However this is kinda bad. Ordered 3 crunchy tacos and i literally live 6 minutes away. There was NOTHING crunchy about my tacos. They looked like limp tortilla sponges, and tasted about the same.  This was my 2nd time here, the 1st time I got home and was missing part of my order. Overall I haven’t had a great experience at this place."
+  }
+ ],
+ "score": 72
+}

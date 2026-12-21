@@ -1,0 +1,70 @@
+{
+ "id": "SW109",
+ "name": "Bittersweet Antiques",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Home goods store",
+ "addr": "90 Buckeye Access Rd, Swannanoa, NC 28778",
+ "street": "90 Buckeye Access Rd",
+ "town": "Swannanoa",
+ "phone": "(828) 575-9889",
+ "hours": "Mon 10 AM–5 PM; Tue 10 AM–5 PM; Wed 10 AM–5 PM; Thu 10 AM–5 PM; Fri 10 AM–5 PM; Sat 10 AM–5 PM; Sun 12–5 PM",
+ "rating": "4.3 (178)",
+ "desc": "",
+ "social": [
+  "http://www.facebook.com/uniqueantique",
+  "https://www.facebook.com/uniqueantique"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgj2DWP-781t6JD0XNW56cy69LgPLLJF3Lc2KDZ5f8jenwYe-CaoNZ1JrAHGlMHjucxuA_d0eaZe5pZfZxOlUOk9pMyUHE2lncUioswd2i-F2cDwwogEbl_KQKn3PNyg5arAcA5Xw=w1920",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOZGEdsG-5o9kNXZpu0abBrCG8Q2R-aHUEEKUNkyXnVAfmBNhvDq9cgPnJEQfRhL05IgpIkUraBltLr1SRwScD_-zaJzni0P3opvFTdON6VXt-XoerdWtjFbyaKYV9pMq54ChDMyA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOyKx2NAuQ9HjOKOdovmh6cJmHgfkgsE9k78DalBXEwlosFoEpYn_rcr73MF6k3615bd7q8GB0BQnJHo95RxEAsQ1oBkuI1mWC3O0HSz-mOU9Sc-1AXD15bOak8UNVrD6qsIk8TQQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvObPA7EjKpx3iS06QGSS-ck7O61KCXDxMBB_SZJnizksmHzQpprnVTwbjO69cI4rOX2CWGetiZoLK__YyzXBaDW6Wyu5xrj8So5_Tt1eTUMFBqhLwma1uXXMre_keX45nERN2IO=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOwGdhENr7e-CYQYJvcTTdCfA4iMWPgsaZdeQYNntT8lYBIeUUS0es_6Dk3a6YnBf61Gg8bcuHc1LLVNQu5mvYvjsmtmnTvdM70GfrYs9DPM7TeLFwSLVEcTbgiCwu-1iWHT-ESFA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMbrLb7gyVxTiUdStdhyzPahabjwiN-IiWrwOCUYwclOa-Fk0WkAaxvm3HLdoqePVw8mjVGiu6tiab-Pe3lubhEElSj1nsxgT7QLMG2AmJNj6uzOe_DJSukV4ADoX_irQO8GVgG=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO3wQUnHpGt2QJyTs-ddJpsxAJQKP2eFGWOdWZNWrosXnWWlLDvYf0RfhWyWFZIQKB0PtBWytcZzvhWUNAulCRXZlhWkD4hDIasZjSgyOH1-y70Pd83SZvc46xvHsc5EU3ayq1H=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Alina Sukhova",
+   "s": 5,
+   "t": "Good selection of antique and vintage pieces, quiet, clean and well organized. Prices are mid-range."
+  },
+  {
+   "a": "Charles Sanders",
+   "s": 5,
+   "t": "We love antiques shops, and this one is a winner! So clean and neat. I walked in a few minutes before closing time, and the nice lady at the sales counter let me look around anyway.\n\nStrongly recommended!"
+  },
+  {
+   "a": "Stuart Greene",
+   "s": 5,
+   "t": "Clean, organized and and comfortable.  Huge collection of antique booths in a comfortable and clean atmosphere.  All of the antiques seemed to be in good condition and very well organized."
+  },
+  {
+   "a": "Blue Ridge Mountain Project",
+   "s": 5,
+   "t": "9,000 ft² of covered store space with 33 different vendors all with their own unique items.Definitely worth the trip, If you like  to look at novelty, one of a kind and antique's.... bittersweets  is the  place... $20 to $100 easily, is great place for pickers, dealer and resellers"
+  },
+  {
+   "a": "Colette Shomaker",
+   "s": 3,
+   "t": "Since it is in a tourist area, items are over priced compared to other stores. Clean store and it is easy to walk through."
+  },
+  {
+   "a": "PBJ Productions",
+   "s": 3,
+   "t": "Exact same shop as \"Buckeye Antique Mall\" on Google. Not sure why they are marked as different online. A middling array of antiquities with prices that range from somewhat reasonable to what I can best describe as \"hopeful.\" Also a rather small building. Fun for a brief walkabout if you wish to scan through the wares, but I would not go in expecting a great deal."
+  },
+  {
+   "a": "Paul Brown",
+   "s": 5,
+   "t": "Good store.  I like the variety of the antiques.  Just off of the highway."
+  },
+  {
+   "a": "Stephanie C",
+   "s": 5,
+   "t": "Awesome store. Just big enough to have lots of booths, but small enough that my waiting husband wasn't getting impatient.  Reasonable prices and easy to find location. Lots of parking. The woman working there was so nice!  If I ever get a chance, I will definitely go back to spend more!"
+  }
+ ],
+ "score": 80
+}

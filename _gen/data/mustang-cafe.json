@@ -1,0 +1,70 @@
+{
+ "id": "FR005",
+ "name": "Mustang Cafe",
+ "kind": "business",
+ "group": "food",
+ "cat": "Breakfast restaurant",
+ "addr": "576 Upward Rd, Flat Rock, NC 28731",
+ "street": "576 Upward Rd",
+ "town": "Flat Rock",
+ "phone": "(828) 693-8444",
+ "hours": "Mon Closed; Tue 6:30 AM–2 PM; Wed 6:30 AM–2 PM; Thu 6:30 AM–2 PM; Fri 6:30 AM–2 PM; Sat 6:30–11 AM; Sun Closed",
+ "rating": "4.6 (372)",
+ "desc": "",
+ "social": [
+  "https://m.facebook.com/mustangcafehendo/",
+  "https://www.facebook.com/mustangcafehendo"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvW2WlKKOLKiwAlRDwcUz_5Itf65_BVViLydSMOof0Xyvyi72b_SoF2AOJBS6RLy0vA-sd8iCm0hwsKrFJBcW93h5pV3IErBUxMUVkcBZToEKoaH75Tq0d_ad72xTRWFU026o=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMGABHfV0tMq_cOIcIB4X61J-4pi9gljnA0P9md5lVIXJXL-5_SE3PSGsWP8ugfKnq-KdhfZhVNuAHO5rNaGltAQs7HsUEQCm6JuY9ftRYgH4WE_n3QD7VlDkvvcBhBHECkGQ0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMpCLYn7F6CQgnnReslpZ3Z1-lSAWuBqUJurcCZycNmpVUYOAb3Yl0v2puM4-wHukFtWxeh9QZuZ1ru_PTgBuLwxpnGOaQ-nT_E1tW3HrsbM9d3rOn1VijP1sNY8DmAxtNVefed=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMT0KQjZwWR8kj7jx6Ks6Hvo0jWc5K0LvnGNlQyWVCyyciLNP7BA-tUGfTYjWyyulxnjeG9IDXXpmnq_GwoqMBVImsZML3LIEpoSr7Of70X6nWAm5Q9gA7VxJ3w8w2WL5ijjMiS-GiaeKDC=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOUCb03PJnC_UB15gxABFmXfmFsAybyYtBqHD0f8FNVehbJKjH2RFx5N3HAdeGiLazqFs6--NYk4cx6CFjHoP-MbCWyBfF0WH9MOX_8CdQDJP7MMGN_EfB2CAbchyLp0NhfP1B5=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOU3F5IvqhQyt4UlslU2JwUuJTuX_af_a3VKhopWW-hRtbpkQfLohjALoFh1F0G8ZE88ScrJB9LilnVPheLoyUeBeX2hF89Ib66UoGnLy_tYAZmq3pbIbRIB7lkjrmTRHf45en3=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMYLKa_oqMc5KeTyLmDYycNeagbk4IFB1hXdWPBQ8zijzu2Z5b5pytWvTsZ-rRyeobzPw-ChoxVAFlEQ96LNi2LDa6zcN5BMDjLUp7eGr_Q0keZFwTxyX8HpkwTwG3VaFTsXjFwlg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "BL Weeks",
+   "s": 5,
+   "t": "Nice friendly people. Wonderful food! Loved learning my extended families  are regulars."
+  },
+  {
+   "a": "Stephanie Finney",
+   "s": 5,
+   "t": "My daughter and I have been wanting to try this place for a while now, and we're glad we were finally able to! They do have limited hours, so we had to get up a little earlier to make it before work and school. However, it was definitely worth it! I feel like it was exactly what we needed to get away from the hustle and bustle of life and the corporate world. It felt like home compared to the chain fast food places (and was way better in every way). Our waitress was super friendly and made sure that we were greeted and served in a timely manner. Our food was delicious and the perfect temperature. My daughter got the pancakes, and I had the chicken biscuit. Of course, we both sampled each others food, and now my daughter plans to get the chicken biscuit next time. The chicken had the perfect crisp to it, and the biscuit was made just right. The best part? It wasn't greasy and didn't feel like a \"I'm going to need a nap\" meal. It was also inexpensive, so I didn't feel guilty about that part afterward either. I'm so glad we finally had the opportunity to give this place a try, and we will 100% be back!"
+  },
+  {
+   "a": "Witchgoddess",
+   "s": 4,
+   "t": "The food lacks TLC from the cook and at least 2 of the servers could care less if your food is correct! In my own experience of serving the servers should always make sure the order is correct before bringing the food out to customers. At this point in my mind it's just another establishment."
+  },
+  {
+   "a": "andrew decker",
+   "s": 1,
+   "t": "First they stop serving breakfast at 10:45.  Second lunch menu very limited. Far from no nonsense tried to order the 'special' which included three sides. Just not the ones on the menu."
+  },
+  {
+   "a": "Walker Hart",
+   "s": 5,
+   "t": "Just a great place for a good old time breakfast or lunch! The burgers a great and I love the crinkle fries or tater tots. The omelettes at breakfast are great. They had the one with 3 meats (bacon, sausage and ham). Easy parking with a large parking area and very easy to get to from I-26."
+  },
+  {
+   "a": "R C",
+   "s": 3,
+   "t": "Food was okay. Service was lacking. Took forever to get service, and then took forever to get what you ordered or needed. Meals were brought out half at a time - and the other parts came WAY later - part of it after we were done eating. Not impressed with it at all. Had heard great things - but won't be back."
+  },
+  {
+   "a": "J C",
+   "s": 5,
+   "t": "Mustang always puts out quality food for an excellent price with quality service. It is a cafe atmosphere where most everyone knows someone eating there. A local favorite because customers are greeted and treated like friends and family. You cam't go wrong with anything on the menu."
+  },
+  {
+   "a": "Beachboy",
+   "s": 5,
+   "t": "Good food at affordable prices, had breakfast here, service was very fast and courteous, highly recommend."
+  }
+ ],
+ "score": 76
+}

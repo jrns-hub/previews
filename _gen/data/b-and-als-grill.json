@@ -1,0 +1,67 @@
+{
+ "id": "SY014",
+ "name": "B & Al's Grill",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "1558 W Main St, Sylva, NC 28779",
+ "street": "1558 W Main St",
+ "town": "Sylva",
+ "phone": "(828) 586-5686",
+ "hours": "Mon 6 AM–3 PM; Tue 6 AM–3 PM; Wed 6 AM–3 PM; Thu 6 AM–3 PM; Fri 6 AM–3 PM; Sat Closed; Sun Closed",
+ "rating": "4.6 (172)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGOoGAl5ybltcWi62VRxIWiKTGaerrvzNT3KUlNouXv3i5Ny-hLHyO-_LFeL1Rl5gvnxsywbibwzXlTaKiB22NgTKNgeahqOWB3EZmrnTHaN34ayMOAfZodJhduqslubadtf1JtQ=w2576",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMeVQZiS3MPhUuJRq2XVV1nzxsrKg5pHGN9QYYHbUr9fbK8kret1_WC5Q9g4AHeIjPWLQejCid_2XIumoyOuhntvBOMHP9hTHfGlcFMKH2ndXbA_ul9511K_g0oWy_BBudZqFqOCw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOk3jc3FFMpw3kl-7-0d6yQBOopJJbyHcysU4wcutW4gB7XYtEkq6hfUvhDYwVTNDTqlyuRw0FlOrSgued8OgTL7SddidOJvDk2hDQNzwTejaps6-3bw2d-My4ycK-fecJa04pXqg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNGNwheSWUo_6XGaHH7wT7RkBAozm3dgIOeJmVNAQlPAHJ0BIQNgzgD1F5cA--eBNO7O-iJ_Z3qcSaIAh-XSr9zbi6vdtk6izW8YwUW4ppdj5mtw9g0K3BlaLFD7Cwc-CmTyJcVWQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP6cUafFAGbLy1dWw-yO6dkty2lbbeGdY9RoMOLZZYGYSSc2KcHAAbih1VhPVmpzae_Ln5pcxeijI9vu4d9UioPSvG4kXPjLBLW0a29nTwCxVG0-18WVO3dkJXhHILfMGaYR_Cfaw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNTtjRcFd77pQgQ0FuSPmYtE3pEyQM5jh_j4XmNPezXvR36c5jbMPbSUpQDl785HHpujdTSyHgCErNO3f_TwZ0hjyCSe9BiNGmgZIkFxltHUehn680dCrBMTgjfgqjWWuQ2viM=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPWu0_1o637E_T6KwnZhaKi0BD8MH7U6yeq0j_Bs9x40zzr3HVJVJMIzBZwf6gl2AJYOwaux6fW2t-fx2pUzQQpZuSHFy_oLEZVYLpBhW7oURxtg-aJWqYY7KYjA-zk-7Mim9ybJg=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Michelle Sassaman",
+   "s": 5,
+   "t": "Hubs and I were kid-free and out for breakfast, but the lines were crazy long at our fav local places..so we hopped in the car and took a ride to Sylva. This just happened to be the first place that wasn't fast food that had great reviews, so that's where we went!!\nHubby had a BBQ sammich with slaw & onion rings, I had the bacon cheeseburger with fries and it was DELISH!!! You wouldn't think so with how the outside looks, but we REALLY enjoyed it. You also know it's great food when all of the local cops stop to eat..which they did while we were eating. Prices were decent, but they only have outdoor seating to eat there. Picnic tables under a nice covered area, which was fine with us since the weather was beautiful that day!\nService was super friendly as well!!\nSupport small businesses whenever we can..\nHIGHLY recommend Big Al's if you want a quick, yummy lunch. We'll definitely be back!!"
+  },
+  {
+   "a": "Kit Johnson",
+   "s": 5,
+   "t": "Great food at fair price. I have enjoyed the outside dining and meeting new friends. Today I had a cheeseburger and it was fresh ingredients and oh so tasty!"
+  },
+  {
+   "a": "Tammy Douglas",
+   "s": 5,
+   "t": "10 stars all the way! Found this place accidentally...googled sasquatch and it came up, because they have a sasquatch burger. The food was fresh and amazing! Burgers are hand pattied and so juicy, okra good, fries are seasoned perfectly, chicken was so southern delicious it called me darlin', and the chili on the chili dog was about the best I've ever had! Cherry on top was the free drink for being a first time customer. So friendly I had to pinch myself to make sure I wasn't dreaming. Their hours are very limited, by I would go out of my way to eat there again!"
+  },
+  {
+   "a": "Jill",
+   "s": 5,
+   "t": "Love this place! Whenever I’m craving a hotdog this place is my go to! Their fry’s are steak fry’s so they are excellent! They serve breakfast as well. I call in my order and pick it up at the window and the staff is always friendly!"
+  },
+  {
+   "a": "Ella Whatley",
+   "s": 5,
+   "t": "Always good hot food excellent service I wish they would reopen the dinning room but even sitting at the picnic tables cool breeze and good food and people to spend time love it best burgers in town well anywhere even"
+  },
+  {
+   "a": "Zach Claus",
+   "s": 5,
+   "t": "What an amazing discovery! Food was amazing everyone there was super polite and charming. Highly recommend the AppleTurnover \"fruit hotpocket!\" 😂 Everything was fresh and delicious. Absolutely will be back!"
+  },
+  {
+   "a": "Heather Paskell",
+   "s": 5,
+   "t": "This is one of our local gems. You walk up and order a classic southern hotdog all the way or one of their delicious burgers. They've got picnic tables for you to sit at and enjoy the breeze and the staff are good people. When I've been away from home this is one of my first stops back in town. A tip for knowing a place is good, is when you see the local Papaw's/Grandpa's waiting on their orders."
+  },
+  {
+   "a": "Abigail Jones",
+   "s": 1,
+   "t": "Careful what you order. Bacon burger with a side and drink $18. Tried to take something off my order before I paid, but already started cooking. Onion rings too wet to eat."
+  }
+ ],
+ "score": 66
+}

@@ -1,0 +1,70 @@
+{
+ "id": "CA005",
+ "name": "Black Bear Cafe",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "766 Pisgah Dr, Canton, NC 28716",
+ "street": "766 Pisgah Dr",
+ "town": "Canton",
+ "phone": "(828) 648-1003",
+ "hours": "Mon 10:30 AM–8 PM; Tue 10:30 AM–8 PM; Wed 10:30 AM–8 PM; Thu 10:30 AM–8 PM; Fri 10:30 AM–8 PM; Sat 10:30 AM–8 PM; Sun Closed",
+ "rating": "4.6 (766)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/Black-Bear-Cafe-170197749661258/",
+  "https://www.facebook.com/profile.php?id=170197749661258"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhqI8lWotMoS0gVING68dAbLXbWg0GZJQhknoNYHcR71bu7txaYUbr3ktOQo4TwTehwLkGLhdSOmjN1vKMcMTqbWWcMOAVnNAgRe8--BimNLPsi5qehCbktMeyOHCiSr515bha9=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOiKP0nrIODS7Zok1S6uZUdphFNhz1MeUVMdN3MDx92uVKJb4NQBxnYtC6dICz1q80OncMhDyrnT6r3uiwEGvUl1XIDDoMc0UdMp2zhtQ1MgjMQXdjKifHn6AEZM8ER5nlT7SN7=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP2zmdlRk7aEXBF5rcIEGBtLzrEtlMDG23rlEI08jdOiLJMAIjKg435RdYRDPeGUVju_hUFF4d7cdoSCsx01OAhkppgYeuP7bA_epb-dBOVZAGSLHnaIIjZApJcbfX5JZfkgFnvOGZh_vs5=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNovx1_IVD5An7hhJ-9tKi7Fhk33dM0UQ_9W_TNCpvUy4YdOvALqCqtiId777bgT2SPx5MKeSyxVjVzvokijrMLiIt8j4sdIJhjhaSKkRJsVa00J7oFlBPyUHonyVMLVIh9-bA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPMxNeH8yTqndOfjHTBIUs6wMz4f9rNTKtRWM_Itl9dYf_ifefm-2dUhy0PMtpr4A1izdpOEn0sjRcSJlUjYdfGzjtTm_y9UV_pvF_sWXXvezTo4RlfVo62V8qyGvFmsTPA4G6P20Q6Mw14=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMtvvpplf03GC-eYfODbQbvquvuL0UMICIBGraXB7m7nVcB8M45lXzRnrVqx5OhGWnaKbzQ5-3CRQMapjEfZCM7JnoF9s67UEmd_vm0On414MzNhKoL1pyxaeLzyjvRhhMXmJSwjlBT4VR3=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOeS2qCv7Rg1f8Hwo5UrzeAg72jqYHlLKoQLl6DJB4OdL0BlrV7n1OihOEEcQZqPIlJrua8PP5zN8FXy8LNJUpL7CUI2ocFpg6y5C6YcNzeojE3sLOX94H-mh6frQc0ro10I1LT60JILpMB=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Asheville Girl",
+   "s": 4,
+   "t": "Large amount for the money. I got a Sunday I should have taken a picture of. It was a huge bowl. Lots of nuts cool whip a big cherry and sauce.  They have a lot of deserts to choose from. A large menu to order food. Home made ranch that was good with my salad and chicken. They have Pepsi products lemonade sweet tea. Good place if you have different people that all like something different. The menu will probably have something for everyones taste."
+  },
+  {
+   "a": "Eddie Hendrickson",
+   "s": 4,
+   "t": "Black Bear seems to be a local favorite. We were able to find seats, seat yourself, but it over 15 minutes before we were greeted or our drink orders taken. We had hot dogs and onion rings and a pimento patty melt. Our food another 15 minutes to get to us. Food was okay and was fair value. We had to give it a try, but probably won’t put Black Bear on a return visit."
+  },
+  {
+   "a": "Michael Omen",
+   "s": 4,
+   "t": "Authentic homey feeling place thats definitely where the locals dine and interact.\nThe bbq is delicious, the value is good and the restaurant staff are welcoming."
+  },
+  {
+   "a": "Jessica Mitchum",
+   "s": 5,
+   "t": "Great food, nice service, reasonable prices. Would absolutely go back and highly recommend!"
+  },
+  {
+   "a": "Ciaara Riverah",
+   "s": 5,
+   "t": "I loved the service, friendliness and cleanliness of this nice family cafe. The food is decent and consistently good. Not your gourmet style but just good food. Highly recommend!"
+  },
+  {
+   "a": "Lori Huffman",
+   "s": 5,
+   "t": "The food is so good and the pumkim cappuccino was on point. Not.to sweet. I love a great coffee and this place is it.  If you want your coffee sweeter. Just ask for more syrup flavor.  This classic coffee shops are the best."
+  },
+  {
+   "a": "Amber",
+   "s": 3,
+   "t": "Ordered a burger with bacon and cheese, fries on the side and an order of mozzarella sticks and it was $20 dollars… for one person. Would be acceptable if everything was made fresh but this food is clearly frozen and thrown on a grill, the fries taste like they have freezer burn but the mozzarella sticks were good so that’s one plus."
+  },
+  {
+   "a": "Travis",
+   "s": 5,
+   "t": "Great service. Very affordable pricing on dishes. Nice hometown feel kind of restaurant. Highly recommend!"
+  }
+ ],
+ "score": 76
+}

@@ -1,0 +1,67 @@
+{
+ "id": "AV050",
+ "name": "Wynn's Diner",
+ "kind": "business",
+ "group": "food",
+ "cat": "Diner",
+ "addr": "604 New Leicester Hwy, Asheville, NC 28806",
+ "street": "604 New Leicester Hwy",
+ "town": "Asheville",
+ "phone": "(828) 225-3772",
+ "hours": "Mon 7 AM–2 PM; Tue 7 AM–2 PM; Wed 7 AM–2 PM; Thu 7 AM–2 PM; Fri Closed; Sat 7 AM–2 PM; Sun 7 AM–2 PM",
+ "rating": "4.6 (1048)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WguTxuXcE9TiEWVhM3gJVNNq8j4Fpe3AoICBMq0YmwDliS98zoertuYz0OiOe_YFCL692E9QVKN-t4p0nTogMa-tUJI2530WovYS3NbPUuUC0MyhTNLVkymcGe4Jf5-OHmERUkFnHTvN6uM=w3072",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOS15bDPHgxRBTrzJu8mMyQKF--UiVb0JfAB_vIg52pLUX8r2sqzRqmJbozEthiT4FIlh1rqYsLzSD-hXudWP-OtfoMBLP28DGs40ROWUf-n52PzKDpPGzMUgletbVA0xw72TV0XVCcwKgN=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPq94xLAgp4DJtZeoMCOJpXygRh2HAyrrE9GmvHiCXhZzmItl0bIWd_DJUy7DPiIfXrhFC32L81Kez3w43j-i8efJ8JtaLWfEacdMcoQlipLG2SDj7eu6zbxA3rbRtIseRPImOgR9txTPQJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOqWZYcyiuAqL6e8De7yXYuhpwZPKkPNkL_F-GalCy8h6oGajRN14NUyc4uoB-ZigBPah2QE6rDzkGWh034pAog6SLl1W_ufxxLHX-isa2NwuEZexyuTsD8WsKePGGmUaCl2pbFaQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOtIvzFGdOUbNszlOUmKz0a-lFUJKhJWklKwkn_p8iJAe6At_RfGGWzdO-azaSWDJWNorOZPA0T6sZkpEsIPU9EigXUfgePledtKJ3fFEx9qOnxSmHPrIxm989VV2ljP9HLvfP7GET-GVae=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMz5Dlzn7H-DIp4rwE88bjK19e0Msk0XZ3O5zKTiKfK3lG1DIg6wWHBjn_b0lgVd_7BfwHp9l73R20eLIEeGWLeTD-KWG6Yc6YIimO0YtuI1ivy22o6NsPHyocrn4X-GFpRQjDjVk_vA9Y=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOyr6Npq5-1f53Gy_eyIZUntTNfZfNEFgBYvHsGEXG3sRK93bWNGtjlwse27AB_AC2Nfx_uuqIVtx9bkEgJ5Dh4Sv7eG-FzfH1JTiPg9mM0RURVRxfDe0Pv7_qmYhcoO2ClE9k=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Charlie Knight",
+   "s": 5,
+   "t": "This is an awesome local place a i outside of Asheville.  We were looking for a local restaurant that wasn't in the heart of the city, and Wynn's definitely fit the bill.\n\nThe staff are super friendly and the food is fast and delicious.\n\nTake the short - 15 minutes or so - drive and visit.  You'll be glad you did."
+  },
+  {
+   "a": "Ander Ruiz Perez",
+   "s": 5,
+   "t": "beautiful experience. The food, the ambient and the place. But the best, Lisa and the tall waiter who played shoegaeze (I don’t know his name). Highly recommended!"
+  },
+  {
+   "a": "Rob",
+   "s": 2,
+   "t": "First time here and it's a nice little dinner. The Philly omelet was okay a little too cheesy for me, the biscuit are a little bland. So maybe keep it simple here when you order. I will definitely recommend trying something different than the Philly. The grits were bland slightly lumpy. The cornbeef hash was really good. Our server was attentive and friendly. Definitely worth checking out. If there is a line it's not worth the wait."
+  },
+  {
+   "a": "S N",
+   "s": 5,
+   "t": "My favorite diner in the area. Nothing fancy but it’s tasty, fast, and affordable with extremely attentive service. I appreciate that they have a turkey sausage option and that you can customize your hash browns."
+  },
+  {
+   "a": "Madelyn Ragsdale",
+   "s": 1,
+   "t": "Experience was awful. Don’t go here, we had a male server and he was not friendly at all. We were overcharged and ended up paying 80 at a diner!!! You also don’t have an option to tip anything less than 15%. Crazy. Waffle House could never. Our orders were missing items. Hot sauce and condiments on table were expired by over a year. Don’t go here, you will regret it."
+  },
+  {
+   "a": "Maxwell McKinnon (Max)",
+   "s": 5,
+   "t": "First off, our server Caleb was super nice, attentive, respectful and accommodating. So great to receive such good customer service from a young man like him!\n\nI got the banana pudding pancakes, corned beef hash, biscuit and gravy and eggs. Those are the best pancakes I’ve had in my life!!!! And the hash, biscuit and gravy and eggs were perfect!\n\nWe are visiting from Myrtle Beach and omg I am so glad I found this place!!! It’s a little hidden gem. Definitely going to be back next time we’re in Asheville."
+  },
+  {
+   "a": "Jcj Travel",
+   "s": 5,
+   "t": "Great simple breakfast.  Biscuits gravy was very good, fluffy and fresh.  Cinnamon roll pancakes were yummy.  Eggs cooked just right.   Hashbrowns cooked with crispiness.  Breakfast double decker sandwich good size.  Service good, little unorganized but overall fine."
+  },
+  {
+   "a": "Brandon Solomon (BSPhonix86)",
+   "s": 5,
+   "t": "Very busy but fast paced hard working servers so it took 3-5 minutes for the server to get to us but once he started helping us, we had our drinks and food within 10 minutes. Food was great and staff was friendly!"
+  }
+ ],
+ "score": 74
+}

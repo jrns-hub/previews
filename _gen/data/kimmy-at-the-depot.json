@@ -1,0 +1,70 @@
+{
+ "id": "ET003",
+ "name": "Kimmy at the Depot",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "97 Etowah Park Rd, Etowah, NC 28729",
+ "street": "97 Etowah Park Rd",
+ "town": "Etowah",
+ "phone": "(828) 551-7345",
+ "hours": "Mon Closed; Tue 11 AM–6 PM; Wed 11 AM–6 PM; Thu 11 AM–6 PM; Fri 11 AM–6 PM; Sat 7:30 AM–3 PM; Sun Closed",
+ "rating": "5 (16)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/61583948821778",
+  "https://www.facebook.com/profile.php?id=61583948821778"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKhohoopIvdWER4py4snAlLs5oYNim1Zb4OuxZS_0ejxyOtwYYisIK7TEBGjFo4YmYHw65zT_vvvebmcMhhH5YPylSdOM18m-1RhjrVB69oiLiylH1ZXzDua4OZvYQ4_6XsPPeTjShY90=w3000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOhu_JI2qCwAIxQBGN9ulDhs74bR1SYuq1PXuGoH0lgYFonC8EXH86s0vvl1WaJwbFXhz_9O6rbJqi2Lv5IbkBeNl68brudliac65bUjIaRVKAS_zXPnGMiolZ1eaFLnzufoN1sbER1x_w=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOFIvObI6_zU4w5nGR5k-amOiZdDw9p4zaOqRI6wr8myXqbz-bk31O6guxsdWAVcUBMorM1r07F_Te2qqn3Tx3LMzASAFR3wQ8LCETEKPrCL2QU7G7mDAtGRFYWIKEoqYfnu03gNQKK2llu=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPx2G4ip0tkIVyCtYGBgyexckl_V6j3bU0GkPgBeAwA3l0TObOXCqvlyWRtrrZ_F9-A-KR9gX4aBMoWvWAGHlFGI7RiAtemdbbiXYihZFGGffLnBZvYAN-HF_AKQHmJxtB6ph1z4Pym0vo=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNx2EfExHD33kLvS1M9NAb4K1m_c_tMq6i94emiRLQM7qr5OHElVL2_wdZZgu38q4JQfo308anYnUQ7bD3HyKOBW0Z2YBQ6A_wFkBl5oPnl2C0W-cG9ntccJZegk-2RqvRXmwGPKg5lRc1O=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOLoaw5QEKIL7p-mrPgnnp1d61uWD3Tb4kq8O2Ku33cx5WCEtoHhJOspHDD3dZY2oSHV_7usRTxYoHPN9QUAf4MS3mragjiTzrTJ1OEhHOPn10dDTpu4-i58iSDUVT1OLpCV2W4pLAN4OIN=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMM-Q0Qtdqh9_OCU1gQ5ZQh_hf-USq8Mj3-QkbjKQ69Sqq1dQ7msURMYvkqv7SPP2REzK12GFf0Kn9ad3BEInaFvXqhpsMmHr9ycXHPKnjqIUlegKXPxJKLDd4m1ip-jIxBiwMOciUWY2UT=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "W R",
+   "s": 5,
+   "t": "The food here is outrageous! My family and I ate  at Kimmy's, and we ordered a variety of different things so that we could all taste some of each other's order. Every single main and side were so flavorful! Really exceptionally made. You can tell that the food was really well thought out and executed extremely well.\n\nThe burger is especially great! Kimmy uses locally sourced meat from the Etowah Meat Depot, so the meat is extremely fresh. The prices are fantastic too!\n\nGive this place a try! You will not be disappointed!"
+  },
+  {
+   "a": "Scott Palmer",
+   "s": 5,
+   "t": "Kimmy has worked for years in professional kitchens and now has brought her food and experience to her own food truck. She has a great menu and daily specials every day. The portion size is great for the value. It’s a place that the locals know but word is getting out quick. Everything is cooked when you order and amazing. Will be back as often as possible and telling everyone to check it out."
+  },
+  {
+   "a": "Jo Massage",
+   "s": 5,
+   "t": "Great takeaway. Service was friendly and helpful, food was freshly cooked and packaged well for trip home. Lovely portion size and very good value. Burger meat was from local butchers next door. We enjoyed the options of having potato tots/sweet potato fries instead of regular fries."
+  },
+  {
+   "a": "Elizabeth Casoria",
+   "s": 5,
+   "t": "Stopped by and tried out Kimmy's food truck today and was absolutely blown away at how delicious, fresh, and affordable the food was! Our family ordered 2 Reubens, the chicken bacon ranch wrap, the burger, with tots, fries, and pasta salad for the sides. The portions are huge for the price! Everything was cooked to order so it was very fresh. The flavors were phenomenal! We will absolutely return! Also, the park is right down the road and has picnic tables so it's a convenient place to grab some grub and take the kids to play at the park! Kim knows her way around some grub!"
+  },
+  {
+   "a": "Casey Cross",
+   "s": 5,
+   "t": "Fresh and delicious! Great pricing too! Everything we have tried has been on point. Giant burgers and sandwiches. Sweet potato fries are salty and buttery. Pasta salad is so good! Everything has been so well seasoned too! You can’t go wrong with anything."
+  },
+  {
+   "a": "Damiana Hylemon",
+   "s": 5,
+   "t": "a small wait but considering it just one person i can forgive that especially since it was a beautiful burger and it was done perfectly! so yummy and under $20? yeah ill be back!"
+  },
+  {
+   "a": "David Kolton",
+   "s": 5,
+   "t": "First Chicago Dave’s review ever and in NC ayeee lol. Got the burger everything on it with fries. Burger was amazing! Huge patty and toppings were garden fresh. I ordered ahead and was ask how I wanted my burger cooked n right away i knew this was da spot!\nWas blown alway and the price was right! I got medium well. Great char on the outside and juicy center cooked honestly perfectly. Highly recommend coming here!"
+  },
+  {
+   "a": "Chase Eliason",
+   "s": 5,
+   "t": "Hands down amazing food. We now order two entrees each time we come to try everything.\n\nThe value for the quality of the food is amazing. Everything has been excellent!"
+  }
+ ],
+ "score": 65
+}

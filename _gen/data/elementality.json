@@ -1,0 +1,48 @@
+{
+ "id": "A264",
+ "name": "Elementality",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Clothing store",
+ "addr": "4 S Tunnel Rd #220, Asheville, NC 28805",
+ "street": "4 S Tunnel Rd #220",
+ "town": "Asheville",
+ "phone": "(828) 299-4751",
+ "hours": "Mon 10 AM–7 PM; Tue 10 AM–7 PM; Wed 10 AM–7 PM; Sun 12–5 PM",
+ "rating": "4.5 (120)",
+ "desc": "Women's clothing shop with a New Age vibe stocking eclectic casualwear, handmade jewelry & gifts.",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6ucQ9_Hc3l9pYsv6rhwVvDwjovw7bZUg2OlYGeuG47Q-MzcmR-E8NB2MB9OfEIBuTMMTjxvEuCzu9-ELwNWxFxOfXOeW1_ob2MmVEPZ7GNTAxKBfqxfszgQaeWfecOc3VdEUK-FA",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5O8SQr6owKM8nTF7PdX0GHPcK5rvbjJbuOvKtj0jKG15CIJiUX-b0GEOe6bnfxXGYrunKXhUPT3KMuSmzyxCYFw5uCs0qJIhGozNZ7ORhtcanX5IwZGxt83614F3ckLZ6rdscM",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7eFwofZosLuZZgPxG_SeK5Wjo-nDAIHSVcekthAawcF70PqDV3NglzPr3ZOK47PVokSGXUUNQjeINd6Uo0Jv6m7Y6zjrWirCAd0xzAVEihVRSwE6S22rbIb9rsoKPTpoNtgxc0",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5rfWXSsPNSkYJG2vuJjNxbZ6p6r_VzmvlLEu8K2znLO0Y6lFWaDS9F26APkOL02VXAa84wnn86D6AL9AewZeeeo2GqbOLWVetbQPJ6faawxx2kkoXBlyfsbBSkrbLvbN6tH6P8UQ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7msXjnYNsSW8sYlvhBgcgqVJO0Nc1RaWCuomlaWp2k6MnuuYA3dZ0K-cL3YxKluDV9QvGqO1KXRyWMLoaVHXb9kyRum5m0xW_PtUMsOD5rqrlv8-yF-Jz8jk7QYswGjmPqPZyaz29i993z",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5AA_rxbFFnqnTgAcxwEWOesQCk-KFw8ErM4W3J5yL3D88qAu-pPoimeoF3pG8MhkJ-qQCgQGPrW9iz7tTc7EiTmd7hR4CYpT7Rqb15Rd_YLlkUOg2_ggVqXVBj8odDDnX9mL5P-ivdOyTy",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb71Z-VnATIu0kjX303sDTpUBkAJdmS8PyIrOct-zQ5aC-Te5dUXUdVx9l6kFbt2713-9GG8kZmRJMpr9KpGGcwsXrhgd4eyFiqZNP3r1CqATQdfEmV_he716KAkoPPe1VhDOO7bhaGWft8",
+  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5LC_e5ZsSERb0gQcL5M7KsXlVrZd6fOmKASKyT4bOSATLG8iT-2liAJyTdEeYTc_p6gl3UUaNNUx0j8UEUbFRKJIBsseh_DmntHiWqLn8-7OVSOLzqneySj_H6_MEYk9N0nbUmFH4lV__8"
+ ],
+ "reviews": [
+  {
+   "a": "Rachel Hickey",
+   "s": 5,
+   "t": "The staff are always so helpful and friendly! I absolutely love shopping here. Excellent quality items that last a long time and stay in great shape! A local treasure, for sure!"
+  },
+  {
+   "a": "kristy darkes",
+   "s": 5,
+   "t": "I love this place! I went in for an outfit for an anniversary dinner that night, all the girls are fabulous and helpful, I have been going for years. Hannah is always friendly and eager to listen to what I have in mind for for my fit, I look forward to seeing her for when I go shopping.. my outfit slayed that night."
+  },
+  {
+   "a": "Taylor Ford",
+   "s": 5,
+   "t": "This place was the best! The ladies were all SO nice and helpful, and they answered every question I had about their pieces. I'm definitely adding this to my list of favorite spots in Asheville."
+  },
+  {
+   "a": "Blair Buckler",
+   "s": 5,
+   "t": "Genuinely one of my favorite boutiques in the Ashevllle area. I love how I am treated from the moment I walk in the store. I feel very seen and supported. The women that work here are so genuine and caring. I also appreciate that everything is organied by color!"
+  }
+ ],
+ "score": 55
+}

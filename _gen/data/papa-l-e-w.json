@@ -1,0 +1,67 @@
+{
+ "id": "BR030",
+ "name": "Papa L.E.W.",
+ "kind": "business",
+ "group": "food",
+ "cat": "Chicken wings restaurant",
+ "addr": "36 E Main St, Brevard, NC 28712",
+ "street": "36 E Main St",
+ "town": "Brevard",
+ "phone": "(828) 877-9906",
+ "hours": "Mon Closed; Tue 12–3 PM, 5–9 PM; Wed 12–3 PM, 5–9 PM; Thu 12–3 PM, 5–9 PM; Fri 12–3 PM, 5–9 PM; Sat 12–3 PM, 5–9 PM; Sun 11 AM–2 PM",
+ "rating": "4.5 (220)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjcZnP-HGPIea7ec9CoK77aBRbWJx2yfWdNYupn_uu_Dy2-INi4NKXgz5Anqb_U6eSTSqEd-vSk74rqTuCIPYqFxN7U3B5TCi-t1YZ-ecIQZe7bywxK2P4giFn-K9aY_ZvUahW64Q=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOxxifpG76fr5pooXobl6Csk_1Djq8a25KDyMO9JQXyQKn7U4iFgoa_4jbcMHuKAj3-thLAMRdMvgxYQsA_T8NLsZy9QDTOGDWn3hV4bZVcYVjPA6PZIIY5QcEoDQACCD5uuORrig=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOPKIfueYOav6Yg4BIoV_zNFEJ--xU3DzabruyreSSwvjiHXAG8dLvaoiHcieYncpwWCDt7vMmLjoanoxymU4ju1MGqZuW3zBW7Uykd7VG3HVaMTIpMpbj4mjvV9U4i-608s1uI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMGxFW8ADa52vvhZsguRfBZ5_uaNQebHVXs5C0DzC19VpVYS4T6QHbeeXkCQ1aTtQTwNOHYfawAumvkavUjJDTMidQTyX7GPt9VZ9RTgKDo8PqS-XdN0ayoDtfH5bMS13uXlMdOa8GAFMk=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5YaWFr5geR7wvmqmTBvVxPWy9y417CfjPc6E7IC3I1cTKicSdp3Twali6797QG3QoOmFfNYOsL2VrhjiA0G4JKZRx_0e37VWVRIXFLQVnSY1Yz5NCV462MhC0F0H4eMh51KP-pZnF7OZKotRpG5JwJtkGvgwEHJazZmqU98ay3gyqSNx21LR0G-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMQnhWTvdjy90DZSJbiC1nVHjQhUC7nZqGc15avx_W5o4u5IF4d0lpQp55i_5UdLPe4H3E4pZaBK7_5ZPhR0CS2EB8DtmMX88JjbuoQ1b1y1q0wXOQISKoj_3bTmKBKxlv_AeGpKBLncUe2=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMLDT01CHCCu29__OCQi4HmWuS6JhRjU372LyaoSxCdIGwM1xKPpYX97lLyFyCusIZLa74PvKNB5qlXrPKZj58yHvZNhw-6jD4ykiFpKoGs4pqnmysqqln2k43qX0SAyJO2yzcN4A=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Charlotte Rich",
+   "s": 5,
+   "t": "Excellent burgers, fires, bar experience, and service. Don’t skip it. If you want a pleasant space to have a wonderful meal and a lovely atmosphere, I’d suggest this place without restraint. Go down the stairwell, it’s worth it. The owner is generous and open, everything a local bar and burger joint should be."
+  },
+  {
+   "a": "Brandon Webster",
+   "s": 5,
+   "t": "Excellent service and food. Our server was attentive and helpful. They allow you to sample a beer on tap before buying which I thought was great since the selection available was unfamiliar to me (FYI, the lager was great!). The Buffalo wing were crispy, juicy and well coated. We found them to be the best we have had in years and we have been searching all over Charlotte for good wings. Burgers were large and very flavorful. Onion rings were great. We left quite full and jolly! My wife is a wing lover and she was impressed by this place. Too bad they are so far from home. The place is downstairs in a cozy area with good music."
+  },
+  {
+   "a": "Keith Allen",
+   "s": 2,
+   "t": "Food was tasty, but between myself and 3 friends, we counted at least 7 large gnats in our cocktails (poorly made old fashioned). The wings were good as were the fries and onion rings. Felt ok ordering fried food. The restaurant is short staffed and the waitress, while attentive, wasn’t very polite and seemed stressed despite the fact there were only 3 parties in the entire place. Atmosphere is cool though."
+  },
+  {
+   "a": "Peter Waisnor",
+   "s": 5,
+   "t": "I find it hard to believe that there is a better burger in town than this one. I had the Carolina Burger with chili on top. I mean, straight A’s all the way. Great bourbon selection here as well. House-made chips tasted like perfectly seasoned potato chips. Can’t wait to come back here."
+  },
+  {
+   "a": "Eddie Brown",
+   "s": 5,
+   "t": "Great service and food was perfect.  We enjoyed burgers several ways and all were very tasty.  I have an addiction to the onion rings because they are crispy and not at all greasy.  The sweet potato fries are good but that is not my thing."
+  },
+  {
+   "a": "Afton Lorenz",
+   "s": 5,
+   "t": "DO NOT sleep on this place!!! The food was absolutely incredible. While we were there we overheard TWO different tables tell the owners that their wings were the best wings they've ever had. The atmosphere was comfortable and relaxing. The owners were engaging and so kind. The food alone was worth going back, but the addition of everything else has made this my new favorite place in town! Also, their tea was on point! Unfortunately, we didn't leave room for dessert this time. The portions will NOT leave you hungry. ❤️"
+  },
+  {
+   "a": "Sean L",
+   "s": 5,
+   "t": "The food is as good as it looks! Football was coming on so I figured this was the best place to be to watch it. The burger was excellent, jalapeño poppers were FANTASTIC, I never knew bacon wrapped poppers were a thing but this was def the highlight of the show. The habanero wings and honey lemon pepper were cooked to perfection. Then washed it all down with a Bold Rock cider. If I ever had a reason to visit this area again I would certainly stop by"
+  },
+  {
+   "a": "Dave Pinette",
+   "s": 5,
+   "t": "Food quality was superior. Lots of places sell what we enjoyed. However both the chili and wings were superior to almost any similar bar and grill. Would always stop by if in Brevard again"
+  }
+ ],
+ "score": 66
+}

@@ -5,7 +5,8 @@ Runs on GitHub Actions (free for this public repo) or locally:
     python _gen/generate.py slug1 slug2     # just these (rebuilds them)
 If GROQ_API_KEY is set, Groq's free tier writes the headline and short copy from the facts in the data file.
 Without it, plain fact-based copy is used. Pages that were built by hand have no data file and are never touched.
-Stdlib only.
+Stdlib only for v1. TEMPLATE=v2 adds local photos + a depth hero (photos.py: numpy, Pillow, onnxruntime), local runs only:
+    TEMPLATE=v2 PREVIEW_OUT=C:/some/scratch python _gen/generate.py slug1 slug2
 """
 import html, json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -14,6 +15,9 @@ from string import Template
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "_gen" / "data"
 TPL = Template((ROOT / "_gen" / "template.html").read_text(encoding="utf-8"))
+TPL2 = Template((ROOT / "_gen" / "template_v2.html").read_text(encoding="utf-8"))
+V2 = os.environ.get("TEMPLATE") == "v2"  # v2: local photos + depth hero (needs photos.py deps); v1 stays stdlib
+OUT = Path(os.environ.get("PREVIEW_OUT") or ROOT)  # build somewhere else (scratch) without touching live pages
 
 F = "https://fonts.googleapis.com/css2?family="
 # Five looks, picked by kind of business. Contrast of ink and accent text on bg checked at 4.5:1 or better.
@@ -252,6 +256,234 @@ def build(d):
         visit_img=img(photos[-1], 900, 675, f"{name} in {d['town']}") if len(photos) > 1 else "", dock=dock, script=script + FORMJS)
 
 
+# ---------------- template v2 (TEMPLATE=v2) ----------------
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+WORLD_THEME = {"counter": "#1f3a2e", "studio": "#3a2234", "cabinet": "#22262a", "workshop": "#141618", "commons": "#20372b"}
+HERO_MODE = {"counter": "bleed", "workshop": "bleed", "commons": "bleed", "studio": "framed", "cabinet": "framed"}
+ICON = {"tel": '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
+        "pin": '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'}
+# Line drawings for a hero with no photo yet, one per world.
+MOTIF = {"counter": '<path d="M14 40h72M20 40a30 30 0 0 1 60 0M50 10v6M8 46h84"/><path d="M30 58h40l-4 14H34z"/>',
+         "studio": '<circle cx="30" cy="62" r="10"/><circle cx="70" cy="62" r="10"/><path d="M36 54 66 14M64 54 34 14"/>',
+         "cabinet": '<path d="M12 30h76l-6-14H18zM12 30v44h76V30M40 74V48h20v26M12 30q9 10 19 0 9 10 19 0 9 10 19 0 9 10 19 0"/>',
+         "workshop": '<path d="M62 14a14 14 0 0 0-17 18L16 61a6 6 0 0 0 9 9l29-29a14 14 0 0 0 18-17l-8 8-8-2-2-8z"/>',
+         "commons": '<path d="M50 8v14M44 14h12M28 40 50 22l22 18v40H28zM44 80V62a6 6 0 0 1 12 0v18"/>'}
+STREET_WORDS = {"st": "Street", "rd": "Road", "ave": "Avenue", "hwy": "Highway", "dr": "Drive", "pl": "Place", "ln": "Lane", "blvd": "Boulevard", "ct": "Court"}
+
+
+def to_min(t, ap):
+    h, _, m = t.partition(":")
+    h = int(h) % 12 + (12 if ap == "PM" else 0)
+    return h * 60 + int(m or 0)
+
+
+def parse_hours(s):
+    """'Mon 12–6 PM; Tue 8 AM–5:30 PM; Sun Closed' -> 7 lists of [open, close] minutes, Monday first. None if unknown."""
+    if not s:
+        return None
+    out = [[] for _ in DAYS]
+    for part in s.split(";"):
+        part = part.strip()
+        if part[:3] not in DAYS:
+            continue
+        day, rest = DAYS.index(part[:3]), part[3:].strip()
+        if "24 hours" in rest.lower():
+            out[day] = [[0, 1440]]
+            continue
+        for a, aap, b, bap in re.findall(r"(\d{1,2}(?::\d\d)?)\s*(AM|PM)?\s*[–-]\s*(\d{1,2}(?::\d\d)?)\s*(AM|PM)", rest):
+            end = to_min(b, bap)
+            start = to_min(a, aap or bap)
+            if not aap and start > end:  # "11–2 PM" means 11 AM
+                start = to_min(a, "AM")
+            if end <= start:  # closes after midnight
+                end += 1440
+            out[day].append([start, min(end, 1440)])
+    return out if any(out) else None
+
+
+assert parse_hours("Mon 12–6 PM; Tue 9:30 AM–5:30 PM; Wed 11–2 PM; Sat Closed")[:4] == [[[720, 1080]], [[570, 1050]], [[660, 840]], []]
+
+
+def fmt_min(m):
+    h, mm = divmod(m % 1440, 60)
+    return f"{h % 12 or 12}{':%02d' % mm if mm else ''} {'AM' if h < 12 else 'PM'}"
+
+
+def short_name(a):
+    """'Peggy Reeves' -> 'Peggy R.' (reviewers keep their privacy on the preview)."""
+    p = str(a or "").split()
+    return (p[0] + (" " + p[-1][0].upper() + "." if len(p) > 1 and p[-1][:1].isalpha() else "")) if p else "A Google reviewer"
+
+
+def street_name(street):
+    w = re.sub(r"^\d+[A-Za-z]?\s+", "", street or "").split()
+    if w and w[0].upper() in ("N", "S", "E", "W"):
+        w = w[1:]
+    if w and w[-1].lower().strip(".") in STREET_WORDS:
+        w[-1] = STREET_WORDS[w[-1].lower().strip(".")]
+    return " ".join(w)
+
+
+def old_copy(slug):
+    """No Groq key: reuse the copy the v1 page already got (Groq-written and evidence-checked at the time)."""
+    f = ROOT / slug / "index.html"
+    if not f.exists():
+        return None
+    h = f.read_text(encoding="utf-8")
+    m = re.search(r"<h1>(.*?)</h1>", h, re.S)
+    lede = re.search(r'<p class="lede">(.*?)</p>', h, re.S)
+    if not (m and lede):
+        return None
+    txt = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+    em = re.search(r"<em>(.*?)</em>", m.group(1))
+    offer_h = re.search(r'<section class="offer".*?<h2>(.*?)</h2>', h, re.S)
+    visit_h = re.search(r'<section class="visit".*?<h2>(.*?)</h2>', h, re.S)
+    items = [{"name": txt(a), "line": txt(b)} for a, b in re.findall(r"<li><b>(.*?)</b><span>(.*?)</span></li>", h)]
+    return {"headline": txt(m.group(1)), "accent": txt(em.group(1)) if em else "", "sub": txt(lede.group(1)),
+            "offer_h": txt(offer_h.group(1)) if offer_h else "", "items": items, "visit_h": txt(visit_h.group(1)) if visit_h else ""}
+
+
+def pic(p, alt, sizes="100vw", lazy=True, cls=""):
+    return (f'<img{cls} src="{p["src"]}" srcset="{p["small"]} {p["sw"]}w, {p["src"]} {p["w"]}w" sizes="{sizes}" '
+            f'width="{p["w"]}" height="{p["h"]}" alt="{e(alt)}"' + (' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"') + ">")
+
+
+def build_v2(d, out_dir):
+    sys.dont_write_bytecode = True  # keep _gen free of __pycache__
+    import photos  # local only: numpy, Pillow, onnxruntime
+    wkey = WORLD_FOR.get(d["group"], "cabinet")
+    world = WORLDS[wkey]
+    c = groq_copy(d) or old_copy(d["slug"]) or plain_copy(d)
+    c = {k: (clean(v) if isinstance(v, str) else v) for k, v in c.items()}
+    if BANNED.search(json.dumps(c)):
+        c = plain_copy(d)
+    ph = photos.prepare(d, out_dir)
+    hero_p, more = ph["hero"], ph["more"]
+    name, phone, town = d["name"], d.get("phone", ""), d["town"]
+    tel = re.sub(r"[^\d]", "", phone)
+    dest = "https://www.google.com/maps/dir/?api=1&destination=" + urllib.request.quote(f"{name}, {d['addr']}")
+    gmaps = "https://www.google.com/maps/search/?api=1&query=" + urllib.request.quote(f"{name}, {d['addr']}")
+    call = f'<a class="btn btn-main" href="tel:+1{tel}">{ICON["tel"]}Call<span class="num">&nbsp;{e(phone)}</span></a>' if tel else ""
+    actions = call + f'<a class="btn btn-line" href="{e(dest)}">{ICON["pin"]}Directions</a>'
+    dock = (f'<a class="btn btn-main" href="tel:+1{tel}">Call</a>' if tel else "") + f'<a class="btn btn-line" href="{e(dest)}">Directions</a>'
+    m = re.match(r"\s*(\d(?:\.\d)?)\s*\(([\d,]+)\)", d.get("rating", ""))
+    hours = parse_hours(d.get("hours"))
+    status_text = "Hours <span>Call to ask when they are in</span>" if not hours else "Hours <span>See the week below</span>"
+
+    # hero
+    mode = HERO_MODE[wkey] if hero_p else "framed"
+    if hero_p:
+        media = (f'<div class="media" data-depth="{hero_p["depth"]}">'
+                 + pic(hero_p, f"{name}, {d['street']}", "(max-width:860px) 100vw, 55vw" if mode == "framed" else "100vw", lazy=False) + "</div>")
+    else:
+        media = (f'<div class="media plate"><svg class="ico" viewBox="0 0 100 90" aria-hidden="true" style="stroke-width:2.2">{MOTIF[wkey]}</svg>'
+                 "<small>Your own photos go here. We take them on a free photo walk.</small></div>")
+    trust = (f'<p class="trust">{m.group(1)} out of 5 stars on Google, from {m.group(2)} reviews</p>' if m else "")
+    nav_links = [("offer", "What we do" if d["kind"] == "business" else "Join us"), ("reviews", "Reviews"), ("ask", ask_label(d)), ("visit", "Visit")]
+    copy = (f'<div class="copy"><p class="kind">{e(d["cat"])} in {e(town)}</p><h1{' class="long"' if len(name) > 22 else ""}>{e(name)}</h1>'
+            f'<p class="status js-status" aria-live="polite"><i></i>{status_text}</p><div class="actions">{actions}</div>{trust}</div>')
+    nav = '<div class="wrap nav"><a class="mark" href="#top">{n}</a><nav aria-label="Sections">{l}</nav></div>'
+    if mode == "bleed":
+        hero = (f'<section class="hero bleed">{media}' + nav.format(n=e(name), l="{links}")
+                + f'<div class="wrap">{copy}</div></section>')
+    else:
+        hero = (f'<section class="hero framed">' + nav.format(n=e(name), l="{links}")
+                + f'<div class="wrap grid">{copy}{media}</div></section>')
+
+    # intro: their headline, plus facts as numbers
+    head = e(c["headline"])
+    if c.get("accent") and c["accent"] in c["headline"]:
+        head = head.replace(e(c["accent"]), f"<em>{e(c['accent'])}</em>", 1)
+    stats = ""
+    if m:
+        stats += f"<div><dt>Google rating</dt><dd>{m.group(1)}</dd></div><div><dt>Google reviews</dt><dd>{m.group(2)}</dd></div>"
+    if hours:
+        stats += f"<div><dt>Days open a week</dt><dd>{sum(1 for x in hours if x)}</dd></div>"
+    intro = (f'<section class="intro"><div class="wrap"><h2 class="statement">{head}</h2><div><p>{e(c["sub"])}</p>'
+             + (f'<dl class="stats">{stats}</dl>' if stats else "") + "</div></div></section>")
+
+    # what they do (kind-specific), only from facts
+    items = [i for i in (c.get("items") or []) if i.get("name")][:5]
+    lis = "".join(f'<li><b>{e(clean(i["name"]))}</b><span>{e(clean(i.get("line", "")))}</span></li>' for i in items)
+    offer = ""
+    if d["kind"] == "church":
+        sun = hours and hours[6]
+        times = ("".join(f"<li><span>Sunday</span><b>{fmt_min(a)} to {fmt_min(b)}</b></li>" for a, b in sun) if sun else "")
+        body = (f'<ul class="times">{times}</ul><p>Sunday hours as listed on Google.</p>' if times
+                else f'<p>Call <a href="tel:+1{tel}">{e(phone)}</a> for this week\'s service times.</p>' if tel else "")
+        if body or lis:
+            offer = (f'<section class="offer" id="offer"><div class="wrap"><div class="lead"><h2>{"Join us Sunday" if times else "Come worship with us"}</h2>{body}</div>'
+                     + (f'<ul class="items">{lis}</ul>' if lis else "") + "</div></section>")
+    elif lis:
+        oph = f'<div class="offer-ph">{pic(more[1], f"Inside {name}", "(max-width:860px) 100vw, 45vw")}</div>' if len(more) > 2 and wkey in ("studio", "cabinet") else ""
+        offer = (f'<section class="offer" id="offer"><div class="wrap"><div class="lead"><h2>{e(c.get("offer_h") or "What you will find")}</h2>'
+                 f'<p>From what customers say in their Google reviews.</p>{oph}</div><ul class="items">{lis}</ul></div></section>')
+
+    # reviews: one pull quote, three more; first names only, stars in words
+    revs = [r for r in d.get("reviews", []) if r.get("s", 5) >= 4 and len(r.get("t", "")) > 30]
+    revs.sort(key=lambda r: (-r.get("s", 5), abs(len(r["t"]) - 180)))
+    stars = lambda s: f'<span class="st" aria-hidden="true">{"★" * s}</span><span>{s} out of 5 stars</span>'
+    reviews = band = ""
+    if revs:
+        p0 = revs[0]
+        reviews = (f'<section class="reviews" id="reviews"><div class="wrap"><figure class="pull"><blockquote><p>{e(short_review(p0["t"], 240))}</p></blockquote>'
+                   f'<figcaption class="who">{e(short_name(p0["a"]))} {stars(p0.get("s", 5))}<small>on Google</small></figcaption></figure>')
+        rest = revs[1:4]
+        if rest:
+            reviews += '<div class="more-rv">' + "".join(
+                f'<figure><p>{e(short_review(r["t"], 220))}</p><figcaption class="who">{e(short_name(r["a"]))} {stars(r.get("s", 5))}</figcaption></figure>' for r in rest) + "</div>"
+        if m:
+            reviews += f'<p class="rv-all"><a class="btn btn-line" href="{e(gmaps)}">Read all {m.group(2)} reviews on Google</a></p>'
+        reviews += "</div></section>"
+        # a short real sentence for the photo band
+        sents = [(s.strip(), r) for r in revs[1:] + revs[:1] for s in re.split(r"(?<=[.!?])\s+", r["t"]) if 28 <= len(s.strip()) <= 95]
+        if sents and more:
+            s, r = sents[0]
+            band = (f'<section class="band" aria-label="From a review">{pic(more[0], f"{name}", "100vw")}'
+                    f'<blockquote class="wrap"><p>{e(clean(s))}</p><cite>{e(short_name(r["a"]))}, on Google</cite></blockquote></section>')
+
+    gal = [p for p in more[2:]] if len(more) >= 5 else more[1:] if band else more
+    gallery = ""
+    if len(gal) >= 2:
+        gallery = (f'<section class="gallery" aria-label="Photos"><div class="wrap gal-head"><h2>Have a look around</h2><div class="arrows">'
+                   '<button type="button" data-dir="prev" aria-label="Previous photos"><svg class="ico" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>'
+                   '<button type="button" data-dir="next" aria-label="Next photos"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>'
+                   '<div class="reel" tabindex="0" role="group" aria-label="Photos, swipe for more">'
+                   + "".join(f'<figure>{pic(p, f"Photo of {name}", "(max-width:700px) 80vw, 40vw")}</figure>' for p in gal)
+                   + '</div><div class="wrap"><p class="gal-note">Swipe for more. Photos from the Google listing.</p></div></section>')
+
+    table = ""
+    if hours:
+        table = ('<table class="hours"><caption class="sr">Opening hours</caption><tbody>' + "".join(
+            f'<tr data-day="{i}"><th scope="row">{DAY_NAMES[i]}</th><td>'
+            + (", ".join(f"{fmt_min(a)} to {fmt_min(b)}" for a, b in hours[i]) if hours[i] else "Closed") + "</td></tr>" for i in range(7))
+            + "</tbody></table>")
+    dl = f'<dt>Where</dt><dd>{e(d["addr"])}</dd>'
+    if tel:
+        dl += f'<dt>Call</dt><dd><a href="tel:+1{tel}">{e(phone)}</a></dd>'
+    seen = set()
+    for s in d.get("social", []):
+        lab = "Instagram" if "instagram" in s else "Facebook"
+        if lab not in seen:
+            seen.add(lab)
+            dl += f'<dt>Follow</dt><dd><a href="{e(s)}">{lab}</a></dd>'
+    visit_img = f'<figure class="visit-ph">{pic(more[-1], f"{name} in {town}", "(max-width:860px) 100vw, 45vw")}</figure>' if more else ""
+    signoff = ("See you Sunday." if d["kind"] == "church" and hours and hours[6]
+               else f"See you on {e(street_name(d['street']))}." if street_name(d["street"]) else f"See you in {e(town)}.")
+    credits = (f'<p>Photos from Google Maps by {e(", ".join(ph["credit"][:6]))}.</p>' if ph["credit"] else "")
+    links = "".join(f'<a href="#{a}">{t}</a>' for a, t in nav_links if a in ("ask", "visit") or (a == "offer" and offer) or (a == "reviews" and reviews))
+    hero = hero.replace("{links}", links)
+    preload = (f'<link rel="preload" as="image" href="{hero_p["src"]}" imagesrcset="{hero_p["small"]} {hero_p["sw"]}w, {hero_p["src"]} {hero_p["w"]}w" '
+               f'imagesizes="{"100vw" if mode == "bleed" else "(max-width:860px) 100vw, 55vw"}">' if hero_p else "")
+    return TPL2.substitute(
+        title=e(f"{name} · {d['cat']} in {town}"), meta=e(c["sub"]), theme=WORLD_THEME[wkey], preload=preload, fonts=e(world["fonts"]),
+        world_note=world["note"], vars=world["v"], world=wkey, hero=hero, intro=intro, offer=offer, band=band, gallery=gallery,
+        reviews=reviews, ask=ask_block(d, items, [f"{DAY_NAMES[6]} {fmt_min(a)} to {fmt_min(b)}" for a, b in (hours[6] if hours else [])]),
+        visit_h=e(c.get("visit_h") or "Come by"), status_text=status_text, hours_table=table, visit_dl=dl, actions=actions,
+        visit_img=visit_img, signoff=signoff, name=e(name), credits=credits, dock=dock, hours_json=json.dumps(hours))
+
+
 def status_page():
     """status.html: one progress bar over every lead, plus where each one stands. Rebuilt on every run."""
     tf = ROOT / "_gen" / "targets.json"
@@ -294,21 +526,27 @@ def main(args):
         if limit is not None and built >= limit:
             break
         d = json.loads(f.read_text(encoding="utf-8"))
-        out = ROOT / f.stem / "index.html"
+        d["slug"] = f.stem
+        out = OUT / f.stem / "index.html"
         if out.exists() and not args and not d.get("rebuild"):
             continue
-        if not d.get("photos") and not d.get("reviews") and d.get("kind") == "business":
+        if not V2 and not d.get("photos") and not d.get("reviews") and d.get("kind") == "business":
             print("skip (needs photos and reviews):", f.stem)
             continue
-        page = build(d)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        page = build_v2(d, out.parent) if V2 else build(d)
         if page is None:
             print("left for next run (Groq busy):", f.stem)
             continue
-        out.parent.mkdir(exist_ok=True)
         out.write_text(page, encoding="utf-8")
         built += 1
         print("built", f.stem)
-        time.sleep(4)
+        if os.environ.get("GROQ_API_KEY"):
+            time.sleep(4)
+    if OUT != ROOT:  # scratch build: bring the claim bar along, leave the live manifest and status page alone
+        import shutil
+        shutil.copytree(ROOT / "claim", OUT / "claim", dirs_exist_ok=True)
+        return
     # manifest the call list reads, so new previews show up there without a rebuild
     man = {json.loads(f.read_text(encoding="utf-8"))["id"]: f.stem for f in DATA.glob("*.json") if (ROOT / f.stem / "index.html").exists()}
     (ROOT / "manifest.json").write_text(json.dumps(man, indent=1), encoding="utf-8")

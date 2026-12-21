@@ -1,0 +1,69 @@
+{
+ "id": "CL001",
+ "name": "Midway Tire",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Tire shop",
+ "addr": "6983 Carolina Blvd, Clyde, NC 28721",
+ "street": "6983 Carolina Blvd",
+ "town": "Clyde",
+ "phone": "(828) 627-6764",
+ "hours": "Mon 9 AM–5 PM; Tue 9 AM–5 PM; Wed 9 AM–5 PM; Thu 9 AM–5 PM; Fri 9 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.9 (73)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/midwaytireclyeNC"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgb5yDxrE3BZVnqFQpuELgyi5S62Rtv9f7msU6VlWnEf59EUIkkMFP-v027Cgzki-XrUro2_tIGGcVREudDvYkchw6afZmZBq2Qd_NDw57c0G33u018G5l9SZvznRGZHnuzdURQ=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOdgWu-RGpkQ2iNOJB2oMvoNbQ_u9i9PV9LV2GJ4kNFOTcKfG2VGFZVOCHh82sBr94Jfk70K6lp4iUwR4XlS9hnwfHL_D-UoglO6lukWRPl2eQIEnXxRiRgs8D3CVAe1bbXxJzz=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN0PqBbmT9Rx0KLIPrCLR0XGXbNc0G5ZIvQIPA5kvkAqnsAaXevVBc6nrgtVflLKtbRNyXrXEBTXCluqYeq5wwf30kV5rq86KjSm7KpacL6qUmHJ3fAoP5TZjgc11o32E6hEDB5cg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNG0xn8Y-S7HUTVZuXowDfMFMACQDHpRPqTuzqANY8Vz8d4QZAtLhaWRshBz3VwCET-NlIYLvbIrRXtHgqqo-XABkR9MjWP2wcsXv1Gma3Os7JeBcmW3zBZE9TJ8VrPkSInz3lH0Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNKoLZAQ9eg-1E1UtMVYZKZts89lYS1ew5r_PE9rjFKk95YRPagugtOHOrQbk0aYqzLslajgcoKAfXUCSiWOeielBLwt86M5g6OsUgNG-X4_q4tVBwON32a4kmqrPKJiUQcTgnPnRAXgYc-=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNzVUC7HSVRW8d_u51Xsw35PC6SWe89OPyMwdjV6B-Rr4qe8aqoigx5i7eGDWZ0jZWg2QN7XHzQ4ddJoT5ejUt9l6yf3XU4G0Jv7F6yjakRepXp9gBEVZY2F5WnnFbKKDMgAK5Y=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMYnVHYU3Gtl_Dfttdr6TzJGg5OVpH4CG5qvL4MAw8HGZ_XRnvY8Ipri9DKHUViyOvalIr2ILCFPZdL7__e_K_9NmbTLQa1l4TDTM5QEmNdT8RkDavl0KLh41fZsbXVFhDWq8k=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "da ku",
+   "s": 5,
+   "t": "This place is the best tire store in the area. I've been a customer for many years and will be for many more. Dane was always there with a smile, joke and an unbeatable deal. Andrew has been passed that torch and has continued the tradition. He understands that tires are a needed and expensive expenditure and searches for deals and options for his customers. I've never had an issue that they couldn't address. Let Andrew take care of you once and you'll be coming back year after year. Top notch service and unbeatable prices!"
+  },
+  {
+   "a": "Anitra Hensley",
+   "s": 5,
+   "t": "Our whole family takes all their vehicles here for tires. Andrew is easy to work with, always willing to help and super nice."
+  },
+  {
+   "a": "shannon davis",
+   "s": 5,
+   "t": "Super fast, nice guy, honest. One of the only place to quote a good price and take exactly that amount with the full change taking less than 10 minutes. 100 stars. will go back"
+  },
+  {
+   "a": "Jerry Shipman",
+   "s": 5,
+   "t": "Andy and his family always go above and beyond. I would suggest/recommend them above any tire shop in the county. Hands down the best around"
+  },
+  {
+   "a": "B M",
+   "s": 5,
+   "t": "Very professional friendly honest service"
+  },
+  {
+   "a": "Lucas Wyatt",
+   "s": 5,
+   "t": "Definitely will be doing all my tires here!"
+  },
+  {
+   "a": "Lisa Cundiff",
+   "s": 5,
+   "t": "My husband & I are traveling full time in our RV, staying in the area for a few weeks, and needed new tires for our jeep. The young man that worked on our jeep was very knowledgeable, efficient, and kind!"
+  },
+  {
+   "a": "Lance Courson",
+   "s": 5,
+   "t": "Got a nail in my tire that could not be patched (too close to the side wall) and Midway was able to get me a replacement tire and get it installed early the next morning for a great price. Super nice guy and very helpful. FYI... Midway only accepts cash payments."
+  }
+ ],
+ "score": 68
+}

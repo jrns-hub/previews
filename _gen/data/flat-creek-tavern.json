@@ -1,0 +1,67 @@
+{
+ "id": "WV031",
+ "name": "Flat Creek Tavern",
+ "kind": "business",
+ "group": "food",
+ "cat": "Bar",
+ "addr": "154 Old Mars Hill Hwy, Weaverville, NC 28787",
+ "street": "154 Old Mars Hill Hwy",
+ "town": "Weaverville",
+ "phone": "(828) 484-8283",
+ "hours": "Mon Closed; Tue 2:00 – 9:00 PM; Wed 2:00 – 9:00 PM; Thu 2:00 – 9:00 PM; Fri 2:00 – 9:00 PM; Sat 12:00 – 9:00 PM; Sun 12:00 – 6:00 PM",
+ "rating": "4.8 (104)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWbSijYtztpkVEp6pCLh8Pmy9gI9EFbvuUEpS21x77qBIFZOhm6uPgbpMMt_UWNgm8g_70ODzsLQfSA3RqeBriebCLJzJe_JBDaYEMCejOY9J9oefF9QJAz6WjQ_Vz4x3BD9YDrjI6n48=w2688",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNynllESUtWuL7aOiKQ3G8Ic-QHvC0qxi4VSiO4JRS_fjCmSokY7MgvCWX8tWkzRzGv28tQTwiUV_EHrfAk1TsSt7Jo1KwnpoDQ2QSkpTSXolvU5kMq_fY7fXweLAtvkvlMAVq_SZac1W0=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPJH6ZfW-gcHKuZuJOjkyePXFHKhD7bVwjbkBqF4sguTeGFoi74gE29at8zUbsy4PNqSRYVxtqHwNbX7I41ocF9oWtJOtd5z-27ZfCtCxSztE1VaVVXnLoWO66AXCvgElJ-Z6Zw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNkPxx0VaFPvkS_cghlQxb3dd6Qq6cVI87s4hAyQ0A0GP4-EWjyjlY81dh8a6-6J7Rmr8T1Nl5UUqYw7qkwTh3TqeVbt2nBozeYYLhD7Xhr_CysRtoNyAh3qFIsu4aDIVw5OEE5Mw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOuO92IaQcGVcho85nYCme2sXwxKWh5AkJThwd61EOIWoVFO56_xvg57fo_YLJpGqEfb2HAlGb6JqGXjBmTRLTQ1ql1eDTwTJNognPOtjsYhHVR3khFmo9J_zxpzL9VUGP_0OJNNQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNHOLL3vhbYzke_5Q3xpdPndLllzeeD1iv3ZPFmCP2YkC_u_LjtFto7vAQ9oGYgSgATvCLbLuAHrMo3q1C46-0gJ5mRuckTDMI42mBq1ehdlEbKkMICVBXyJXD-bWljPRo2BsRoUg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOyoBVuTa32TRPFAxSP8Qsvz2V7_ZB2C1WQTut8kb3IOOWNLZwq_DweyYW7VYWBYd4wqzpezMsn7yhM2naGm4UjHFHbC1-OAn-MpiWPxmgJWk2UrhI1R7DoOVle82snF4gRW2It=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Kalen Thorien",
+   "s": 5,
+   "t": "My favorite watering hole. The history is incredible; the women who run it are amazing; the locals are sweethearts. Best place to cool your heels off the beaten path. Love it."
+  },
+  {
+   "a": "Jeannine Buscher",
+   "s": 5,
+   "t": "Awesome place. Feels like going back in time a bit where people know each other… kind of like a rural cheers. Definitely coming back for a mimosa and bringing my squash to share with all. Thanks Holly for being so friendly!"
+  },
+  {
+   "a": "Tesla Trent",
+   "s": 5,
+   "t": "This place is said to be the longest continuously running tavern in NC. The lady that used to own it, Belle, would not allow women there. She said that's where the trouble started. Women were finally allowed sometime in the mid 90s. It's a very cool spot to have a cold one on a Sunday afternoon.  Everyone is friendly and the regulars always make visitors feel welcome. Say hello to Holly, shes the owner and bartender and makes an awesome Mimosa 😁."
+  },
+  {
+   "a": "Caroline Murphy",
+   "s": 5,
+   "t": "Holly was amazing! The place is exactly what you need after a long day, long drive, or a cold one. A welcoming place to those who are kind and looking for a spot to feel at home. Amazing! Will stop again when back in town! Thanks from some teachers looking for single track on spring break!"
+  },
+  {
+   "a": "amber leigh sowmick",
+   "s": 5,
+   "t": "Stopped in on a road trip from Michigan. great service, down to earth people & laid back atmosphere. reminded us of home ♡"
+  },
+  {
+   "a": "Joshua Drown",
+   "s": 5,
+   "t": "What a terrific local watering hole. As you enter, you can immediately tell this is a spot where locals come to chat with their friends over a cold beer. As someone relatively new to the area, I stopped in for the first time and was immediately greeted and made to feel welcome. The second time I came in, Holly, who was working the bar, greeted me by name and remembered my beer preference. Frankly, I'm thinking I could use a cold beer right now... maybe I'll see you there!"
+  },
+  {
+   "a": "Cindy Cyr",
+   "s": 5,
+   "t": "This place is my dirty little secret. Ultimate locals dive bar. (Please don't go!) The owner, along with the customers, is so nice!! Its small and no fuss atmosphere is what makes it great."
+  },
+  {
+   "a": "Luke",
+   "s": 5,
+   "t": "Great local spot for locals and non locals. The people here make you feel like family and the prices are great! The owner is also very friendly and welcoming as well as her staff. Would highly recommend this place for a nice cold one!"
+  }
+ ],
+ "score": 74
+}

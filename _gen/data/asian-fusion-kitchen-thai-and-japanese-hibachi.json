@@ -1,0 +1,70 @@
+{
+ "id": "MO043",
+ "name": "Asian Fusion Kitchen - Thai & Japanese Hibachi",
+ "kind": "business",
+ "group": "food",
+ "cat": "Asian fusion restaurant",
+ "addr": "402 W Fleming Dr B, Morganton, NC 28655",
+ "street": "402 W Fleming Dr B",
+ "town": "Morganton",
+ "phone": "(828) 432-9092",
+ "hours": "Mon 11 AM–2 PM, 4–8 PM; Tue 11 AM–2 PM, 4–8 PM; Wed 11 AM–2 PM, 4–8 PM; Thu 11 AM–2 PM, 4–8 PM; Fri 11 AM–2 PM, 4–8 PM; Sat 11 AM–2 PM, 4–8 PM; Sun Closed",
+ "rating": "4.6 (573)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/AsianFusionKitchen/",
+  "https://www.facebook.com/AsianFusionKitchen"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpV65bfPXj36frT_sYPKtRIHzH_M9mskx0SLdl2oqKk8s6RIA9yUH4x4dLjZeq7Xo1ESdLyoVR6HawGPnbnNM2KPxkt0TeVU-fEnrJtRkpqCj-ZbAV0usfEvxOO1cNhLm86lB-=w768",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOgZ4FHJqWfmDuBI3QpUdvbpoNGT8GnKlCnGVoYMNcumiwcTfSkD5GM7XfTN_kXtBLW82X9D3ZTI6Fqzb7SW9Gs4AvguQ-cHMgShsDOAqLIE2vfebykEXftjE10dMqIvR4dNpcG=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO1ZYXV1ns6a7OrNS2zTAnBYIMQF6xisvy3Og-ALC3heVFIRLz7U-kLII2B4vXBsAe7j54jsn4gtYEqBsBc_taxLRl93VVazgrxsQMjrV10pikthZlzwf-H9f_Ooq6ZLMYl31I=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMuMo1JjCguoclly0UYc4re9YDbiuuIGcrKDSnUDRJXyXlxXj7Ym7tGvT1jeNyKT0ojPQ7JwwOVt3pidit9rJi1-paSA68JKNcYzb9N6DNF_POuQ1IvgK_6B_hGbIPzfQefa32Zrg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNB1zJ6y3uhrM34EYzAdASlLF0YnUKEsOxwguqeQGeL0ymRb3BG6NlB9NXtksc4cESVcZlT0OXWxkUwONU8IlowFqA7aZ5p8Wzg5Pq9Bs536UFRZbEZxtK3awLPfpAPEkO2RsA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMQ7E1chmSdlRDQC23ztcDl8S61ckj5U7z2Uq1p_3t3eQ6RV0BImTKnxhC9xxDTAlpz3oEeKqFtMc1wAdriCxg_us3y0RLNvyW902QPIXKqWAt0t0crfv8TPRST3KigQRbflhB7dG4k_M2o=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMdSP3n5aL3J8HX9aKWsmoC2KD7buEGeMJCpsG44tEaXp-LX5Si9jflfY5xGPJE1593IHKQcwrGRtsfxr3zJE0-Ua5LMl5pLpccJWTMv8WCrPMhQ_VxAjSv3xZM6M4xdujFBpzL=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Ken Cruz",
+   "s": 5,
+   "t": "Nicely appointed restaurant with fantastic options ( even teppanyaki, or hibachi as it’s known in the East Coast and Southeast. I ordered the Fresh Ginger with the Stir Fried Seafood Combination which consisted of shrimp and scallops, green beans, onions, cabbage, carrots, mushrooms, and ginger slivers and served with rice. I also ordered the Thai iced coffee and for dessert, the Mango Sticky Rice. Delicious Asian food presented beautifully and served quickly! A true gem in Morganton!"
+  },
+  {
+   "a": "Arizona Widener",
+   "s": 5,
+   "t": "I would give this place 10 stars if I could! My mom brought me here for my birthday, and it was one of the best dining experiences I've ever had.\n\nThe service was absolutely amazing from the moment we walked in. Our hibachi chef was entertaining, funny, and kept everyone engaged with great conversation while preparing our meal right in front of us. The show was just as enjoyable as the food!\n\nWhen they found out it was my birthday, the staff sang to me and made me feel so special. It truly made my day memorable.\n\nThe food was outstanding. The meat was incredibly juicy, tender, and cooked to perfection. Every bite was full of flavor, and without a doubt, this is the best hibachi I've ever had.\nI will be recommending Asian Fusion Kitchen to everyone I know. If you're looking for delicious food, excellent service, and a fun, unforgettable experience, this is the place to go.\n\nThank you for making my birthday so special!"
+  },
+  {
+   "a": "Kenny Ray",
+   "s": 5,
+   "t": "Great sweet-and-sour chicken and Tom Kha soup. It was May but Christmas was still up. But it looked beautiful inside. 😊 The prices were very reasonable too!"
+  },
+  {
+   "a": "Chrissy Walker",
+   "s": 5,
+   "t": "Wow oh Wow this restaurant! It is not expensive but has all the options and the subsequent taste to be expensive! Waitstaff is very prompt and efficient. You can get most dishes they offer with whatever protein you desire up to and including tofu and squid. They have about 5 different kind of hot sauce avenues to take."
+  },
+  {
+   "a": "S F",
+   "s": 5,
+   "t": "I recently ate here and had a wonderful experience. The staff is very friendly and the food is amazing! I also love the atmosphere and decor. Great place to eat!"
+  },
+  {
+   "a": "Loretta Ward",
+   "s": 5,
+   "t": "OMG...HIBACHI !\n1st time experience... 5⭐️ for sure ! Entertaining and delicious! Nice portions and decently price. I will never have kobes again. Thank you Asian Fusion for an excellent dinner !\nPee-Vee our cook soooo sweet and funny 🤗\nSalmon and chicken hibachi 😋"
+  },
+  {
+   "a": "Marla Hernandez",
+   "s": 5,
+   "t": "Our first time trying this place and was not disappointed. To begin the decorations were mesmerizing. My husband ordered the Pad Thai and I ordered the Pho. The portions were really generous for the price and everything tasted delicious. Great service and atmosphere and food. Definitely recommend!"
+  },
+  {
+   "a": "Ronette Wade",
+   "s": 5,
+   "t": "It was my nieces 24th bday dinner and she loves Asian fusion. We had pad Thai, green curry, basil fried rice, spring rolls, and tom yum soup. Everything and I mean every dish was presented lovely and was so delicious. Every dish was fab. Good ingredients and fresh 👌.  Great  value."
+  }
+ ],
+ "score": 72
+}

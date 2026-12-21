@@ -1,0 +1,67 @@
+{
+ "id": "MR110",
+ "name": "Norton's",
+ "kind": "business",
+ "group": "other",
+ "cat": "Services",
+ "addr": "223 Maple Hill Rd, Marion, NC 28752",
+ "street": "223 Maple Hill Rd",
+ "town": "Marion",
+ "phone": "(828) 460-8678",
+ "hours": "Mon 8:00 AM – 5:00 PM; Tue 8:00 AM – 5:00 PM; Wed 8:00 AM – 5:00 PM; Thu 8:00 AM – 5:00 PM; Fri 8:00 AM – 5:00 PM; Sat Closed; Sun Closed",
+ "rating": "4.8 (49)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgYm-YHReb3s5Ye1ZP4klUPAaaK6a1nz6AWoRN-YWY-T2u73Tm7CEbkPO5kPnahj7Hzb0G5eG3hYFOJWS3yZ8iEytVrD4MXp5akaOubHVpzcU1R3gj9fSC1gjiXhPEJFAXcsNm1-g=w2281",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMunEotpwljcJWVw1-zA69ctBHFkqZv4Wvs914hpVbaxTkruJfBdD1Z2qzu_z4MWFOuOXzGAi9RRT_mZmeP_Xfp8gCbRdoNsdOCQ-NuKCnDubF8l3rE9udfyEpB541l4LwRmDo1AA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPeH2OtRsd-FHJVCwu9QbQFqEoawnyx9-n4qle-0i0raWdbPvoh0-xVQq-qe3A1S51wLd-dKrrD0e85oJKir5UMti9TLxJ4GaYARzBXwuSIp0AKm7SCbRqc43Eo7X5qNJI3_c-WtA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNamS9cxtlEXlymU6fcz9Ndo0jG6FtDURAVxobaWU8OTXi4npEkJzzUnFEcMm6S5D4nBSbJqOGS_vkqua5pFlQa0_-sfhydC3Oa8nHjyAqq2gJpAg9bA6PmJyleyThJUJijMHXvMQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO5DmVC4gUrRKc_A1Tm90GP2DxRNyCtSs9VMF7F1QDogfoZXM3mHoBcmS7pj64IHgK-zy9XR3GK2eTg9VqRgHqVo25UD7ip2Gj46kBmQ5v9NUToa0ROCkpxN2xVWLc1MwXiy9Q5=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN1BNB2HALlRmd8oflWzXtx98zn-2k4J1TJ23ycA0sDkTbDrlsXH1o97ED2K3xhnVPG0zfewIrLiYa6AeN3Ok0hAcHOc2zKARRRyrfOiy6KlxhqBBGuBtfot9t4RzcVl_dra4y2=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMFSnhGvW7e1W38RGTYqjsrFlKrb319AQtJjlGqY0pLT5A2t-uoUWzmnYbxo4wnVno2EnlBPQ8fXHihyQdPp7ViVu_Y09HauXkm5oqKYTrs5t9nWTYZNTrdE4dj6AZgqPARePWE=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Matt Dietrich",
+   "s": 5,
+   "t": "Recently took at mower to Norton's for repair and could not have had a better experience. They quickly determined the issue, provided to cost to repair, made the repair and called to let us know if was ready to pickup - all within a few hours. Such a pleasure to find someone doing business the way it should be done! I look forward to using their services in the future!"
+  },
+  {
+   "a": "Sandy cunningham",
+   "s": 1,
+   "t": "Untrustworthy! I was told I Would be called with an estimate before anything was done to my lawnmower. I received no call. I needed a drive out replaced after bringing my lawnmower home. I used it 5 to 10 minutes and the drive belt came back off when I called the shop. They told me the problem was I needed another part that they did not fix. But they went ahead and put the drive belt on anyway and charged me over $100. I would not trust anything this company tells you or their work"
+  },
+  {
+   "a": "Jef Womick",
+   "s": 5,
+   "t": "I had an excellent experience with the guys in this shop. I brought a push mower in that I had bought a blade for but couldn't get the bolt loose. They were very reasonable. Thanks!"
+  },
+  {
+   "a": "Hunter",
+   "s": 5,
+   "t": "Amazing service! Insane turn around time! They picked up and delivered my mower! It runs so well now and the prices were incredibly fair!"
+  },
+  {
+   "a": "Sandyman",
+   "s": 5,
+   "t": "Seriously, not to be an idiot but I love coming to this place to get my mower fixed! Getting the mower properly repaired at a great price ir worthwhile by itself, but the fact that Jason himself is such an excellent person makes the repair experience that much more worthwhile. Here's a solid piece of advice: don't waste your time AND EXTRA money getting your equipment repaired at a cold, corporate location when you can get better service and better repairs and a much better experience with someone like Jason at Norton's!"
+  },
+  {
+   "a": "Brandon Williams",
+   "s": 5,
+   "t": "Went in with a mower issue and within 24 hrs the mower was fixed and finishing the job that was started the day prior.\nExcellent service and quick turn around!"
+  },
+  {
+   "a": "Jacob Mccurry",
+   "s": 5,
+   "t": "Took my Honda push mower for an issue with the self propel engaging and for service maintenance and Jason had it done within about 4 hours the same day. Professional, Timely and Honest. You couldn't ask for better service.  Highly recommend giving him your business"
+  },
+  {
+   "a": "Steve",
+   "s": 5,
+   "t": "Great engine repair shop.  Picked up my UTV, performed an oil change, and delivered it back to me in 24 hours.  I will definitely be giving him all my business moving forward. Excellent communication and very prompt."
+  }
+ ],
+ "score": 66
+}

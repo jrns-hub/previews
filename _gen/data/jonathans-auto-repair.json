@@ -1,0 +1,67 @@
+{
+ "id": "WV095",
+ "name": "Jonathan's Auto Repair",
+ "kind": "business",
+ "group": "auto",
+ "cat": "Car repair and maintenance service",
+ "addr": "37 N Main St, Weaverville, NC 28787",
+ "street": "37 N Main St",
+ "town": "Weaverville",
+ "phone": "(828) 645-8163",
+ "hours": "Mon 9 AM–5 PM; Tue 9 AM–5 PM; Wed 9 AM–5 PM; Thu 9 AM–5 PM; Fri 9 AM–5 PM; Sat Closed; Sun Closed",
+ "rating": "4.6 (64)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiuQQZr8KCfJjs_v71YE69U-VuE__UVKkuZEqlmz-sZjZRudTMxYGhEnaeNrGkP3hVwaujvcdcxU5BU_pCXj6VO-0-UDYlm4sYv9p6w_ynPpIO8M2x2Yf7QyH9bKXCTHXgrgh59=w2455",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPTx7t90pVwrZjGMHjmQHsJ5AO5ZFuUTYi2inyeWPbQeBFGFvkyw-aQ97kVuQljt5Lw5YXD4qq1iuRjz_7JUrs4vgDWF1DD_On4XZAgmecjB-qj15TFPPfMg5xfaNJsaDi7pRdj=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMfpp7dcCL0uOWjf7R2HzWEVQb3HBzk3tVzMh0Fcp3B845FmlBMiszktjSWYmojoSxKygWKWFQh4WxZZeGBIayyzHd0Yp75XVKkMFgrMIgLWXYtd0128hihnURO_dRl-uBmugaz9Q=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN2LyguycQa7O7bReSO_w_wbZ0_3_1XYzTKhPGTEedHG2bm4hkhi3nlCXHr6DG8uvnlUDub-WNTJXvd2JQM6FxueDpllc37vbLOw4gvSFdgE3xkL42bv0XryBJ9h2uiuruJHMEn=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNKTafcv4NhiSvrwKD0f-Yjv2Newd5iGOKFOl_ap1fs6HZMIfu-7MEJnyxAB36c8critMJ4LTNnTlwlYeTGNMP0kTuIAwGsDaGYMG5iAe5z67dBJCyAgV9GZDg9Rob_kDv-Xq7XDw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNfVU1AsBcb3bYkvsHLb0SkbHr7NuhmxkAiYUq8wbkizxMshRzTNNVPwEesRWjUuJ5IhciPlpV_6vwhUm9fFEEStGXPPPsFctunDGB9qjwy0zVk-Chrtoz23_IdzLznR3UTxT3o=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMsKz-sNmWkNkc3SIwnuS201IZzhHBXIdWO3Dm0d9F4oRC26iUfekwASZV7WYSiMXTe38vm9rr-YioZ4-jTDWaNOHuxYyFhsLJb-6K3eBQJlQHQQQp-WKJK3WO2BtjEWslYzyOxUA=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Karie Salser",
+   "s": 5,
+   "t": "I would just like to thank the two very kind gentlemen that helped me out today when I stopped in for a low tire pressure warning on my car. It had already been a somewhat stressful day for me- and when I pulled into their parking lot, I was greeted with a smile and an immediate offer to get me taken care of. They checked all four tire pressures, filled where needed, and sent me on my way. So, thanks again for your kindness!"
+  },
+  {
+   "a": "Sarah Poet",
+   "s": 2,
+   "t": "Sexist or generally dishonest? I went to Rodney twice in 2023. One time, he tried to sell me both sets of brakes. I bought one set. When I moved to another town a few months later, I asked the mechanic there to check the brakes and he said they were fine. The other incident was that I bought a battery. When the battery died less than two years later (now), conveniently for Rodney, he hadn't marked the date of purchase on the battery. He was trying to dodge every possible way to replace it under warranty. First he said it was a two year warranty, and when I said it had been two years and I could go back and find proof of purchase, then he said it would be prorated, not covered under warranty. I just get the vibe of dishonesty here and I told him as much. Go to Xpertech in East Asheville. In over a decade, I've never felt they treated me differently for being a woman."
+  },
+  {
+   "a": "Don Roy",
+   "s": 5,
+   "t": "Rodney knows his stuff. Great mechanic BUT he's retiring so you better stop by and say hello before he hands of his place to another great mechanic 😄"
+  },
+  {
+   "a": "Emily Marvin",
+   "s": 5,
+   "t": "Had have my Honda towed here to have my starter fixed. Rodney was able to fix it same day and price was very responsible. Highly recommend. Had a wonderful experience. Thank you again Rodney!"
+  },
+  {
+   "a": "T Ruscoe",
+   "s": 5,
+   "t": "Rodney is so amazing fitting me in when my car had to be towed unexpectedly.  I cannot thank him enough and will recommend him to everyone!"
+  },
+  {
+   "a": "L",
+   "s": 5,
+   "t": "Rodney is so honest and integral. He always makes sure that you know exactly what is going on with your car and the exact cost. There are never surprises. He stands behind his work and has amazingly low prices. He loves cars and loves what he does. He has saved me so much money and my car has never driven better. I am sure if the other reviewer had taken his car back Rodney would have fixed the issue. Sometimes another part will defect that the mechanic could not have predicted and it certainly isn't their fault. My experience of Rodney has never been anything less than completely up front and trustworthy."
+  },
+  {
+   "a": "Dylon Zicchino",
+   "s": 5,
+   "t": "Rodney is a wonderful mechanic! He was able to get me in last minute and serviced my old 1990 Ranger quickly. His prices are reasonable and he knows his stuff!! I will certainly be back for my regular maintenance and for any other issues that may arise with my good old truck."
+  },
+  {
+   "a": "Terry Yeager",
+   "s": 5,
+   "t": "I have been going to Rodney for about a year. He and his mechanic Brian do great work and are very reasonable in their prices. Recently had a strange noise coming from the engine. It was diagnosed as a bad alternator which was replaced a year ago by another repair shop in Weaverville. It is under warranty so I had to take it back there. Rodney's price to repair would have been about half of what I paid last year. I highly recommend him. He  also gives back to the community in the form of a charity bike night once a month during the summer. Awesome people."
+  }
+ ],
+ "score": 70
+}

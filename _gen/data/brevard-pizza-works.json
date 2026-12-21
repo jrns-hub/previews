@@ -1,0 +1,69 @@
+{
+ "id": "BR024",
+ "name": "Brevard Pizza Works",
+ "kind": "business",
+ "group": "food",
+ "cat": "Takeout restaurant",
+ "addr": "43 S Broad St Unit 102, Brevard, NC 28712",
+ "street": "43 S Broad St Unit 102",
+ "town": "Brevard",
+ "phone": "(828) 577-0055",
+ "hours": "Mon Closed; Tue Closed; Wed 4–7:30 PM; Thu 4–7:30 PM; Fri Closed; Sat Closed; Sun Closed",
+ "rating": "4.2 (58)",
+ "desc": "",
+ "social": [
+  "https://brevardpizzaworks.square.site/"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAYMMdUQJM0xzI9E5-jjaHq33CSedZnw7VYvv2gB9WiU7HUwQo3ZJKrmWG0QxF6xBVJ2yZDCG-MdHji2XcebK5Az3n3CfdaW58g2oSndM6aQ47V0GbX2amykJzkkiYsEZjS55HGaYk2E8=w1207",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNNm-vw7ziB13ePyOb4llQyQYCn-K6zMO6m2KW5-rXo3NUpM_luWGb8sp_o0pK9E8NJDGVBwcfHhY8nB2O1-Jn5ZYE4k3V4NGGmFzximGXKDHSAz7zhoWrmFChtwhs28rTRjwqS_zUG-go=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPib4Ls1tGWGDc3rIWelAkSaedx0yEQljpPoSP9vwx7VD2EW7x6raEyLmyjehkSX4jo_bO-0GDHyGyTajWcy4hwPBqkj-B148RMBvefR_eM6_60ATiNy3_0_VJwKx3pW_zjJ99IFZCdsvxI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPgMmsAO9SP_ug9Pt9JqPs5vxxtAEfpuNnLEemhjDwQoAmJP03vygeMCCazrktBryAKTwFNeyTYUUJwC5OryXgj1TXGX64i3gQKnffeeLZRehGIKvB89rpU3PtwkvMLtn2XneTMc9tT0flw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNqtE8QG5moHg0elTd7TXjNswJEDUTXrPzIX-2QTJJqveUCsMEBGwehlIWRXLAlFHz8hVD4juueXFDws3TRTtAZiSEAQvTVMWDuOgGnIRz1fRSMUxlYL1PI239dVTc4aVR2JxK3uEtEzoMk=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5b7a-_9ghLvTU8rz4QVUJN3XoFUmS9m2TsyLP-UReMZ63cnymb9sdMzyQy4zqeDjHps1yrs5r4hZ_6pXyrVra3WSgBLWLOzC2V-xS06ZwWxOONI4ftVHTeOCeim4ycH0Y174TeCSjj10tEGoeyZk_MwR8INh8jSTYyQQcAk_blh_YH_xsiab6A=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5aYeGZRMLJewnrUGIyU62Z4VcSdr-lfCl7ysgtzd8e0prEOKjKAWKZGyf3HXkhZe2VVVLV4GFZC_X-lD2X-74RBHjH3oJXZsaF54cTidPxTEDhG0fKt94q2ndZLJ4C3JjR02m11pA8jQ0QE9PGu5tdKKVthlIuMdKDNNuVC-oqdyRFpo9o2BYY=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mary McNamara",
+   "s": 5,
+   "t": "Great pizza!! As a gluten free vegetarian and my husband a meat and wheat guy we found the perfect lpizA place while traveling! Eat outside and grab a beer or wine next door ."
+  },
+  {
+   "a": "Puri Chan",
+   "s": 5,
+   "t": "We have finally made a visit to Brevard Pizza Works, and now we won't stop coming back! This fantastic local pizza shop is one I couldn't be happier to support.\n\nWe got the Picante pizza and loved the crisp crust (even the traditional crust is thin - I don't know how much thinner the thin crust can be). It hardly had any spiciness despite the name, but it was rich in flavor and had a perfect amount of cheese on top.\n\nThe restaurant itself isn't something you'll find yourself spending much time in, outside of waiting for your pie to be made. The inside offers very little seating (one table was setup when we visited) along with some food and beverage coolers, but there are a lot of grab-and-go charcuterie-type things (food, books, and serveware) that I enjoyed browsing.\n\nGiven that there is little seating available inside, you should plan to eat on the nicely furnished patio out front, or taking your pies back home or to a park or public dining alley around town."
+  },
+  {
+   "a": "rob beres",
+   "s": 4,
+   "t": "Overall, the pie made me happy! Sauce was very good, crust had good flavor, good cheese as well, it had a nice bite.\n\nOn the downside, the pie was very floppy, and the toppings were way too light. Literally 1-2 mushrooms on a slice.\n\nService was below average. Wasn't busy but the server was completely disinterested. Luckily a different server stopped by a couple of times to help us out."
+  },
+  {
+   "a": "Will",
+   "s": 5,
+   "t": "We went twice during our visit here. The pizza was as good. Kinda pricey considering they are 12” pizza’s. It cost us almost $200 for 8 people to get pizza and canned sodas but our kids loved it and since we were on vacation we tried it out. I had the Fungi, my only suggestion would be to offer some sort of drizzle to go over the arugula to give it some more flavor. I’m sure we will visit here again if in town. It’s worth a try. There’s really not much here to be honest and if you want pizza, this is the place to go."
+  },
+  {
+   "a": "Mike F",
+   "s": 5,
+   "t": "Pizza and garlic bread were great. Eric did a great job of cycling the food out to feed a party of 7 - 3 of which were children."
+  },
+  {
+   "a": "Chris Donley",
+   "s": 1,
+   "t": "What a joke. Pizza was burnt and also way expensive. Had it not been burnt it would still be crap. No where close to a real deep dish. $24 for 8 small squares of trash. Absolutely one of the worst experience."
+  },
+  {
+   "a": "Kari Hammitt",
+   "s": 1,
+   "t": "Very disappointed. What we got looks nothing like what is on the website. Will not return or recommend. For the price, these pizzas were not worth it."
+  },
+  {
+   "a": "Dennis Heppner",
+   "s": 3,
+   "t": "The google pics and items from the menu posted are no where to be found in the shop. I ordered a pizza under Detroit crust which said 9x12 and “loaded with pepperoni”, I got a barely 10” with 3 small pepperonis per slice. The Cesar salad says homemade dressing but I don’t think they make and package it as Ken’s. The pizza isn’t bad over all but the dough doesn’t seem fresh, awfully chewy. I hope this was a one off experience but since I’m visiting from out of town, likely the last time I stop."
+  }
+ ],
+ "score": 64
+}

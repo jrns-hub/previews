@@ -1,0 +1,69 @@
+{
+ "id": "FL048",
+ "name": "Fiesta Foods #1 Market",
+ "kind": "business",
+ "group": "food",
+ "cat": "Grocery store",
+ "addr": "5360 Hendersonville Rd, Fletcher, NC 28732",
+ "street": "5360 Hendersonville Rd",
+ "town": "Fletcher",
+ "phone": "(828) 687-3999",
+ "hours": "Mon 9 AM–8 PM; Tue 9 AM–8 PM; Wed 9 AM–8 PM; Thu 9 AM–8 PM; Fri 9 AM–8 PM; Sat 5 AM–8 PM; Sun 5 AM–8 PM",
+ "rating": "4.1 (84)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/fiesta.foods.796"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgX_fiq_W3p3fbSn9P_oa_25MyaLH_sCFJUAGwvUb06yo34ReUDmWWR4FOMrlrwfk3DzFlsgfdY8VFTOVDz9Y9U3qLHkmovv9BiS7_Xvfyc_07eDlsC6DGvt5VLDYbwDC-FpLDcrw=w1080",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNaBILcGCCE88mV3pMfPV772MMGQ5rc9kPVnLZYLk6nEOHHT5iRSLVF26Z8QBpLymHnlT4sso-BHo5-25bYbwWsejzxFLo9bhE76wMkh01cpnvS6H4XZNl7ejGQxX3BfnRbL-wS=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOsLQ_JQSN-Kzev8O1L-ojRs6mIe3T9JfCZnnCNHLrdl5QhJ6I1JBxI7UIxuSZuY_294g-qJq2c8MysjDiHYYFRG37t7ffCR9bVSFsvqgnnmWTgMaBLm3oJ1vUde7WKfs3o3480=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMKAo2vlEsPEzS8-SFqKabv7VhSY1jfmFkvXAaWq4kICY9U7AQlbu9H8EyLFy6hSdiqtumN20rhfgoeOQmPoiELxc_BrV_yvAuafeFpRCiIGmqqr8KKcl3GDTQD6ESfjAsqrG3cMw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOmIz1zO6jH-FjhjY0W5lFvJNMn4ob_LvnzR8l4OLkrAwRNqCIsfjnk44rxl9qdUOTrec_91WNCwd4Cu8x9Qg1DaqSDZHe_AJJNMW9s_D8AxV-1XA7LFrIgN2nnvOXiW0-slo5C=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM6f1nQRBlYc0ZJzXCYgQ5AVRZ3rCkqkTF-ZkNtosapHkyD9JH3OO2vGfGHROI0h808a580ZskqoGZxbsDJhcjle6KTAiSK-kcwflT6YfsWRFaGX59EI_YbPaWt2lriidn18n-Y=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPizvQHti6DlLWu7RqjjJZ4CNKw7C9NkN2KF3jnu-WhIxBYZXcBFnWsCTdGCNOZEGteV9OnFNIQ4oh6_PGKtBjyHHRbSap19tqr2sjti2GnongZh50cxUIBc-cxjDFmrccThwo=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Mike W",
+   "s": 5,
+   "t": "We have been to Smileys for some time but just discovered this place.   The bbq chicken is crazy good.  Tacos ok.  Quesadillas were hot and awesome. One meal can feed two of us.  Local Mexican family joint that the locals clearly enjoy.  Order then sit they bring the food king and call your name.  Great salsa bar to boot."
+  },
+  {
+   "a": "Isaac Emilio",
+   "s": 5,
+   "t": "They have authentic tacos. Their tripe tacos are really good. And they have quesadillas with pumpkin flowers and huitlacoche (corn smut) which is vary rare And their salsa bar has authentic flavors."
+  },
+  {
+   "a": "Johnson Building Supply Johnson",
+   "s": 5,
+   "t": "Great place for pozzole and caldo de res .Huge bowls of hot soup with lots of sauces and salads on cold bar to add to your meal.\nBeen eating there for years and have always been pleased."
+  },
+  {
+   "a": "SaiyanSweetheart45 (SaiyanSweetheart45)",
+   "s": 5,
+   "t": "I love this place! Great food, great atmosphere, all around a nice place to visit if you want to find something unique."
+  },
+  {
+   "a": "JoeRocco Falco",
+   "s": 5,
+   "t": "Great food, Savannah hooked us up with great service! See you guys soon"
+  },
+  {
+   "a": "Jorge gonzalez",
+   "s": 5,
+   "t": "El Toro is a great small restaurant where you can find actual Mexican food. This is not texmex or calistyle food. This is actually Mexican food."
+  },
+  {
+   "a": "Jesus Castro",
+   "s": 5,
+   "t": "Best food around town, will find almost everything you need here. Specially for us that really miss our Mexican roots!"
+  },
+  {
+   "a": "IsAaC",
+   "s": 3,
+   "t": "Food was great but terrible customer service, the girl on the register (her name is fany  on the receipt) was so rude towards my mom and also rolled her eyes at her."
+  }
+ ],
+ "score": 72
+}

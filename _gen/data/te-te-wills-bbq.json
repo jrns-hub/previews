@@ -1,0 +1,70 @@
+{
+ "id": "MG001",
+ "name": "Te Te Will's BBQ",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "2549 Soco Rd, Maggie Valley, NC 28751",
+ "street": "2549 Soco Rd",
+ "town": "Maggie Valley",
+ "phone": "(828) 944-0002",
+ "hours": "Mon 12–8 PM; Tue 12–8 PM; Wed 12–8 PM; Thu 12–8 PM; Fri 12–8 PM; Sat 12–8 PM; Sun 12–8 PM",
+ "rating": "4.6 (203)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/61568077689488",
+  "https://www.facebook.com/profile.php?id=61568077689488"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WgnZPDi-2WpUguoJ-oTY4ZMcH77p4E7qvCUx-ibR3--MaSOxCGn19leqxhxNu4lzvQu5wZtogQLmsKvllfjl2yK-pE1xi5NfqGtTAq9EsblMIabmOhRgDjKQumpqRgqSlWBURkcTq0ALU8=w4320",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPMHSWNy1eagqxxo-KyeFqxPsdT1J2MBSshASOb0FzzKWKhpLnITSpOCGaHkErjxL6_0r9NvdgrDID7DkuRloES-r-1qHXQTUuQxodvxqEGxkmM8Gm3--vw_W43obuCd87FI9aAToAFxp4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNe5b9RWqRpuJzQoje2y0T2SzLEJulHCGgnkk_SFJ3YeQnADOUDsT_clN9DW9rN-3fbwo1UFGj_c56jiUjeHo_faTCgrANXhFAptuhRaIhbcrA1HfZq6vyrU6Zy3VrA55fNR5Jtv6ugl6ve=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNL_aVA-dJETRj-8Uxi3cXMYVr9ewBVWdn6hFjm6ysZz-AIjayBVgC96x7H9wWC_Wc55VrRXlQjRsqjXQGjaTj3lK9nVFpeSy7J5TSlmBSgcqP6Mq44YhD5TmwlmDfBxtA8rcG_9yigwWiw=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNbzMSXa1GOkWtWrgO-okcpLERe4EuJPrcTBnaIWcvgv1XaZfAiufoACjidC8WU5IVQ1y-r289T93VSfz97Qn6Jwv1pPLGuMzwX32oi8LBHZLCLTEyENv-uROK0GV9vkuUjzZQs37tpDUiB=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNGDrdjPLWZqAWpuUEIZtE4UNUWHI1KG0v_VbZncP8pBw0DI7xkX5QNyDfvlXRqTkij3OXDKDIrDhMrOa3YBHb6EkUYxTaiTOQqVoR5MreRVtAcnX4Fga4nnKMBdTcVNmdinMOCfkBbMyI=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOzZxG7ebSPungDibENeu0rcUBs9CAYPLv52YgeWa611iZBm8egMbmiNqLBgIlIHck-rZ2_3TQKj9H6GCK9CdvqZthdrn_tGU3XJzB-aqE5xOgeK-v7gEl2NaoDdVGOjWiZaZClgCU1we4=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Susan Reece",
+   "s": 5,
+   "t": "Hands down more food than you can eat. Here is the skinny, the bbq pulled pork was tender, juicy and full  of flavor. The cream corn was so good. Although I really thought it was going to be more of a casserole it was cream corn, but yummy. The coleslaw was a bit too salty for me.\n\nAlso ordered fried pickles they were crunchy, peppery and very good.\n\nHubs had the brisket it was tender and moist. He said the baked beans were one of the best ever had.\n\nService was friendly and place was clean. Hands down recommend.  Oh and the pickles we cruchy and yummy."
+  },
+  {
+   "a": "Ester Skrypych",
+   "s": 5,
+   "t": "Absolutely delicious brisket sandwich with an incredibly generous portion of meat! I actually had to eat some of the brisket separately before I could even take a proper bite of the sandwich. The bun and creamed corn were delicious too. Definitely come hungry!"
+  },
+  {
+   "a": "Eddie Hendrickson",
+   "s": 5,
+   "t": "Passed by recently and didn't recognize the new business. We decided to celebrate our second anniversary by enjoying a BBQ dinner. Looked on line and saw they offer Beef Short Ribs along with other smoked meats. We ordered these along with several sides. The ribs are wonderful. And the portions were ample. We're definitely going to make this a regular choice for BBQ in the future. The restaurant offers both porch dining and indoor dining. The service was fantastic and our server was perfect. I highly recommend Te Te Will's BBQ. The owner was great and visited us while there to thank us for our business.\n\nWe had to try out the smoked chicken wings. You get ten pieces and two sides for $18. The wings are perfectly smoked and the sides are amply sized. These are my favorite wings of all of Haywood County options in my opinion. ❣️"
+  },
+  {
+   "a": "NSA",
+   "s": 4,
+   "t": "Really enjoyed the fried mushrooms\nThey were out of the Mac n cheese brisket balls but the idea sounded great\nBrisket and pork sandwiches both huge and decent\nPork was smoked well, but sauce a little too sweet\nBrisket was also a huge portion but a little overcooked\nBoth had a lot of sauce which made the bun soggy and fall apart quickly\nI do like their variety of sauces, peach was interesting\nDog and pet friendly seating outside\nSome booths inside"
+  },
+  {
+   "a": "King Chris Moneymaker",
+   "s": 5,
+   "t": "I got the pulled pork bbq samwich with fries & a side of Mac & cheese , didn’t even know it came with Coleslaw so that was a nice surprise, the waitress/and the Owners were hands on there everyday, very cool people and such big portions , they definitely don’t let you leave Hungry! I highly recommend this place if you’re coming through the area!!! Btw :my tray was $15 so truly a good value!"
+  },
+  {
+   "a": "Craig Madill",
+   "s": 5,
+   "t": "Great brisket.  Truly Texas style bbq but southerly style.  Might be the best bbq I’ve had in 5 years.  I just went to Austin TX, tried several nationally recognized bbq joints…. TeTe Wills beats all them , hands down."
+  },
+  {
+   "a": "Daniel Schiavone",
+   "s": 4,
+   "t": "Great lil place, small one-off place that smokes out back. I was there for lunch, so it's a smaller menu. The pulled pork sammie was friggin huge, don't waste time and space with the bun, you'll need the space just to finish the pork, and I still couldn't. Very tender and tasty, their spin on mac n cheese was good, as was their coleslaw. Had breaded mushrooms, can't really do them wrong, tasty they were. I'd love to go back for dinner, the menu is much bigger, another time. One server is very busy, super friendly."
+  },
+  {
+   "a": "Jim Starley",
+   "s": 5,
+   "t": "The Chicken wings were absolutely delicious!!! Pulled pork had a great smoke flavor and was so tender. The sides we had were delicious as well. My BBQ go to!  The staff was kind and courteous and service was perfect.  We loved the atmosphere as they treat you like you're royalty!!!!!"
+  }
+ ],
+ "score": 72
+}

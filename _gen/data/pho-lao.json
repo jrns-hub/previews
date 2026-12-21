@@ -1,0 +1,67 @@
+{
+ "id": "MO058",
+ "name": "Pho Lao",
+ "kind": "business",
+ "group": "food",
+ "cat": "Restaurant",
+ "addr": "1239 Burkemont Ave, Morganton, NC 28655",
+ "street": "1239 Burkemont Ave",
+ "town": "Morganton",
+ "phone": "(828) 391-8234",
+ "hours": "Mon Closed; Tue 11 AM–3 PM, 5–9 PM; Wed 11 AM–3 PM, 5–9 PM; Thu 11 AM–3 PM, 5–9 PM; Fri 11 AM–3 PM, 5–9 PM; Sat 11 AM–3 PM, 5–9 PM; Sun 11 AM–5 PM",
+ "rating": "4.6 (324)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8dDutMVdVGUWBFVDn9Z2wh8QP00pW0cdIHl93-qvJEI5uDfg6QjfbpgWHYzWRtXM0eIqmD1LVQfCHHmEc1eLK3ZVf05sIyEnluqPQQQuZy1wLlDx4R0mM9woDlijeiNlIkpYQWgHWRnM=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPchJz0VnnCkPYGf8Wpqc-jobXFqioC05nqrXsELpl0v_ib1tb8fIGWwBPsdQr0VRhvT0uoIp9X7SEapKN7sv6Jl4UzFdhvy9K9iRvodb4xHsqp3LVYL4vKgHjpxyvQQ1-TTLhk-rlGuIc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPKK7FnTiQ8r78Wx9GNoLRUk902ZyevyDDHskknZGSRUhPmBQQcW3R7ErBQtc__nD7abMCnpoRwJIWAQVLM5xnk1zl_8as1e_7dPjePPCHHqPAA35taON_KvMVw2kXTtXoKN4IeaAFbl8s_=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOIYGmN3IjPYfSBWg9G_SXUSrxMMJaanaZu_K5aiy2t53KxCXzQiSvakHTpT3m6XW-Rl4mKjyusjt6zYopk1gFE8116uPV1xo4AWQEXOX27LgszcDekH-b4hzSH0VCukganUcmeMkh6cCU=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNVb9FfDB4z2ihv5YspqdGSUR5-k1OJyBUKvqBe3xVtjlmsTkIfivCUugw6zWuQi139o1OLfjii-utRnULxpuvwdwdELTA0cqd68J2SiDCcVUkTeNJF9Df4VnwDt_TTIvYI5qlQQMIH5mEq=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPusfpqWr6N8D8aXlkATFW7HWrhH8QWghlA1haOi-JCbyb2_US1nYfLq2b0K1LCUuvIJ5hxNO60DDdqlDnhMDt6HMqEtJKpYs0z_6rP1VKYt4GjPAu1x6DCVIzfFi5-8sofwnB7Vd41xLOy=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMh1VZN7XBEwCxT_afXaw-j5iXVUmA_PKlN6EF1mkP61BL20vOoalY2eT2RMEc_C1pYjttswOnrnFuZJ-ppYiSyIFF9rbT262Kr7r26Ic9yeOlpekOhKQdBlTXqsfAupZdm6mn0Wh4ykI2X=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Griffin Cate",
+   "s": 5,
+   "t": "This place is definitely a hidden gem for the area. My friends come here twice a week and I went along with yesterday and the food was delicious. Staff were very sweet too. I had the Lad Na and my wife had the Hawaiian rice and both were so good! Portions were huge too. Nothing to complain about, atmosphere was great too!"
+  },
+  {
+   "a": "Alisha Smith",
+   "s": 5,
+   "t": "Usually I dine in which is always an amazing experience the place is very cozy, welcoming, and the staff goes above and beyond. But this time I ordered it togo, fully prepared for at least a tiny downgrade… NOPE. Somehow it was just as incredible at home as it is sitting in the restaurant.\n\nPerfectly cooked noodles, that sweet-savory-tangy magic sauce, fresh toppings, and just the right amount of heat. As always, the owners are absolute gems. You can tell they truly care about every dish that leaves the kitchen.\n\nI absolutely recommend this place for dine in or take out."
+  },
+  {
+   "a": "Daria",
+   "s": 5,
+   "t": "AN AMAZING RESTAURANT! I absolutely love the waiter, she was so nice to us and patient even though it took like 15 minutes for my mom to decide which food she wants to try. Everything is so clean and bathrooms are big. Meals ARE GORGEOUS! Bowls are big, with one bowl of soup you can feed 2 people and one kid. I definitely gonna visit this restaurant again! Go there and order something, worth it!"
+  },
+  {
+   "a": "Mariah G",
+   "s": 5,
+   "t": "Great egg rolls, Pad Thai, and Tom kha\n\nUpdate: We consistently return to Pho Lao for great food! The Pad Thai is always wonderful, and we really enjoy the yellow curry soup, too. Our first time trying the fried dumplings was good."
+  },
+  {
+   "a": "Locke White",
+   "s": 5,
+   "t": "Delicious Pho, highly recommend.  I had the Pho Savanh and the broth was rich and flavorful and complemented the beef and rice noodles so well.  I wish I could give more stars.  Will definitely be back!"
+  },
+  {
+   "a": "Joey Miller",
+   "s": 5,
+   "t": "Some of the best Tai food.  Tea was extremely sweet but everything else was amazing including the service"
+  },
+  {
+   "a": "Meng Thao",
+   "s": 4,
+   "t": "Great restaurant. Love the price. Thank you for thinking of affordability.\n\nOpen concept seating. Little tight but it’s not too bad as long as you can remain focus on your own table 😎.\n\nService was good. Good was great. The Laab was awesome. It’s hard to find restaurant that makes bitter Laab. Everything else was good as well."
+  },
+  {
+   "a": "J",
+   "s": 2,
+   "t": "Not impressed! Barefoot customer in here.\nThe pho had 10 pieces of brisket that were mainly fat - see picture! Springrolls (fresh rolls) had coarse hay-like chicken in it with purple cabbage and lettuce. No cilantro, basil or mint in it! Mushy beef fried rice. The minced beef, ordered it medium rare and it was so salty!!! When we got done with the appetizers the untalkative waitress literally tapped the mini plates in the trash and gave it back to us to use for the pho servings from the big bowl! How rude and unsanitary! Eggrolls were super oily! Their saving grace was the papaya salad but even that was mixed with carrot shreds as a filler. Dont care to be back!"
+  }
+ ],
+ "score": 66
+}

@@ -1,0 +1,67 @@
+{
+ "id": "HV107",
+ "name": "Dixie Diner",
+ "kind": "business",
+ "group": "food",
+ "cat": "Diner",
+ "addr": "1724 Brevard Rd, Hendersonville, NC 28791",
+ "street": "1724 Brevard Rd",
+ "town": "Hendersonville",
+ "phone": "(828) 697-5025",
+ "hours": "Mon 7:00 AM – 2:00 PM; Tue 7:00 AM – 2:00 PM; Wed 7:00 AM – 2:00 PM; Thu 7:00 AM – 2:00 PM; Fri 7:00 AM – 2:00 PM; Sat 7:00 AM – 2:00 PM; Sun 7:00 AM – 2:00 PM",
+ "rating": "4.4 (816)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8WjmdN4fP3QOA9yafnNeGSlWcEhZf38Kk_23RqdCCS7aLadKwMgJIRGwDQmBR6zBmDcLqfBm-7W4t5pTxJ6QzTtb0LphOULNqwXvfFmDrwa9cN56MNXne5PI1G9blUFmWKr3n4cqHQ=w4032",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMnbhjAuvL9IaP1uDyyPbpnY403dw3dXUN5RPKAvLUCQDty7FsfQjVGV3FQ05fOw7QMcg4y1h82gjTSdB3aVp_iHCj2cls18K_Q6PirqO2EB3SegfCejmSPBxXOl8qm9qYM_hJ6KQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOpVIzw6vG-bZYGwbEFFnrRKW-o6xRbztxtSofihAJemvTERg16B6Bu1CgsGbXoINQVcqNS_5GW-Q2hrUnenI1F6rS1k8WNHcFGVJ4BZ_UC3rI23zvFIookR5fDlu_21Kf51XI1=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOrNgqyhI2GSOyaZhKN5AZAGiHElswNiRK0BPhW1Uk0LyECvsqNMmXGPMBcnxXYJbhOeldVsKyGJv0KU7l9FDK40PgUFIi0fgNqt86GmHrn7BZtKXgaoUs2kuh-MzU7tDh5inZT6I1Lb7pq=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO8uibtEfnLHvH-xMbM-NAJBjiCCx874cbDHQwltUukHCKlIPk_2oVzJuujpFIA50wyrsGtKeXEj5G-pOlSG0vFQBz8L58sNRA08_ylEdIh-aslAA_haXhCe7TBIjKwzASHz0H1vAySbixr=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPiUqUbCstQ68ylcbTpCKqGUSdsCF3opuPhWVthh6VO8SO_9UC1uYO8wFuNNp_xOVqpUYQsE38POeHZ3KDo6jvdz548fSegfg1BQuVVIjoSHH8OFRlzd1dCTEMe8cMx9if-hsCAZhLJwhOA=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPZwHR_6PtiNptXtPeA2LfJc5IHGCzA0XHf5E9nGt49TWRDmQOBwcZa3yKlCosrc30Q5SY4KrtZD9gLjl8eGbWLm8hVHwLHuujoz8IDyEbC4ZBpQ2XT0Usx83r-VGCqSP9Vwn4=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "The Asheville Googlist",
+   "s": 4,
+   "t": "The coffee was piping hot and was refilled graciously. The warm, pillowy biscuit was the perfect vehicle for butter and blackberry jam. The home fries and omelet were skillfully prepared and went down easy. The atmosphere was nostalgic/eclectic."
+  },
+  {
+   "a": "Rob",
+   "s": 4,
+   "t": "First time here and man the breakfast was very good. Our server was very attentive and very friendly. Cool little mom and pop joint. Definitely worth checking out. I will be back 100%."
+  },
+  {
+   "a": "Gwendolyn Judson",
+   "s": 5,
+   "t": "Our first time at Dixie Diner and it won't be the last. It was a busy day but everyone was upbeat and friendly. The cook was singing at one point and noted how well our server was doing with the busy day and some of the items on the menu running low. That thoughtful energy carried through to our meal. I am an over medium egg person, my husband likes over easy. We rarely get eggs that are notably different and we both had perfect eggs. Delicious biscuits and gravy, fluffy pancakes, garlicky potatoes, and great coffee. Wonderful start to our day. Be aware they are sometimes cash only."
+  },
+  {
+   "a": "Donna Blythe",
+   "s": 5,
+   "t": "Dixie Diner is one of our favorite breakfast stops when we are visiting family in Hendersonville.\nWe love the food- especially the homemade biscuits- and the service is great. Reba is very attentive and kept the coffee cup full.\nIf you’re traveling, make this place part of your meal itinerary.  If you live nearby, Dixie Diner should already be one of your regular restaurants!"
+  },
+  {
+   "a": "Crazy",
+   "s": 4,
+   "t": "Really great diner. Service was amazing. The server made us feel like we were a regular. Food was very good and not too expensive. The only downside was the ac was broken and there were a few dead flies on the window sill but I dont mind it for the service and food. Oh and the bathroom door didnt lock well. I forgot to let them know that but thats on me. I will definitely go back even just their pancakes!!"
+  },
+  {
+   "a": "Ms D",
+   "s": 3,
+   "t": "We have loved the Dixie diner for years. We live in Waynesville and go there every three months for breakfast when I go down to Hendersonville for doctors appointments.\nWe went in this morning to get our regular breakfast, and they were playing Mexican music. It was very off putting to hear that in an American diner.  I mean, that’s fine for a Mexican restaurant, but a diner? Evidently the cook gets to choose the music and it was not enjoyable, and it was way too loud. The food was OK, but evidently they got a new cook and I’m sorry, but it was just not as good as the former cook. I guess you just get used to having the same exact kind of thing and it just threw me, not in a good way.\nWe were very disappointed because it’s been a mainstay for us for years. At this point, I am unsure as to whether or not we will return."
+  },
+  {
+   "a": "Jensen Beaty",
+   "s": 5,
+   "t": "Awesome little spot for some great food! Ken and Abby took great care of me. The bacon and sausage links are unmatched! Truly the best I have had in this area. Just when I thought I was finished they blessed me with a free side of grits topped with gravy. They were phenomenal. I wish I could eat more carbs currently because if that gravy was any indication the biscuits and gravy must be to die for. If you are looking for a place to grab breakfast or lunch give them a try! My pictures of the meal aren’t perfect because I started eating before taking them."
+  },
+  {
+   "a": "ED",
+   "s": 5,
+   "t": "This is a typical mom and pop diner, nothing flashy, That said there food Is Not typical,  there burgers are FRESH beef not flat box patties, and mushrooms, onions and other vegetables are fresh,I got sausage feta goat cheese omelet, it was great the cheese was fresh bold and delicious feta was not store bought. We travel 30 minutes to eat breakfast there ,Saturday lunch try it for yourself"
+  }
+ ],
+ "score": 66
+}

@@ -1,0 +1,71 @@
+{
+ "id": "BU102",
+ "name": "Alexandra's Closet",
+ "kind": "business",
+ "group": "retail",
+ "cat": "Store",
+ "addr": "230 E Main St, Burnsville, NC 28714",
+ "street": "230 E Main St",
+ "town": "Burnsville",
+ "phone": "(828) 536-5044",
+ "hours": "Mon 10:30 AM – 5:30 PM; Tue 10:30 AM – 5:30 PM; Wed 10:30 AM – 4:00 PM; Thu 10:30 AM – 5:30 PM; Fri 10:30 AM – 5:30 PM; Sat 10:30 AM – 4:00 PM; Sun Closed",
+ "rating": "4.9 (59)",
+ "desc": "",
+ "social": [
+  "http://www.facebook.com/alexandrasclosetconsignment",
+  "https://www.facebook.com/alexandrasclosetconsignment",
+  "https://www.instagram.com/alxcloset"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg5LlY3rJq3wE3vokMBZjYltJO-rsHx5uKwp3H8m1mLAo_xoqRUpsJNnrlV8g-yvHuPnPeF3sw3jt5e9EvKDjviOAe-fQpMx2dIoyuwge_M1gmQxRpQZFpsHuBSFGDD84KBOok=w778",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP5I7HEQ0skGCsX2u-26cJJgEvf-MQ5vRz_rMZVl0hx1mMxgSv9oJ9AUDk6CsdYWvBF_gWdGpuAqg_cun2ZZ9u0VmaAgn24kDTeoEid8KzhyBvpRVcdZf1QI_TZ5TljSDVeqZ8=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNRgbjn5bvYaQ5HhcDmwZsdGJ3bRvyrQwYhJlQG-JBE7f2USJQI4G-HCxRHdv12EUupTz25UZMcn9pyLUGuoZxZXdwI355WfBsJxsuafk6VtaNUnS-KjOPwGsNp2TYQy09OAGE=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMgPgIsCQaLWPWshiI8qzVZITIyAQEmh94EBnNZkNOLXMYcIOs42Xq1ic6cKmOPFAcyg8Qz4S5wju1qJ6ODIs69qncIezTh6yCW74SW0MHH3a__mPJOZvipcBaXgrnluyDzSTY=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOeKlF5q9hgIQN2Feq7OhvCAwB7uLkMaco00-eTzEDvb2Lue2O6faI4XUBnX-iaodRQ3Rfq47GYhfeSiTU5tST3Gnpry-p2ApHElZo1kcR3HaXQenID6Bjh3_LiFc92zIpK0AmS=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNxUsZsUpWIQqXx0tT46-1V-_HKEzeY0JErMsJt0rtIhIziQgEZ8vLP8i4lIMF95JTTk531r3E3Lwi87mIUUtsa3lw6VL9IFyP7AFGctKqNuaWwKqMcHn6snWOAO0USFlqltd_eXg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOMmps2fqDo-k8VyPEfJu5BI99bgLXYjH42vNItxL-7xLe0m-vjvtNXp--yJPu-vVCLtwzP4B2mROSp0QbC9o3_EfyUiCv405IP7Z4zHb4wmkMkO7YM0V2olCTfE-QbC9xR7D565g=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Nic Nee",
+   "s": 5,
+   "t": "Very pleasant shopping experience with a welcoming atmosphere and amazing variety."
+  },
+  {
+   "a": "Jenny Waters",
+   "s": 5,
+   "t": "This is an awesome consignment shop! Alex has great taste. I love how she helps me find clothes while I shop. Last time I went in I wound up buying a whole outfit right off the mannequin and several pairs of blue jeans and shirts she brought to me to try on. The shop is beautiful and in a great location with Rescue Dog Cafe right next door for coffee and muffins. Great prices and selection. Highly recommend Alexandra's Closet!"
+  },
+  {
+   "a": "Katelyn Kilgore",
+   "s": 5,
+   "t": "I always find just what I need (or sometimes just want!) They even have a decent selection of men's clothing so my husband usually finds something as well. The dollar bin is fun to search through :) Alexandra and her family are very sweet."
+  },
+  {
+   "a": "Louise Wheeler",
+   "s": 5,
+   "t": "It's a wonderful place to shop. Everything is so orderly, easy to find. No trying to squeeze in and around clothing racks to find your (don't need but gotta have it. thing either. Carolyn and Alex are wonderfully courteous and friendly."
+  },
+  {
+   "a": "Tami Stewart",
+   "s": 5,
+   "t": "Great for stylish thrifters. We enjoy browsing Alexandra's fashions in the front room for everyone in the family. Than checking the backroom for furniture and home decor. You never know what treasures you might find."
+  },
+  {
+   "a": "Hudson Benson",
+   "s": 5,
+   "t": "This place has an impressive selection of rare treasures and high-end items at incredible discounts. Alexandra found me some items I'm going to love for a long, long time. Highly recommend checking this out!"
+  },
+  {
+   "a": "Rachel McGinnis",
+   "s": 5,
+   "t": "I absolutely love this shop! Name brands at great prices; the ladies who work there are so sweet and helpful. Definitely one of my all time favorite places to shop."
+  },
+  {
+   "a": "Caroline",
+   "s": 5,
+   "t": "9 times out of 10 I can find something to add to my wardrobe. She (Alex), is super helpful and personal!\n💛👗👚👖👟👠👡👜👛💜"
+  }
+ ],
+ "score": 72
+}

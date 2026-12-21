@@ -1,0 +1,69 @@
+{
+ "id": "MO006",
+ "name": "Silver Creek Restaurant",
+ "kind": "business",
+ "group": "food",
+ "cat": "American restaurant",
+ "addr": "Catawba River Greenway, Morganton, NC 28655",
+ "street": "Catawba River Greenway",
+ "town": "Morganton",
+ "phone": "(828) 438-1772",
+ "hours": "Mon 5 AM–9 PM; Tue 5 AM–9 PM; Wed 5 AM–9 PM; Thu 5 AM–9 PM; Fri 5 AM–9 PM; Sat 5 AM–9 PM; Sun 6 AM–9 PM",
+ "rating": "4.3 (1187)",
+ "desc": "",
+ "social": [
+  "https://www.facebook.com/SilverCreekRestaurantMorganton"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-BMtEgCYpivNkzwQyyEtJ7MXKje2ntbU428q1NoI0Zhp1VvD-1jvZYEKyqb9C_HJz6IZBCjzSAEaFqoJuHVB7vxeId6jEvkoSz--X_HD3F0pAougzGe4fxYYgh3rz0Dd1HNfs=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvM-SupzVANHqBo7SWRAJp5SnLIGj3s3EYrEuyyxbi7HRAr0FMDYuczom_x0_uz-DxieweTJllBKMtrjn8E0U3lXS7SMF0piGGer_Hh4ByBYbnjU1XI750evuXq_emIlgwVSk0Ai=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvO6PETSXZ8iA1hQ7rRgNl2yY3k65oAstDaDfQg81Kk8pQX4HKcbcJsIHqXd6vJTzaEDA31FfEn_k641ZYkkbWN0J6UTkRgNHk7NNqam-nyVKT6Yrg-JOZHUVK8OIzggzvPg2vj6fK6nTjWX=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNshh-xrvuzrh4ZG10a1S_qao-ty3E51fh6h49YSSup0GVLgqgR1ZX1TaM6SqkeOyS6zzE5R2HmA5D7ouih1FMLuVt3eklSaaxEYzAWc7O3kjgnsQezUbcuz4DcUUaqE6POpWvEyg=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5a7y43Kv6brAziDJEeYYbpI7_ReoIuy2rJk_Yc4ErK0Rt7mvWkqkdntJYIl30jr7QW8zsQpeN-MMWV4GfTwqHhV_nh-FlQzm29Wc-25J7P6WVjFX_961tcTHEp8clkL9tid_5to2pt3i-f_hzPRmb4C6x3MxfQTdB5DXDlsb9X-dDJPB5E22MXeyA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5Ypp3RVKIrRy5XlUYHYDHbAniEGqmbTOKtxZynMUqpkicrLTg_6MH0qxDeoIlZZrrn4JZcSUpXEaR3djRMGjpX7eibA6H5L_pD53hA_LqefGOW6F4vtJYu0RDIrkORSsuNvq8BfpQ0JIm025Ov1IV3OZVZ2eGSp8VWGAC86E3oG5dtrNvF1s9mH9A=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvMLP3OtJgIme6IT-Op3cVOFRo7CrEr2Rqf0bGq_docsR4o9AxSB29B3F2jmY2WjpJiIQNWOtGSKCf93BIxfn2xf8LrKsW2Hz-Krb0SLrx4eBAGgTxgaz2RYem6Z6ZM--3i2Tj8=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Andrew Latchford",
+   "s": 5,
+   "t": "I stopped in today for the first time. Ordered the meatloaf platter and enjoyed most of it. The roll was very dry and the coleslaw was not what I’m used to, the meatloaf was hot, and the potato salad was good. I added a sweet tea to my meal. Staff was super friendly both while I was ordering, and while I was seated at a table in the dining room.  I felt the prices were very good for the meals and so I was not disappointed in what I paid for the food I received.\n\nThe eating area was clean and well kept. The atmosphere was very calm and quiet. I enjoyed overhearing the conversations from the staff on a Friday night when most of them would probably rather have been somewhere else. To hear people enjoy enjoying themselves at work in a restaurant situation was a nice change of pace from many places I have been. I should’ve ordered dessert, but I did not.\n\nIf I’m in the neighborhood again, I would definitely consider stopping in. But living 45 minutes away doesn’t give me much opportunity."
+  },
+  {
+   "a": "Faith Byrd",
+   "s": 5,
+   "t": "You won't find a better drive-thru made to order breakfast.. seriously, I go here way too often. Everyone is so nice and its consistent and CHEAP!!!"
+  },
+  {
+   "a": "Gregory Calloway",
+   "s": 5,
+   "t": "One of the best drive thru restaurants for eats. A local favorite for many years.  For a small restaurant it has a large range of choices. My favorite for a livermush and egg sandwich.  Prices are good and portions are generous."
+  },
+  {
+   "a": "Westin Bridges",
+   "s": 4,
+   "t": "I think the food is absolutely wonderful and tastes excellent! I'm concerned about the service because my family received incomplete orders on multiple occasions. I'm not sure whether the issue is due to the service staff being slow to understand the orders or because we left before the full order was processed, but I feel it is important to mention."
+  },
+  {
+   "a": "Ian Joyce",
+   "s": 5,
+   "t": "Show me a restaurant where you can find good, southern soul food at these outstanding prices, who also know what the regulars want. They know their people by first name. Loved the omlete (comes with cheese, ham and sausage FYI), pancake, and egg & sausage sandwich 🥪"
+  },
+  {
+   "a": "mark guzman",
+   "s": 1,
+   "t": "Was excited to eat here but that quickly turned to disappointment after I got my food. Ordered a combo cheese burger with fries. Fries were cold and soggy. Burger was cold and didn’t taste that great due to lack of flavor. Honestly started to make me sick so I only ate a little bit of it. Meat loaf we ordered was cold and green beans tasted canned. Tried the “homemade” peach cobbler thinking there would be some redemption but the peaches tasted canned which is ok I guess but for the amount and the price, ridiculous. I don’t know, maybe just depends what you get here or when you go but it was NOT a good experience especially considering the price you pay for this stuff! Should be consistent no matter what time or day you go so something has to change"
+  },
+  {
+   "a": "april Shuping",
+   "s": 5,
+   "t": "This is a great place to eat friendly atmosphere and if you go to the window, the drive through, it may take an extra few minutes, then somewhere, like mcdonald's. But it is well worth it. I always get what I ordered. It's always hot and they never forget something. For drive through a restaurants, it is the best one in morganton. ❤️ If you ever just get in the mood for an ice cream, they have anything you want and it is always amazing."
+  },
+  {
+   "a": "Gena",
+   "s": 5,
+   "t": "Traditional American food from the good old days — nothing fancy, just fresh, good food served the way you expect it.\nWe had two full breakfasts with drinks for only $13, and the value was absolutely worth it. The food was cooked fresh, tasted great, and the prices were more than fair.\nThey also serve hard-scooped ice cream, which is getting harder and harder to find these days. Places like this are few and far between.\nI was very pleased and will definitely return"
+  }
+ ],
+ "score": 68
+}

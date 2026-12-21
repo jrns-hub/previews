@@ -1,0 +1,67 @@
+{
+ "id": "AV116",
+ "name": "La Cocina Sabrosona \"Food truck\"",
+ "kind": "business",
+ "group": "food",
+ "cat": "Mexican restaurant",
+ "addr": "332 Weaverville Rd, Asheville, NC 28804",
+ "street": "332 Weaverville Rd",
+ "town": "Asheville",
+ "phone": "(828) 707-8612",
+ "hours": "Mon 11 AM–8 PM; Tue 11 AM–8 PM; Wed 11 AM–8 PM; Thu Closed; Fri Closed; Sat 12–9 PM; Sun Closed",
+ "rating": "5 (14)",
+ "desc": "",
+ "social": [],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Whr2t6vYuSTTENmr7JWg9O2Et-nP1kAAwKnOwl2L4RLXn1HbfvEqXIsvwEHvBy0wWR-c5MTIXfozogU2I9ELHYjDaPosXEPnLW2zNB7jWMsSQKVcIb-mZxpuNcyRApUeqnSciHhwqXO0HQ=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOWMgFaB3I6VLDaHvlwXGyeuejY9RGjSUPdOHIQWqMLz2-YLMMYfIW72KyLuw7pdTjB_7TQa9PDEDK5S-3C-FA3xrbutjGsAdPTKQ1Y9ZgXwt8mCCm2ifi-1XtZAL9MPxuWUM8Wh0AMMj4=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNu28UQhPRdCtL__UwlsyaL90TywppsON2RxrA52KlEZyDoIHg7cmf35mY_P7cbfOzvfOoCLiR4zCvVxFpNEo8w0mL86-HM_SwFLE9sGUEsWoNKK8_1vr2LZZKH9YpaIDnJef22IXCHjvXJ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN5vfiWYQUQ9R7NFMq9kBSlPBcXUoCp_iEHTSs2yQGXiaMtyMrFocYeYX31CAQFWFH1i5GcYHzBYNELuIfv53bmI7YjTJUF8Vae-VTZbM4b3kfNQwqGVV9k3Ep74El9kv04Px0USeyx8zQy=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNvSvp_ja63BMR6QdhAKHsoV2pX61oXOE_8aBWjFk5E-_If9kknl821TkrdXqZcXINVNYY6F_e_C4PZnF2U7xR1IjlSfFh4DogBgpuwSVnXZbfAMqBD1WZa3PFaimKGyd3P48IoyEP4x3I=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNWp5GvAasSglOY1iWlYKQpX7taORiuIGQK12XRO8iVeVUCzNhSnn5L8MhVlVWSgBvV4D8ZpDSnDau_-ftdjH0g2a6M2PMA-wSsFqv2aU1agpWWA8gDmrtc9gwSJ-6UPmPRvrW57m_XAfsc=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvN7azA1PBT5UYptB6AFXdHKrs2H2j-dmEqbEHLCQdN_NC0A20TpuW6UZxRQ7-9oZ1Uwrz1ITJ4eIuiAu89aau-5Y322LIdvCCyZK5Cxq8IF4PKljJcFkRNVLf9s--QxPnuBP64lukizgnA=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Paul Marich",
+   "s": 5,
+   "t": "Wow. They have some amazing food! I would eat here everyday. From Mexican food to American food. It's all wonderful.. I recommend the cheesesteak, cheese burgers.  Tacos, burritos. Omg, it's all so tasty."
+  },
+  {
+   "a": "Luke G",
+   "s": 5,
+   "t": "Cachete (beef cheek) and the verde salsa so far are my favorites. Food so good I had to return tue next day for round two. What a lovely family working the truck as well. Thank you guys for feeding me this amazing food made with love."
+  },
+  {
+   "a": "Jennifer Shortt",
+   "s": 5,
+   "t": "Amazing food! I got tostadas with beef, well done fries and my husband had a surprise me 🤣. They were 3 soft tacos loaded, each with a different meat. We should have taken a picture before we dug in but we forgot! Service was great and fast! We live about 3 hours away but travel down for vacation in this area often we will definitely be back!"
+  },
+  {
+   "a": "Alex BC",
+   "s": 5,
+   "t": "I have been by here twice since they recently opened and have been very pleased. The first time I had tacos, which were excellent. Their salsa are great. Had a chicken torta and was very impressed by the portion sizes and value. Operated by a very nice family. I’m looking forward to trying everything on the menu. Definitely recommend checking them out."
+  },
+  {
+   "a": "Catie Templeton",
+   "s": 5,
+   "t": "I live nearby and I had to stop. I got the pastor tacos and the chorizo y papas tostada. ABSOLUTELY AMAZING. The people running the truck were super nice and welcoming. The pastor tacos were to die for..the tortillas held up perfect too. All around great food and a great time. I got both the verde and rojo salsa, the verde was INSANE amazing."
+  },
+  {
+   "a": "Maria Covell",
+   "s": 5,
+   "t": "Awesome food and friendly service!!! Gluten free options!"
+  },
+  {
+   "a": "Hunter Shoffner",
+   "s": 5,
+   "t": "Fast, affordable, delicious!"
+  },
+  {
+   "a": "Smiling Hara Tempeh",
+   "s": 5,
+   "t": "🔥🔥🔥🔥🔥"
+  }
+ ],
+ "score": 63
+}

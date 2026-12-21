@@ -1,0 +1,70 @@
+{
+ "id": "MO047",
+ "name": "Chen's Garden",
+ "kind": "business",
+ "group": "food",
+ "cat": "Chinese restaurant",
+ "addr": "106 Fiddlers Run Blvd, Morganton, NC 28655",
+ "street": "106 Fiddlers Run Blvd",
+ "town": "Morganton",
+ "phone": "(828) 438-1833",
+ "hours": "Mon 10:30 AM–9:30 PM; Tue 10:30 AM–9:30 PM; Wed 10:30 AM–9:30 PM; Thu 10:30 AM–9:30 PM; Fri 10:30 AM–9:30 PM; Sat 10:30 AM–9:30 PM; Sun 10:30 AM–9:30 PM",
+ "rating": "4.3 (441)",
+ "desc": "Simple Chinese restaurant offering a typical range of popular dishes for dine-in or takeout.",
+ "social": [
+  "https://www.facebook.com/pages/Chens-Garden/157737254260550",
+  "https://www.facebook.com/profile.php?id=157737254260550"
+ ],
+ "photos": [
+  "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-db53V_7jkz_YOGfbyKoLn9IE8R20wMRdxfPJTeaXhIGSiDLF2WCNag4R2uvpEagQm6cq2_x1aV-q8E6-ijpCiMLGcsfcn3BENUXojxjj2SMYOXnzBhtAfZI_EX1EEKFmJpJlWQ=w4000",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP--WrEwm6WUovIrJW5Fm2ZMcIUWTxnb0e5cFk4dChnhn6KLo35BOw0aTtD4TWQpulFryp8d_h3bD6cL8BzlWmTOnkA1HVFg0uQ0OSXGwmsFEr4IwYc_UINZZB2ayr_Ql7lgmyBiQ=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvP6AHQpPK56OF6Bc7qEfimAvmCkeeI-_oNQfz1OuGNUgvi7VjpxTsZjlFLAdE64KTGofzkLB1Ahy5Sp05Yxka5oiAZ6-0aryFPYEt3dsif0dH_YX-Il3hlyjjvoiKOKRQKfM3K1icXBu8By=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvOEvC39EEGMNg_LBjRPelKXxE-hKvRVxaJx2YH_Fzdzgywqej5xk_FruaZKBp1GhiUrh5Px8Q3wABan04GM2f74eKbO0kSSD-tNKXwDhEztjfJS-9Sov1D44OfPBlsjd4wATA9EBA=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5bKKVAeNHNWlqfvjpdfBLN4Xizfrgi7WFxjPq045nQgmEOpFqTAbL8JHV-8RG9QYi2VqGLyKwuAvbRfR4Par6Wl51R2WicAwfJPzwfO4QkRWchXZl3Wy0z5U-vYKbsi8ekO15cbp1-of88i4VnlFwszhibYu8UJpTvgAlxl-pbeaZA0gSmgA7u27w=w1600",
+  "https://lh3.googleusercontent.com/gps-proxy/AKm6D5bJVQyTLm1xurv_EZaVgWiygdQu7OlFNq9oDRkG7T_eqcPm4DRHiAU4In3_0OUtkWn_RfSmSMWklkGPP4FfPKG8cq3X9cszUby6f9HDDKb9ZLWW93dYDg-qyccQwudy1mK76QQA7IfesIGctm-olKR_dHs7EbRIVyjJDp-SS8cmMOc-oD7TG7IGhg=w1600",
+  "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvNDdSPPuu9278EBp-sqEqHodKDi7ipE7C-ZIvY2dURyHZiTC4M6dHnCrvwEaIsCmu7oktCdqIrgooPnQn7syslBzZZy8UEeE6BFa3pvVZYPr33G-RPBVrFFhsPfTrQE0qOE_-xF_g=w1600"
+ ],
+ "reviews": [
+  {
+   "a": "Jennifer Curtis",
+   "s": 5,
+   "t": "Delicious food!! Lots of options, fresh veggies, terrific egg rolls, very quick service! We went in and sat down and there was a nonstop parade of people in and out which told me that we came to the right place! Definitely recommend!!"
+  },
+  {
+   "a": "paula kimrey",
+   "s": 1,
+   "t": "Shrimp was nasty and not made like I asked and what they suggested was way off. If only could speak better English to understand American people would be better…. Then didn’t even accommodate me at all. All they said was there was nothing they could do."
+  },
+  {
+   "a": "Sydney Garnto",
+   "s": 5,
+   "t": "Perfect everytime! My ultimate comfort food. I was worried I wouldn't find something to replace my hometown chinese take out after moving here 6 years ago, but this place does egg roles even better than my last place. Very fast, very yummy, excellent value. Been ordering a feast every few months for the past 6 years and I have never felt disappointed. Love you guys ❤️"
+  },
+  {
+   "a": "b palmento",
+   "s": 5,
+   "t": "I had a wonderful shrimp with cashew dish for lunch and still have half leftover for my supper. Very fresh and very crunchy veggies in it. Plenty of rice. The people at Chen's were very friendly. I'm going back for shrimp and cashew next week."
+  },
+  {
+   "a": "Gman Charger",
+   "s": 3,
+   "t": "HOPING FOR GOOD COMBINATION RIBS & FRIED RICE. SINCE COMING 2 YR AGO.  MISSING MY CHINA NEW STAR . THEY HAD THE BEST CHINESE    SO I FOUND HERE & ONCE IT WAS GOOD BUT SECOND TIME.   PORK WAS HORRIBLE. LIKE RUBBER.   SO IM STUCK.  FOR MY CHINESE   CRAVINGS."
+  },
+  {
+   "a": "Rick Flair",
+   "s": 5,
+   "t": "I did a door dash and I couldn't believe they came up to Oak Hill area. Very good General Zso!! Definitely ordering again."
+  },
+  {
+   "a": "Neely Thomas",
+   "s": 5,
+   "t": "Never an issue food always fresh and as ordered"
+  },
+  {
+   "a": "Gail Cotten",
+   "s": 5,
+   "t": "Egg rolls are great. We’ve had the shrimp and broccoli several times. It was wonderful highly recommend Chen’s."
+  }
+ ],
+ "score": 68
+}

@@ -46,7 +46,7 @@ def places_photos(d):
     if files:
         meta.write_text(json.dumps({"files": files, "credit": []}, indent=1), encoding="utf-8")
         return [dest / f for f in files], []
-    key = maps_key()
+    key = None if os.environ.get("NO_PLACES") else maps_key()  # NO_PLACES=1: free saved links only, never the billed Places API
     if not key:
         return [], []
     h = {"Content-Type": "application/json", "X-Goog-Api-Key": key,

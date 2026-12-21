@@ -100,7 +100,7 @@ body.nogl{background:radial-gradient(80% 60% at 50% 35%,#2a1131 0%,#09070c 75%)}
 
 <style>
 /* memories: content floating in the dark, scaled by depth */
-.mem{position:absolute;left:0;top:0;width:min(640px,90vw);opacity:0;pointer-events:none;will-change:transform,opacity;transform-origin:50% 50%}
+.mem{position:absolute;left:0;top:0;width:min(640px,90vw);opacity:0;pointer-events:none;transform-origin:50% 50%;backface-visibility:hidden}
 .mem.live{pointer-events:auto}
 .mi{padding:40px 56px;overflow:hidden;text-align:center;background:radial-gradient(ellipse closest-side at 50% 50%,rgba(8,5,11,.9) 0%,rgba(8,5,11,.78) 62%,rgba(8,5,11,0) 100%)}
 .mi::-webkit-scrollbar{display:none}
@@ -140,9 +140,10 @@ dd{margin:0;color:var(--soft);font-size:16px}
 #spine button i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.28);transition:background .3s,box-shadow .3s,transform .3s}
 #spine button.seed i{width:11px;height:11px;background:rgba(255,92,184,.6)}
 #spine button.now i{background:var(--gold);box-shadow:0 0 12px var(--gold);transform:scale(1.4)}
-#spine button span{font-size:13px;color:var(--soft);opacity:0;transform:translateX(6px);transition:opacity .25s,transform .25s;white-space:nowrap}
+#spine button span{position:absolute;right:calc(100% + 4px);top:50%;margin-top:-.7em;line-height:1.4;font-size:13px;color:var(--soft);opacity:0;transform:translateX(6px);transition:opacity .25s,transform .25s;white-space:nowrap}
 #spine button:hover span,#spine button:focus-visible span{opacity:1;transform:none}
 @media (max-width:600px){#spine .lab{display:none}#spine button{min-height:22px}}
+@media (pointer:coarse){#spine button span{display:none}}
 </style>
 <nav id="spine" aria-label="Places in the site"></nav>
 
@@ -826,7 +827,7 @@ function initGL() {
   /* state */
   let holdP = 0, holding = false, grown = false, charge = 0, burst = 0;
   let trav = 0, travT = 0, goldD = 0, goldT = 0, maxA = 0, maxB = 0, maxG = 0;
-  let lastMove = 0, snapped = true, time = 0, dim = 1;
+  let lastMove = 0, snapped = true, time = 0, dim = 1, travV = 0, goldV = 0;
   const HOLD = reduce ? 1.2 : 3.4;
   const atStart = () => Math.abs(trav) < 1.5 && goldD < 1.5 && Math.abs(travT) < 1.5 && goldT < 1.5;
   const holdTxt = $('#holdTxt');
@@ -850,60 +851,69 @@ function initGL() {
   goHome = () => { travT = 0; goldT = 0; snapped = true; };
   goOther = () => { travT = trav > 0 ? -RP.B[1] : RP.A[1]; goldT = 0; snapped = true; };
 
-  function scrollInside(target, dy) {
-    const mi = target && target.closest && target.closest('.mem.live .mi');
-    if (!mi || mi.scrollHeight <= mi.clientHeight + 2) return false;
-    const b = mi.scrollTop; mi.scrollTop += dy; return mi.scrollTop !== b;
-  }
-  const blocked = t => t.closest && t.closest('button,a,input,textarea,label,#read,#modal,.top,#spine');
+  /* scrolling: the whole screen is the scroll surface. The view follows your finger or wheel,
+     then glides to the nearest reading spot, carrying the speed of your swipe. */
+  const overlay = t => t.closest && t.closest('#read,#modal');
+  const control = t => t.closest && t.closest('button,a,input,textarea,label');
+  const nearest = (list, x) => list.reduce((b, v) => Math.abs(v - x) < Math.abs(b - x) ? v : b, list[0]);
 
   addEventListener('wheel', e => {
-    if (e.target.closest && e.target.closest('#read,#modal')) return;
+    if (overlay(e.target)) return;
     e.preventDefault();
     let dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1);
-    if (scrollInside(e.target, dy)) return;
     dy = Math.max(-120, Math.min(120, dy));
     move(dy * 0.017);
   }, {passive: false});
 
   const ring = $('#ring'), ringFg = ring.querySelector('.fg');
-  let ptr = null;
+  let ptr = null, dragging = false, justDragged = 0;
   addEventListener('pointerdown', e => {
-    if (blocked(e.target) || e.button > 0) return;
-    ptr = {id: e.pointerId, y: e.clientY, x: e.clientX, moved: 0, drag: 0, t0: performance.now(), touch: e.pointerType !== 'mouse', baseT: travT, baseG: goldT};
-    if (!grown && atStart()) { holding = true; ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }
+    if (overlay(e.target) || e.button > 0 || modal.classList.contains('open')) return;
+    const gold = !grown || goldT > 0.01;
+    ptr = {id: e.pointerId, y0: e.clientY, x0: e.clientX, moved: false, gold, base: gold ? goldT : travT,
+           gain: e.pointerType === 'mouse' ? 0.04 : 0.055, hist: [[performance.now(), gold ? goldT : travT]]};
+    if (!grown && atStart() && !control(e.target)) { holding = true; ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }
   });
   addEventListener('pointermove', e => {
     if (e.pointerType === 'mouse') { mouse.x = e.clientX / W - 0.5; mouse.y = e.clientY / H - 0.5; }
     if (!ptr || e.pointerId !== ptr.id) return;
-    const dy = ptr.y - e.clientY; ptr.moved += Math.abs(dy) + Math.abs(ptr.x - e.clientX); ptr.y = e.clientY; ptr.x = e.clientX;
+    const dy = ptr.y0 - e.clientY, dx = ptr.x0 - e.clientX;
     if (holding) ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
-    if (ptr.moved > 14) {
-      holding = false;
-      if (ptr.touch) {
-        // a light preview while the finger moves; the real step happens on release
-        ptr.drag += dy; lastMove = performance.now(); snapped = true;
-        const pv = Math.max(-4, Math.min(4, ptr.drag * 0.025));
-        if (!grown || ptr.baseG > 0.01) goldT = Math.min(PATHS.G.end, Math.max(0, ptr.baseG + pv));
-        else travT = Math.min(PATHS.A.end, Math.max(-PATHS.B.end, ptr.baseT + pv));
-      } else move(dy * 0.04);
-    }
+    if (!ptr.moved && Math.hypot(dx, dy) > 12) { ptr.moved = true; holding = false; dragging = true; ptr.y0 = e.clientY; }
+    if (!ptr.moved) return;
+    const v = ptr.base + (ptr.y0 - e.clientY) * ptr.gain;
+    if (ptr.gold) goldT = Math.min(PATHS.G.end, Math.max(0, v));
+    else travT = Math.min(PATHS.A.end, Math.max(-PATHS.B.end, v));
+    const now = performance.now();
+    ptr.hist.push([now, ptr.gold ? goldT : travT]);
+    while (ptr.hist.length > 2 && now - ptr.hist[0][0] > 120) ptr.hist.shift();
+    lastMove = now; snapped = true;
   });
   const release = e => {
     if (!ptr || e.pointerId !== ptr.id) return;
-    if (ptr.touch && ptr.moved > 14) {
-      const fast = Math.abs(ptr.drag) > 12 && performance.now() - ptr.t0 < 260;
-      travT = ptr.baseT; goldT = ptr.baseG;
-      if (Math.abs(ptr.drag) > 34 || fast) step(ptr.drag > 0 ? 1 : -1);
-      lastMove = performance.now(); snapped = true;
+    if (ptr.moved) {
+      const now = performance.now(), h = ptr.hist, cur = ptr.gold ? goldT : travT, old = h[0];
+      const vel = now - old[0] > 8 ? (cur - old[1]) / ((now - old[0]) / 1000) : 0;
+      const list = ptr.gold ? RP.G : SIGNED;
+      let target = nearest(list, cur + Math.max(-30, Math.min(30, vel * 0.28)));
+      // any clear swipe carries you to the next stop in that direction instead of springing back
+      const from = nearest(list, ptr.base), moved = cur - ptr.base;
+      if (target === from && Math.abs(moved) > 2.2) {
+        const nx = moved > 0 ? list.find(x => x > from + 0.5) : [...list].reverse().find(x => x < from - 0.5);
+        if (nx !== undefined) target = nx;
+      }
+      if (ptr.gold) goldT = target; else travT = target;
+      justDragged = now;
     }
-    ptr = null; holding = false;
+    ptr = null; holding = false; dragging = false; snapped = true; lastMove = performance.now();
   };
   addEventListener('pointerup', release); addEventListener('pointercancel', release);
-  addEventListener('contextmenu', e => { if (!(e.target.closest && e.target.closest('#read,#modal'))) e.preventDefault(); });
+  // a drag that started on a button should not also press it
+  addEventListener('click', e => { if (performance.now() - justDragged < 350 && !overlay(e.target)) { e.preventDefault(); e.stopPropagation(); } }, true);
+  addEventListener('contextmenu', e => { if (!overlay(e.target)) e.preventDefault(); });
   addEventListener('keydown', e => {
     if (modal.classList.contains('open') || readEl.classList.contains('open')) return;
-    if ((e.key === ' ' || e.key === 'Enter') && !grown && atStart() && !blocked(e.target)) { e.preventDefault(); holding = true; }
+    if ((e.key === ' ' || e.key === 'Enter') && !grown && atStart() && !control(e.target)) { e.preventDefault(); holding = true; }
     if (['ArrowDown', 'PageDown', 'j'].includes(e.key)) { e.preventDefault(); step(1); }
     if (['ArrowUp', 'PageUp', 'k'].includes(e.key)) { e.preventDefault(); step(-1); }
   });
@@ -930,13 +940,19 @@ function initGL() {
     burst = Math.max(0, burst - dt * 0.6);
 
     // resting on the nearest reading spot after you stop
-    if (!snapped && now - lastMove > 650) {
+    if (!snapped && !dragging && now - lastMove > 420) {
       snapped = true;
       if (goldT > 0.01 || !grown) { let best = null, bd = 10; RP.G.forEach(v => { const d = Math.abs(v - goldT); if (d < bd) { bd = d; best = v; } }); if (best !== null) goldT = best; }
       else { let best = null, bd = 10; SIGNED.forEach(v => { const d = Math.abs(v - travT); if (d < bd) { bd = d; best = v; } }); if (best !== null) travT = best; }
     }
-    const k = 1 - Math.pow(1 - (reduce ? 0.3 : coarse ? 0.055 : 0.04), dt * 60);
-    trav += (travT - trav) * k; goldD += (goldT - goldD) * k;
+    if (reduce) { trav = travT; goldD = goldT; travV = goldV = 0; }
+    else {
+      const om = dragging ? 16 : 4.6, n = Math.ceil(dt / 0.008), h = dt / n;
+      for (let i = 0; i < n; i++) {
+        travV += (om * om * (travT - trav) - 2 * om * travV) * h; trav += travV * h;
+        goldV += (om * om * (goldT - goldD) - 2 * om * goldV) * h; goldD += goldV * h;
+      }
+    }
     maxA = Math.max(maxA, trav); maxB = Math.max(maxB, -trav); maxG = Math.max(maxG, goldD);
 
     // how far each neuron has grown
@@ -993,7 +1009,8 @@ function initGL() {
       const delta = m.d - camD;
       const M = N[m.path];
       let op = 0;
-      if (on) { if (delta > 19) op = 0; else if (delta > 12.5) { const q = (19 - delta) / 6.5; op = q * q * (3 - 2 * q); } else if (delta > 4) op = 1; else if (delta > -1.5) op = (delta + 1.5) / 5.5; }
+      const ss = q => { q = Math.min(1, Math.max(0, q)); return q * q * (3 - 2 * q); };
+      if (on) op = ss((18 - delta) / 6) * ss((delta - 2.5) / 4);
       op *= Math.min(1, Math.max(0, (M.rev - m.t + 4) / 10));
       if (m.path !== 'G') op *= Math.min(1, Math.max(0, (Math.abs(trav) - 2) / 5));
       m.sp.material.opacity = Math.min(1, Math.max(0, (M.rev - m.t) / 6)) * (on || m.path !== 'G' ? 1 : 0) * (delta < 3 ? Math.max(0, delta / 3) : 1);
@@ -1003,12 +1020,12 @@ function initGL() {
       m.sp.scale.setScalar(4.6 * (1 + mt * 0.5 + Math.sin(Math.min(1, 1 - m.gulp) * Math.PI) * m.gulp * 1.4));
       if (op <= 0.01) { if (m.vis) { m.el.style.opacity = 0; m.el.classList.remove('live'); m.vis = false; } return; }
       v3.copy(m.pos).project(camera);
-      if (v3.z > 1) { m.el.style.opacity = 0; m.vis = false; return; }
+      if (v3.z > 1) { if (m.vis) { m.el.style.opacity = 0; m.el.classList.remove('live'); m.vis = false; } return; }
       let sx = (v3.x + 1) / 2 * W, sy = (1 - v3.y) / 2 * H;
-      const s = Math.min(3.6, Math.max(0.2, READ / Math.max(delta, 0.5)));
+      const s = Math.min(1.45, Math.max(0.55, READ / Math.max(delta, 0.5)));
       const pull = Math.min(1, Math.max(0, (18 - delta) / 9));
       sx += (W / 2 - sx) * pull; sy += (H * 0.54 - sy) * pull;
-      m.el.style.transform = `translate3d(${sx.toFixed(1)}px,${sy.toFixed(1)}px,0) translate(-50%,-50%) scale(${(s * (m.fit || 1)).toFixed(3)})`;
+      m.el.style.transform = `translate(${sx.toFixed(1)}px,${sy.toFixed(1)}px) translate(-50%,-50%) scale(${(s * (m.fit || 1)).toFixed(3)})`;
       m.el.style.opacity = op.toFixed(3);
       m.el.style.zIndex = 1000 - (delta | 0);
       m.el.classList.toggle('live', op > 0.75 && delta > 3.5 && delta < 14);

@@ -12,7 +12,10 @@
     price: 150,
     phone: "+18287400010",
     phoneDisplay: "828-740-0010",
-    checkout: "", // <- paste the PayPal $150 payment link here
+    checkout: "", // <- Stripe Payment Link for the approved $150 launch (https://buy.stripe.com/...)
+    // Only these previews passed QA for the first launch cohort; every other page keeps the text-me button.
+    paidSlugs: ["black-mountain-home-and-accents", "cyndees-nail-salon", "merry-wine-market", "mountain-me",
+      "emma-bellas-salon", "acme-barber-shop", "cutting-crew", "cutn-up", "tan-and-curl", "kims-cuts"],
     message: "Yes, make my preview live. My business is ",
     headline: "", // optional: "... {name} ... {price} ..."
     sub: "",
@@ -44,8 +47,17 @@
     return "sms:" + CONFIG.phone + "?&body=" + encodeURIComponent(CONFIG.message + name + ".");
   }
 
+  // Pages with their own offer (grant reports: free walkthrough) set a label and must never get the paid link.
+  function paidCheckout() {
+    var ok = CONFIG.checkout && !(window.BT_CLAIM && window.BT_CLAIM.label) && CONFIG.paidSlugs.indexOf(slug()) !== -1;
+    return ok ? CONFIG.checkout : "";
+  }
+
+  // client_reference_id tells Stripe which preview was bought; Stripe holds the price, so the page can't change it.
   function payHref() {
-    return CONFIG.checkout || smsHref(bizName());
+    var c = paidCheckout();
+    if (!c) return smsHref(bizName());
+    return c + (c.indexOf("?") < 0 ? "?" : "&") + "client_reference_id=" + encodeURIComponent(slug());
   }
 
   function el(tag, cls, text) {
@@ -87,9 +99,9 @@
     txt.appendChild(el("span", "bt-sub", CONFIG.sub || "No contract. Your photos, your reviews, your accounts. Cancel the care plan anytime."));
 
     var acts = el("div", "bt-acts");
-    var go = el("a", "bt-go", CONFIG.label || (CONFIG.checkout ? "Pay " + "$" + CONFIG.price : "Yes, make it live"));
+    var go = el("a", "bt-go", CONFIG.label || (paidCheckout() ? "Launch this website, $" + CONFIG.price : "Yes, make it live"));
     go.href = payHref();
-    var say = el("a", "bt-say", "Text me");
+    var say = el("a", "bt-say", "Ask a question");
     say.href = smsHref(name);
     acts.appendChild(go);
     acts.appendChild(say);

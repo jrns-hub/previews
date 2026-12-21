@@ -41,7 +41,7 @@ def main() -> None:
             "price": 150,
             "label": "Book 20 minutes",
             "headline": "Your free grant report is ready, {name}. Twenty minutes and I will walk you through it.",
-            "sub": "Free. Spark Good closes Nov 30. Never a percentage of a grant.",
+            "sub": "Free. Never a percentage of a grant.",
             "message": "I would like the 20 minute walkthrough of my grant report. My organization is " + name + ".",
         }
         snippet = (

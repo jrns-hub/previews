@@ -36,7 +36,7 @@ p{margin:0 0 1em;max-width:62ch}
 
 .hero{padding:8px 0 clamp(44px,7vw,88px)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(26px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(2.7rem,7vw,5.2rem)}
+.hero h1{font-size:clamp(2.7rem,7vw,5.2rem);overflow-wrap:break-word}@media (max-width:380px){.hero h1{font-size:2.2rem}}
 .hero h1 em{font-style:normal;color:var(--acc-text)}
 .lede{font-size:1.15rem;color:var(--soft);margin:1em 0 1.5em}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
@@ -88,7 +88,8 @@ p{margin:0 0 1em;max-width:62ch}
 .ask .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,5vw,64px);align-items:start}
 .ask form{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-img);padding:22px}
 .ask label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
-.ask input,.ask select,.ask textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.ask .wrap>*{min-width:0} /* file inputs have a wide built-in size that pushed 360px phones sideways */
+.ask input,.ask select,.ask textarea{min-width:0;max-width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .ask input:focus,.ask select:focus,.ask textarea:focus{outline:none;border-color:var(--acc)}
 .ask .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .ask .chips{display:flex;flex-wrap:wrap;gap:8px}

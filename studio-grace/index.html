@@ -102,7 +102,7 @@ body.nogl{background:radial-gradient(80% 60% at 50% 35%,#2a1131 0%,#09070c 75%)}
 /* memories: content floating in the dark, scaled by depth */
 .mem{position:absolute;left:0;top:0;width:min(640px,90vw);opacity:0;pointer-events:none;will-change:transform,opacity;transform-origin:50% 50%}
 .mem.live{pointer-events:auto}
-.mi{padding:52px 64px;max-height:72vh;overflow-y:auto;scrollbar-width:none;text-align:center;background:radial-gradient(ellipse closest-side at 50% 50%,rgba(8,5,11,.9) 0%,rgba(8,5,11,.78) 62%,rgba(8,5,11,0) 100%)}
+.mi{padding:40px 56px;overflow:hidden;text-align:center;background:radial-gradient(ellipse closest-side at 50% 50%,rgba(8,5,11,.9) 0%,rgba(8,5,11,.78) 62%,rgba(8,5,11,0) 100%)}
 .mi::-webkit-scrollbar{display:none}
 .k{margin:0 0 12px;font:italic 400 17px/1.3 var(--disp);color:var(--gold)}
 .gold-path .k{color:#ffe2a0}
@@ -127,7 +127,9 @@ blockquote{margin:4px auto 18px;max-width:22em;font:italic 400 clamp(22px,2.6vw,
 dl{margin:0 auto;max-width:32em;text-align:left}
 dt{font:italic 400 22px/1.25 var(--disp);margin:16px 0 4px;color:var(--ink)}
 dd{margin:0;color:var(--soft);font-size:16px}
-@media (max-width:600px){.mi{padding:40px 26px}.mi li,dd{font-size:15px}.mi p{font-size:16px}}
+@media (max-width:600px){.mi{padding:26px 20px}.mi li,dd{font-size:15px}.mi p{font-size:16px}.mi h2{font-size:32px}}
+.mi .long{display:none}
+#read .brief{display:none}
 </style>
 
 <style>
@@ -171,8 +173,9 @@ body.nogl #readClose{display:none}
     <p class="k">The activation session</p>
     <h2>What is an activation session?</h2>
     <p>A collaborative creative experience dedicated entirely to you and your vision. Part creative strategy, part coaching, part producing, and a little bit of magic.</p>
-    <p>There is an element of improv to each session. We follow the threads of your ideas, make space for what wants to emerge, and take inspired action together in real time.</p>
-    <p>The intention is for you to leave with greater clarity, tangible progress, a remembrance of your own unique gifts, and a renewed excitement for bringing your dream, project, business, service, or offering into the world.</p>
+    <p class="brief">We follow the threads of your ideas and take inspired action together, so you leave with clarity, real progress, and renewed excitement for your dream.</p>
+    <p class="long">There is an element of improv to each session. We follow the threads of your ideas, make space for what wants to emerge, and take inspired action together in real time.</p>
+    <p class="long">The intention is for you to leave with greater clarity, tangible progress, a remembrance of your own unique gifts, and a renewed excitement for bringing your dream, project, business, service, or offering into the world.</p>
   </section>
 
   <section class="sec" data-mem="who">
@@ -183,34 +186,37 @@ body.nogl #readClose{display:none}
   <section class="sec" data-mem="get">
     <p class="k">What you get</p>
     <h2>A collection of possibilities, not a prescribed agenda.</h2>
-    <p>There is an element of improv to each activation session. We follow the threads, see what wants to be explored, and go where we need to go. Each session is created in real time, with the intention of helping you remember your own unique power and what you can do with it, and everyone is different!</p>
+    <p class="brief">Each session is improvised in real time. We follow the threads, explore what wants to be explored, and help you remember your own unique power.</p>
+    <p class="long">There is an element of improv to each activation session. We follow the threads, see what wants to be explored, and go where we need to go. Each session is created in real time, with the intention of helping you remember your own unique power and what you can do with it, and everyone is different!</p>
   </section>
 
   <section class="sec" data-mem="clarity">
     <p class="k">What you get</p>
     <h2>Clarity</h2>
-    <ul>
+    <ul class="long">
       <li>A walk in your project through all the winding pathways, with a chance for presence, witnessing, assessment, and action notes.</li>
       <li>An invigorating whiteboard session where we can map out everything going on in your head, heart and beyond!</li>
       <li>An opportunity to get everything out, and see what are truly the top priorities.</li>
       <li>A reality check about timelines, as a timeline of your goals will likely begin to take shape on the board.</li>
       <li>And then a reminder that time is what we make of it, and you can go as fast as your belief systems allow you to.</li>
     </ul>
+    <ul class="brief"><li>A walk through your project, with presence, witnessing, assessment, and action notes.</li><li>A whiteboard session mapping everything in your head, heart and beyond.</li><li>Getting it all out to see your true top priorities.</li><li>A reality check on timelines.</li><li>And a reminder you can go as fast as your beliefs allow.</li></ul>
   </section>
 
   <section class="sec" data-mem="momentum">
     <p class="k">What you get</p>
     <h2>Momentum</h2>
-    <ul>
+    <ul class="long">
       <li>Body doubling on annoying, looming tasks that seem excruciating to execute but actually only take five minutes.</li>
       <li>A clear to-do list upon leaving that you're excited about! We can also knock things off your list right there in the session.</li>
     </ul>
+    <ul class="brief"><li>Body doubling on the looming tasks that really only take five minutes.</li><li>A clear to-do list you're excited about, with things knocked off it right there.</li></ul>
   </section>
 
   <section class="sec" data-mem="creation">
     <p class="k">What you get</p>
     <h2>Creation</h2>
-    <ul>
+    <ul class="long">
       <li>Flash graphic design, plus a social media or website audit and improvement. We can make you a cute Insta profile image and write a platform appropriate bio, based on a short interview beforehand.</li>
       <li>Copy ghostwritten on the spot for your newsletter, introductory post, or special occasion posts. You are right there. This is flash creation, and you're an important part of it.</li>
       <li>Photo sessions in front of the beautiful red and white Switchyards quilt. Red is a great color for creativity!</li>
@@ -218,25 +224,29 @@ body.nogl #readClose{display:none}
       <li>A reframe of "social media marketing" as the quantum field: simply your offering to the world, so the people looking for you can find you. Together we can explore ways to offer your gift with grace, joy, and ease.</li>
       <li>You can keep anything we make together.</li>
     </ul>
+    <ul class="brief"><li>Flash graphic design, a social or website audit, a cute profile image and a fresh bio.</li><li>Copy ghostwritten on the spot for your newsletter or posts.</li><li>Photos in front of the red and white Switchyards quilt.</li><li>A look at GX (guest experience) at every touchpoint.</li><li>Social media reframed as simply offering your gift with grace, joy, and ease.</li><li>You keep anything we make together.</li></ul>
   </section>
 
   <section class="sec" data-mem="feeling">
     <p class="k">What you get</p>
     <h2>Feeling</h2>
-    <ul>
+    <ul class="long">
       <li>An invitation to see how things feel in your body as we put them on the whiteboard.</li>
       <li>A chance to remember why you started and why you want to keep going.</li>
       <li>Positive coaching to remember all you've already accomplished! You're likely already doing a fabulous job and have a lot to be proud of.</li>
       <li>A chance to feel excited, happy, and inspired about your business or project. It is intended to be fun as well!</li>
       <li>Complimentary freshly ground and brewed coffee, a selection of hot teas with honey, and a cookie.</li>
     </ul>
+    <ul class="brief"><li>Noticing how things feel in your body as they go on the board.</li><li>Remembering why you started and why you keep going.</li><li>Positive coaching on all you've already accomplished.</li><li>Feeling excited and inspired. It's meant to be fun!</li><li>Fresh coffee, hot teas with honey, and a cookie.</li></ul>
   </section>
 
   <section class="sec" data-mem="bring">
     <p class="k">Before you come</p>
     <h2>Bring nothing but yourself.</h2>
-    <p>Or whatever you care to reference. Some people prepare their own document to help them remember what they'd like to refer to. You can bring your laptop, and there are pencils and paper in the room too. You can record the session if you'd like.</p>
-    <p>All activation sessions begin with a simple, short meditation and end with the co-creation of a to-do list with the highest priorities at the top.</p>
+    <p class="brief">Or whatever you'd like to reference: notes, a laptop, a way to record. Pencils and paper are in the room.</p>
+    <p class="brief">Every session opens with a short meditation and ends with a to-do list, highest priorities first.</p>
+    <p class="long">Or whatever you care to reference. Some people prepare their own document to help them remember what they'd like to refer to. You can bring your laptop, and there are pencils and paper in the room too. You can record the session if you'd like.</p>
+    <p class="long">All activation sessions begin with a simple, short meditation and end with the co-creation of a to-do list with the highest priorities at the top.</p>
   </section>
 
   <section class="sec" data-mem="closing">
@@ -257,8 +267,10 @@ body.nogl #readClose{display:none}
   <section class="sec" data-mem="where">
     <p class="k">Where and how long</p>
     <div class="fact"><b>120</b><span>minutes max</span></div>
-    <p>Sessions can be fast paced, so we can cover a lot of ground. They take place in a private meeting room in downtown Asheville at the bottom of Coxe Ave, where there is usually free street parking. The Ironhorse Parking Garage ($3 an hour) is within walking distance.</p>
-    <p>You're invited to come ten minutes early to settle in and get a coffee, so we can fully maximize the 120 minutes.</p>
+    <p class="brief">A private meeting room in downtown Asheville at the bottom of Coxe Ave, usually with free street parking. The Ironhorse Garage ($3 an hour) is a short walk.</p>
+    <p class="brief">Come ten minutes early to settle in and grab a coffee.</p>
+    <p class="long">Sessions can be fast paced, so we can cover a lot of ground. They take place in a private meeting room in downtown Asheville at the bottom of Coxe Ave, where there is usually free street parking. The Ironhorse Parking Garage ($3 an hour) is within walking distance.</p>
+    <p class="long">You're invited to come ten minutes early to settle in and get a coffee, so we can fully maximize the 120 minutes.</p>
   </section>
 
   <section class="sec" data-mem="price">
@@ -271,9 +283,11 @@ body.nogl #readClose{display:none}
   <section class="sec" data-mem="book">
     <p class="k">Book a session</p>
     <h2>How can I schedule one?</h2>
-    <p>Fill out the one question request form, or send an email to claim a spot, and we will return correspondence accordingly.</p>
+    <p class="brief">Fill out the one question form or send an email to claim a spot.</p>
+    <p class="long">Fill out the one question request form, or send an email to claim a spot, and we will return correspondence accordingly.</p>
     <div class="spots"><span>Wednesday morning</span><span>Wednesday afternoon or evening</span><span>Thursday morning</span><span>Thursday afternoon or evening</span></div>
-    <p>Special accommodations can be made upon request, for example if you'd like to meet on a Sunday.</p>
+    <p class="long">Special accommodations can be made upon request, for example if you'd like to meet on a Sunday.</p>
+    <p class="brief">Special requests, like a Sunday, are welcome.</p>
     <div class="acts">
       <button class="btn gold" data-act="request">Fill out the request form (it's one question)</button>
       <a class="btn ghost" data-k="email" href="mailto:studiograce@protonmail.com">Email Studio Grace</a>
@@ -284,7 +298,7 @@ body.nogl #readClose{display:none}
 
   <section class="sec" data-mem="faq">
     <p class="k">Follow ups and paying</p>
-    <dl>
+    <dl class="long">
       <dt>Can I book follow ups to continue this work?</dt>
       <dd>Yes! Follow up sessions are a slightly discounted $120 for two hours.</dd>
       <dt>Are there smaller, digital sessions?</dt>
@@ -293,6 +307,11 @@ body.nogl #readClose{display:none}
       <dd>Venmo, a written check, or cold hard cash.</dd>
       <dt>When do I pay you?</dt>
       <dd>Room sessions can be paid before scheduling, or directly after our session and before leaving. Digital sessions are paid before the Zoom invite is sent.</dd>
+    </dl>
+    <dl class="brief">
+      <dt>Follow ups?</dt><dd>Yes! A slightly discounted $120 for two hours.</dd>
+      <dt>Smaller, digital sessions?</dt><dd>Yes. 30 to 40 minutes on Zoom for $50, with a follow up email.</dd>
+      <dt>How and when do I pay?</dt><dd>Venmo, check, or cash. Room sessions before scheduling or right after. Zoom sessions before the invite goes out.</dd>
     </dl>
   </section>
 
@@ -616,8 +635,8 @@ function initGL() {
 
   const LINE_VS = `
     attribute vec3 aA; attribute vec3 aB; attribute vec2 aT; attribute vec2 aD;
-    uniform float uWPP, uWBase, uFogNear, uFogFar;
-    varying vec2 vUV; varying float vT; varying float vDepth; varying float vSeed; varying float vThin; varying float vFog; varying float vNear;
+    uniform float uWPP, uWBase, uFogNear, uFogFar, uTime, uGrow, uSlow;
+    varying vec2 vUV; varying float vT; varying float vDepth; varying float vSeed; varying float vThin; varying float vFog; varying float vNear; varying float vLump;
     void main(){
       float u = position.x, v = position.y;
       vec4 a = modelViewMatrix * vec4(aA, 1.0), b = modelViewMatrix * vec4(aB, 1.0);
@@ -628,10 +647,19 @@ function initGL() {
       dir = dl > 1e-6 ? dir / dl : vec2(1.0, 0.0);
       vec2 n = vec2(-dir.y, dir.x);
       float dist = max(-p.z, 0.05);
-      float ww = uWBase * pow(0.5, aD.x);
+      float tt = mix(aT.x, aT.y, u);
+      // shuttle streaming: two waves running opposite ways, slowly trading places
+      float shuttle = 0.5 + 0.5 * sin(uTime * 0.38);
+      float wave = mix(sin(tt * 0.15 - uTime * 1.7), sin(tt * 0.15 + uTime * 1.7 + 1.3), shuttle);
+      float lump = pow(0.5 + 0.5 * wave, 3.0) * (1.0 - uSlow);
+      float breath = (0.5 + 0.5 * sin(uTime * 1.05 - tt * 0.02)) * (1.0 - uSlow);
+      float tip = exp(-max(uGrow - tt, 0.0) * 0.45) * (1.0 - uSlow);
+      vLump = lump;
+      float ww = uWBase * pow(0.5, aD.x) * (1.0 + lump * (1.5 - 0.25 * aD.x) + breath * 0.25 + tip * 2.2);
       float w = max(ww, 1.0 * uWPP * dist);
       vThin = clamp(ww / w, 0.12, 1.0);
-      p.xy += n * v * w * 1.3 + dir * (u * 2.0 - 1.0) * w * 0.4;
+      float sway = sin(tt * 0.31 + uTime * 0.6 + aD.y * 6.0) * ww * 0.7 * (1.0 - uSlow);
+      p.xy += n * (v * w * 1.3 + sway) + dir * (u * 2.0 - 1.0) * w * 0.4;
       vFog = smoothstep(uFogNear, uFogFar, dist);
       vNear = smoothstep(0.8, 5.5, dist);
       vUV = vec2(u, v); vT = mix(aT.x, aT.y, u); vDepth = aD.x; vSeed = aD.y;
@@ -640,26 +668,23 @@ function initGL() {
   const LINE_FS = `
     uniform float uGrow, uTime, uFade, uCharge, uSlow, uDim;
     uniform vec3 uCore, uMid, uDeep, uHalo, uFlash;
-    varying vec2 vUV; varying float vT; varying float vDepth; varying float vSeed; varying float vThin; varying float vFog; varying float vNear;
+    varying vec2 vUV; varying float vT; varying float vDepth; varying float vSeed; varying float vThin; varying float vFog; varying float vNear; varying float vLump;
     void main(){
       float ahead = uGrow - vT;
       if (ahead < 0.0) discard;
-      float reveal = clamp(ahead / 0.8, 0.0, 1.0);
+      float reveal = clamp(ahead / 2.2, 0.0, 1.0);
       float x = abs(vUV.y);
-      float core = smoothstep(0.5, 0.06, x);
-      float halo = exp(-x * 3.0) * 0.12;
+      float core = smoothstep(0.55, 0.0, x);
+      float lump = vLump;
+      float halo = exp(-x * 2.4) * (0.1 + 0.3 * lump);
       float dn = vDepth / 4.0;
       vec3 col = mix(mix(uCore, uMid, smoothstep(0.0, 0.3, dn)), uDeep, smoothstep(0.45, 1.0, dn));
-      float flash = exp(-ahead * 0.16);
-      float ph = fract((vT - uTime * 13.0) / 46.0);
-      float pulse = pow(ph, 8.0) * (1.0 - uSlow) * (1.0 - dn * 0.65);
-      float und = mix(0.8 + 0.3 * sin(uTime * 1.35 - vT * 0.09), 1.0, uSlow);
-      float ph2 = fract((vT * 0.7 + vSeed * 40.0 - uTime * 4.0) / 55.0);
-      float fire = pow(ph2, 40.0) * 1.4 * (1.0 - uSlow);
-      float flick = mix(0.88 + 0.12 * sin(uTime * 9.0 + vSeed * 70.0), 1.0, uSlow);
-      float energy = (flick + pulse * 2.8 + fire) * und + flash * 1.8 + uCharge * 0.9;
-      vec3 c = col * core * energy * 0.8 + uHalo * halo * (0.6 + flash + pulse * 2.2) * und;
-      c = mix(c, uFlash * 1.5, clamp(flash * core * 0.7, 0.0, 1.0));
+      col = mix(col, vec3(1.0, 0.8, 0.45), lump * 0.38 * (1.0 - dn));
+      float flash = exp(-ahead * 0.22);
+      float throb = mix(0.75 + 0.25 * sin(uTime * 1.05 - vT * 0.02), 1.0, uSlow);
+      float energy = (0.62 + lump * 2.1) * throb + flash * 1.6 + uCharge * 0.9;
+      vec3 c = col * core * energy * 0.8 + uHalo * halo * (0.7 + flash) * throb;
+      c = mix(c, mix(uFlash, vec3(1.0, 0.85, 0.5), 0.4) * 1.4, clamp(flash * core * 0.6, 0.0, 1.0));
       float a = reveal * vThin * uFade * uDim * vNear * (1.0 - vFog) * (1.0 - dn * 0.5);
       gl_FragColor = vec4(c, a);
     }`;
@@ -769,6 +794,18 @@ function initGL() {
     el.innerHTML = '<div class="mi">' + SECTIONS[m.id].innerHTML + '</div>';
     memLayer.appendChild(el); m.el = el; m.mi = el.firstChild; m.vis = false;
   });
+  /* every memory fits on one screen at its reading spot: widen and shrink it until it does */
+  function fitMems() {
+    const avail = 2 * Math.min(H * 0.54 - (W < 600 ? 66 : 78), H * 0.46 - 14);
+    const baseW = Math.min(640, W * (W < 600 ? 0.96 : 0.9));
+    MEMS.forEach(m => {
+      let f = 1; m.el.style.width = baseW + 'px';
+      for (let i = 0; i < 16 && m.el.offsetHeight * f > avail && f > 0.56; i++) { f *= 0.95; m.el.style.width = (baseW / f) + 'px'; }
+      m.fit = f;
+    });
+  }
+  fitMems(); addEventListener('resize', fitMems);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitMems);
 
   /* where you can come to rest: the seed and a reading spot before each memory */
   const RP = {A: [0, ...PATHS.A.mem.map((_, i) => MEM0 + i * GAP - READ)], B: [0, ...PATHS.B.mem.map((_, i) => MEM0 + i * GAP - READ)], G: [0, ...PATHS.G.mem.map((_, i) => MEM0 + i * GAP - READ)]};
@@ -833,7 +870,7 @@ function initGL() {
   let ptr = null;
   addEventListener('pointerdown', e => {
     if (blocked(e.target) || e.button > 0) return;
-    ptr = {id: e.pointerId, y: e.clientY, x: e.clientX, moved: 0};
+    ptr = {id: e.pointerId, y: e.clientY, x: e.clientX, moved: 0, drag: 0, t0: performance.now(), touch: e.pointerType !== 'mouse', baseT: travT, baseG: goldT};
     if (!grown && atStart()) { holding = true; ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }
   });
   addEventListener('pointermove', e => {
@@ -843,10 +880,25 @@ function initGL() {
     if (holding) ring.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
     if (ptr.moved > 14) {
       holding = false;
-      if (!scrollInside(e.target, dy)) move(dy * (e.pointerType === 'mouse' ? 0.04 : 0.07));
+      if (ptr.touch) {
+        // a light preview while the finger moves; the real step happens on release
+        ptr.drag += dy; lastMove = performance.now(); snapped = true;
+        const pv = Math.max(-4, Math.min(4, ptr.drag * 0.025));
+        if (!grown || ptr.baseG > 0.01) goldT = Math.min(PATHS.G.end, Math.max(0, ptr.baseG + pv));
+        else travT = Math.min(PATHS.A.end, Math.max(-PATHS.B.end, ptr.baseT + pv));
+      } else move(dy * 0.04);
     }
   });
-  const release = e => { if (ptr && e.pointerId === ptr.id) { ptr = null; holding = false; } };
+  const release = e => {
+    if (!ptr || e.pointerId !== ptr.id) return;
+    if (ptr.touch && ptr.moved > 14) {
+      const fast = Math.abs(ptr.drag) > 12 && performance.now() - ptr.t0 < 260;
+      travT = ptr.baseT; goldT = ptr.baseG;
+      if (Math.abs(ptr.drag) > 34 || fast) step(ptr.drag > 0 ? 1 : -1);
+      lastMove = performance.now(); snapped = true;
+    }
+    ptr = null; holding = false;
+  };
   addEventListener('pointerup', release); addEventListener('pointercancel', release);
   addEventListener('contextmenu', e => { if (!(e.target.closest && e.target.closest('#read,#modal'))) e.preventDefault(); });
   addEventListener('keydown', e => {
@@ -883,12 +935,13 @@ function initGL() {
       if (goldT > 0.01 || !grown) { let best = null, bd = 10; RP.G.forEach(v => { const d = Math.abs(v - goldT); if (d < bd) { bd = d; best = v; } }); if (best !== null) goldT = best; }
       else { let best = null, bd = 10; SIGNED.forEach(v => { const d = Math.abs(v - travT); if (d < bd) { bd = d; best = v; } }); if (best !== null) travT = best; }
     }
-    const k = 1 - Math.pow(1 - (reduce ? 0.3 : 0.04), dt * 60);
+    const k = 1 - Math.pow(1 - (reduce ? 0.3 : coarse ? 0.055 : 0.04), dt * 60);
     trav += (travT - trav) * k; goldD += (goldT - goldD) * k;
     maxA = Math.max(maxA, trav); maxB = Math.max(maxB, -trav); maxG = Math.max(maxG, goldD);
 
     // how far each neuron has grown
-    const gr = (M, target, speed) => { M.rev = target < M.rev ? M.rev : Math.min(target, M.rev + dt * speed); M.u.uGrow.value = M.rev; };
+    const surge = reduce ? 1 : 0.45 + 1.1 * Math.pow(0.5 + 0.5 * Math.sin(time * 2.1), 2);
+    const gr = (M, target, speed) => { M.rev = target < M.rev ? M.rev : Math.min(target, M.rev + dt * speed * surge); M.u.uGrow.value = M.rev; };
     const sp = reduce ? 1e4 : 26;
     gr(N.seed, grown ? N.seed.tree.maxT : holdP * N.seed.tree.maxT * 0.92, reduce ? 1e4 : 34);
     gr(N.A, grown ? N.A.tree.maxT : holdP * 22, grown ? (reduce ? 1e4 : 38) : sp);
@@ -917,9 +970,10 @@ function initGL() {
     sky.position.copy(camera.position);
 
     // glows
-    nucleus.scale.setScalar((5 + charge * 6 + burst * 16) * (reduce ? 1 : 1 + Math.sin(time * 1.25 + 1.2) * 0.22));
+    const throb = reduce ? 0 : Math.pow(0.5 + 0.5 * Math.sin(time * 1.05), 3);
+    nucleus.scale.setScalar((5 + charge * 6 + burst * 16) * (1 + throb * 0.45));
     nucleus.material.opacity = goldD > 2 ? Math.max(0, 1 - goldD / 30) : 1;
-    bloom.strength = 0.62 + charge * 0.45 + burst * 0.6 + (reduce ? 0 : Math.sin(time * 1.35) * 0.08);
+    bloom.strength = 0.6 + charge * 0.45 + burst * 0.6 + throb * 0.22;
     sky.material.uniforms.uGlow.value = Math.min(1, holdP + burst);
     motes.material.uniforms.uTime.value = time;
     motes.material.uniforms.uShow.value += ((grown || goldD > 1 ? 1 : 0.45) - motes.material.uniforms.uShow.value) * Math.min(1, dt);
@@ -943,7 +997,10 @@ function initGL() {
       op *= Math.min(1, Math.max(0, (M.rev - m.t + 4) / 10));
       if (m.path !== 'G') op *= Math.min(1, Math.max(0, (Math.abs(trav) - 2) / 5));
       m.sp.material.opacity = Math.min(1, Math.max(0, (M.rev - m.t) / 6)) * (on || m.path !== 'G' ? 1 : 0) * (delta < 3 ? Math.max(0, delta / 3) : 1);
-      m.sp.scale.setScalar(4.6 * (reduce ? 1 : 1 + Math.sin(time * 1.25 - m.d * 0.09) * 0.25));
+      if (!m.ate && M.rev > m.t) { m.ate = true; m.gulp = 1; }
+      m.gulp = Math.max(0, (m.gulp || 0) - dt * 0.7);
+      const mt = reduce ? 0 : Math.pow(0.5 + 0.5 * Math.sin(time * 1.05 - m.d * 0.06), 3);
+      m.sp.scale.setScalar(4.6 * (1 + mt * 0.5 + Math.sin(Math.min(1, 1 - m.gulp) * Math.PI) * m.gulp * 1.4));
       if (op <= 0.01) { if (m.vis) { m.el.style.opacity = 0; m.el.classList.remove('live'); m.vis = false; } return; }
       v3.copy(m.pos).project(camera);
       if (v3.z > 1) { m.el.style.opacity = 0; m.vis = false; return; }
@@ -951,7 +1008,7 @@ function initGL() {
       const s = Math.min(3.6, Math.max(0.2, READ / Math.max(delta, 0.5)));
       const pull = Math.min(1, Math.max(0, (18 - delta) / 9));
       sx += (W / 2 - sx) * pull; sy += (H * 0.54 - sy) * pull;
-      m.el.style.transform = `translate3d(${sx.toFixed(1)}px,${sy.toFixed(1)}px,0) translate(-50%,-50%) scale(${s.toFixed(3)})`;
+      m.el.style.transform = `translate3d(${sx.toFixed(1)}px,${sy.toFixed(1)}px,0) translate(-50%,-50%) scale(${(s * (m.fit || 1)).toFixed(3)})`;
       m.el.style.opacity = op.toFixed(3);
       m.el.style.zIndex = 1000 - (delta | 0);
       m.el.classList.toggle('live', op > 0.75 && delta > 3.5 && delta < 14);
@@ -976,6 +1033,5 @@ function initGL() {
 }
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

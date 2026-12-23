@@ -56,8 +56,8 @@ html{scroll-behavior:auto}
 .piece h2{font-size:clamp(38px,4.6vw,76px)}
 .piece .btn::after{content:"";position:absolute;inset:0}
 .piece:hover .btn{background:var(--sun)}
-.piece.hawk1{--g:var(--sun);grid-column:1/-1}.piece.hawk1:hover .btn{background:#000;color:#fff}.piece.hawk1 h2{font-size:clamp(46px,min(7vw,14svh),120px)}
-.piece.hawk2{--g:var(--coral);grid-column:span 7}
+.piece.hawk1{--g:#4EA69E;grid-column:1/-1}.piece.hawk1:hover .btn{background:#000;color:#fff}.piece.hawk1 h2{font-size:clamp(46px,min(7vw,14svh),120px)}
+.piece.hawk2{--g:#047283;--t:#fff;grid-column:span 7}
 .piece.bear1{--g:var(--night);--t:#fff;grid-column:span 5;--w:min(100%,600px)}
 .piece.bear2{--g:var(--aqua);grid-column:span 5;--w:min(84%,480px)}
 .piece.fish{--g:var(--dusk);--t:#fff;grid-column:span 7;--w:min(100%,820px)}
@@ -110,3 +110,8 @@ footer .by{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:0
 .reach .lines .btn{margin-top:16px}
 .reach .lines>.side:not(.btn){margin-top:auto;font-size:clamp(18px,1.5vw,22px);line-height:1.45;text-underline-offset:4px;text-decoration-thickness:2px}
 @media(orientation:portrait){.reach .scene .hawk{left:auto;right:calc((100vw - min(106vw,56svh))/2);top:9svh;width:min(106vw,56svh)}}
+
+/* Social links on the contact page */
+.reach .social{display:flex;flex-wrap:wrap;gap:0 30px}
+.reach .social a{display:inline-flex;align-items:center;min-height:48px;font-weight:700;font-size:clamp(21px,2vw,28px);text-underline-offset:7px;text-decoration-thickness:3px}
+@media(orientation:portrait) and (min-width:440px){.stage h1{font-size:min(17vw,8.6svh)}}

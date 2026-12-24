@@ -116,13 +116,14 @@ async function start() {
     stops = beats.map(b => { const c = b.getBoundingClientRect(); return c.top + scrollY + (c.height - innerHeight) / 2; }); stops[0] = 0;
     const vh = 1 / LENS, vw = a / LENS; line = []; world = [];
     let cx = 0;
+    const foot = e => e.getBoundingClientRect().bottom + scrollY, drop = tall ? Math.max(0, 2 * foot(says[0].querySelector('p')) / H - 1.14) : 0; // on phones, keep pictures clear of the words
     beats.forEach((b, i) => {
       const asp = photos[i]?.aspect || [1.26, 1.5, .668, .75, .75][i], z = i * GAP + 1; let x = 0, y = 0, hw, hh, o;
-      if (i === 0) { hw = Math.max(vw * 1.42, .98); hh = hw / asp; y = (tall ? -.2 : H < 620 ? -1.02 : -.12 - .5 * Math.max(0, a - 1.6)) * vh - hh * .3; if (y - hh > -vh * 1.12) y = -vh * 1.12 + hh; o = { relief: .3, edge: .16, sky: 0 }; }
+      if (i === 0) { hw = Math.max(vw * 1.42, .98); hh = hw / asp; y = (tall ? -.2 - drop : H < 620 ? -1.02 : -.12 - .5 * Math.max(0, a - 1.6)) * vh - hh * .3; if (y - hh > -vh * 1.12) y = -vh * 1.12 + hh; o = { relief: .3, edge: .16, sky: 0 }; }
       else if (i === 1) { hh = Math.max(vh * 1.3, vw * 1.3 / asp); hw = hh * asp; o = { relief: .34, edge: .3, focus: [tall ? .47 : .5, .5] }; }
       else {
         const side = b.classList.contains('right') ? 1 : -1;
-        if (tall) { hh = vh * .53; hw = Math.min(vw * .9, hh * asp); y = vh * .37; x = side * (vw * .9 - hw) * .5; }
+        if (tall) { const low = Math.max(-.16, 1 - 2 * (says[i].offsetTop - 18) / H); hh = vh * (.95 - low) / 2; hw = Math.min(vw * .9, hh * asp); y = vh * (.95 + low) / 2; x = side * (vw * .9 - hw) * .5; }
         else { hh = vh * .87; hw = Math.min(hh * asp, vw * .44); x = side * vw * .49; }
         o = { relief: .15, edge: 0, side, print: 1 };
       }
@@ -132,7 +133,7 @@ async function start() {
       world.push({ i, x: cx + x, y, z, hw, hh, side: 0, focus: [.5, .5], ...o });
       cx += x;
     });
-    leaves = (tall ? TALL : WIDE).map(([i, x, y, d, s, turn, flip]) => ({ x: mix(line[i].from, line[i].to, smooth(.7, 2.4, d)) + x * vw * d, y: y * vh * d, z: i * GAP + d, s: s * (tall ? 1 : Math.min(1.15, a / 1.6)), turn, flip }));
+    leaves = (tall ? TALL : WIDE).map(([i, x, y, d, s, turn, flip]) => ({ x: mix(line[i].from, line[i].to, smooth(.7, 2.4, d)) + x * vw * d, y: (y - (i ? 0 : drop)) * vh * d, z: i * GAP + d, s: s * (tall ? 1 : Math.min(1.15, a / 1.6)), turn, flip }));
   }
   const where = () => { const y = scrollY; let i = 0; while (i < stops.length - 2 && y > stops[i + 1]) i++; return i + clamp((y - stops[i]) / (stops[i + 1] - stops[i]), 0, 1.6); };
   const paper = [.969, .98, .976];

@@ -114,6 +114,7 @@ footer > div { flex: 1 1 24rem; }
   body { font-size: 1.1875rem; }
   .beat { align-items: end; padding: 6rem var(--edge) 2.5rem; }
   .hero { align-items: start; padding-top: 9.2rem; }
+  html:not(.live) .hero { min-height: max(100svh, 43rem); }
   .hero figure img { width: 170%; max-width: none; left: -60%; bottom: -30vw; }
   .hero .branch { width: 110vw; right: -46vw; top: auto; bottom: 6vw; }
   .right, .left { grid-template-columns: 1fr; gap: 1.8rem; padding-top: 2.5rem; min-height: 0; }

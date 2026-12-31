@@ -91,3 +91,11 @@
 {"t": "2026-12-30T23:20:05Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 1081, "out": 1387}
 {"t": "2026-12-30T23:20:23Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-20b", "in": 923, "out": 1411}
 {"t": "2026-12-30T23:20:30Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 1097, "out": 1679}
+{"t": "2026-12-31T19:27:00Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 1052, "out": 1276}
+{"t": "2026-12-31T19:27:05Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 903, "out": 1377}
+{"t": "2026-12-31T19:27:11Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 909, "out": 1011}
+{"t": "2026-12-31T19:27:17Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 953, "out": 1274}
+{"t": "2026-12-31T19:27:23Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 1025, "out": 1648}
+{"t": "2026-12-31T19:27:43Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-20b", "in": 1073, "out": 1872}
+{"t": "2026-12-31T19:27:49Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-120b", "in": 1145, "out": 1334}
+{"t": "2026-12-31T19:28:01Z", "app": "preview builds (cloud)", "model": "openai/gpt-oss-20b", "in": 986, "out": 1193}
